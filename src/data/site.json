@@ -1,0 +1,183 @@
+{
+  "brand": "Oliter",
+  "wordmark": "OLITER Energy",
+  "legalName": "Jiangsu Oliter Energy Technology Co., Ltd.",
+  "tagline": "LiFePO4 batteries, energy storage systems and power solutions for a zero-carbon future",
+  "siteUrl": "https://oliter-energy.github.io",
+  "defaultLocale": "en",
+  "locales": [
+    "en"
+  ],
+  "reservedLocales": [
+    "de",
+    "es"
+  ],
+  "demoMode": false,
+  "demoNotice": "Oliter product specifications follow the current Oliter product datasheets. Request certificate copies, test reports and commercial terms with your quotation.",
+  "theme": {
+    "brand": "#0b4a3f",
+    "brandDark": "#06332b",
+    "accent": "#129a7c",
+    "accentWarm": "#d98a0b"
+  },
+  "contact": {
+    "email": "info@oltmail.com",
+    "supportEmail": "info@oltmail.com",
+    "phone": "+86 514 8443 3999",
+    "whatsapp": "+86 188 0525 7132",
+    "whatsappUrl": "https://wa.me/8618805257132",
+    "hours": "Mon–Fri, 08:30–18:00 (GMT+8); 7×24 after-sales support",
+    "responseTime": "within one business day"
+  },
+  "address": {
+    "street": "No. 88 Bosideng Avenue, Gaoyou Economic Development Zone",
+    "district": "Gaoyou",
+    "city": "Yangzhou",
+    "region": "Jiangsu",
+    "postalCode": "225600",
+    "country": "CN",
+    "countryName": "China"
+  },
+  "foundedYear": 1998,
+  "employees": "600+",
+  "markets": [
+    "Europe",
+    "Southeast Asia",
+    "Africa",
+    "Latin America",
+    "Middle East",
+    "Central Asia"
+  ],
+  "logo": {
+    "path": "/images/logo.png",
+    "width": 670,
+    "height": 112,
+    "alt": "OLITER Energy"
+  },
+  "ogImage": {
+    "path": "/images/og-default.png",
+    "width": 1200,
+    "height": 630,
+    "alt": "OLITER Energy — LiFePO4 batteries and energy storage systems"
+  },
+  "heroImage": {
+    "path": "/images/hero-storage-site.jpg",
+    "width": 1600,
+    "height": 900,
+    "alt": "Aerial view of the Oliter factory campus in Gaoyou with rooftop solar arrays"
+  },
+  "nav": [
+    {
+      "label": "Products",
+      "href": "/products/"
+    },
+    {
+      "label": "Solutions",
+      "href": "/solutions/"
+    },
+    {
+      "label": "Compliance",
+      "href": "/compliance/"
+    },
+    {
+      "label": "Guides",
+      "href": "/guides/"
+    },
+    {
+      "label": "About",
+      "href": "/about/"
+    }
+  ],
+  "footer": {
+    "blurb": "LiFePO4 residential and commercial batteries, rack and containerized storage, lead-acid drop-in replacements, prismatic cells and EV power packs from Jiangsu Oliter Energy Technology.",
+    "columns": [
+      {
+        "title": "Products",
+        "links": [
+          {
+            "label": "All Products",
+            "href": "/products/"
+          },
+          {
+            "label": "Residential Energy Storage",
+            "href": "/products/category/residential-energy-storage/"
+          },
+          {
+            "label": "Commercial & Utility Storage",
+            "href": "/products/category/commercial-utility-storage/"
+          },
+          {
+            "label": "LiFePO4 Batteries & Cells",
+            "href": "/products/category/lifepo4-batteries/"
+          },
+          {
+            "label": "Power Batteries",
+            "href": "/products/category/power-batteries/"
+          }
+        ]
+      },
+      {
+        "title": "Solutions",
+        "links": [
+          {
+            "label": "Data Center & UPS Backup",
+            "href": "/solutions/data-center-power/"
+          },
+          {
+            "label": "Telecom Site Power",
+            "href": "/solutions/telecom-site-power/"
+          },
+          {
+            "label": "Solar-Storage Microgrids",
+            "href": "/solutions/solar-storage-microgrids/"
+          }
+        ]
+      },
+      {
+        "title": "Company",
+        "links": [
+          {
+            "label": "About Oliter",
+            "href": "/about/"
+          },
+          {
+            "label": "Compliance",
+            "href": "/compliance/"
+          },
+          {
+            "label": "Technical Guides",
+            "href": "/guides/"
+          },
+          {
+            "label": "FAQ",
+            "href": "/faq/"
+          },
+          {
+            "label": "Contact & RFQ",
+            "href": "/contact/"
+          }
+        ]
+      }
+    ],
+    "legal": "© 2026 Jiangsu Oliter Energy Technology Co., Ltd. All rights reserved."
+  },
+  "forms": {
+    "provider": "webhook",
+    "endpoint": "https://oliter-site.vercel.app/api/inquiry",
+    "sourceLabel": "英语独立站1",
+    "turnstileSiteKey": "",
+    "mailtoFallback": true,
+    "relayEndpoint": "https://oliter-site.vercel.app/api/inquiry"
+  },
+  "lastmod": "2026-12-19",
+  "tracking": {
+    "enabled": false,
+    "provider": "webhook",
+    "endpoint": "",
+    "dedupeMinutes": 30
+  },
+  "deploy": {
+    "target": "static",
+    "host": "github-pages"
+  }
+}

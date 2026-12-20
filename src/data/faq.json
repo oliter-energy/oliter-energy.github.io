@@ -1,0 +1,90 @@
+[
+  {
+    "category": "Ordering",
+    "items": [
+      {
+        "question": "What is the minimum order quantity (MOQ) for Oliter batteries?",
+        "answer": "Minimum order quantity depends on the model and configuration. Standard battery packs are usually quoted in pallet or project quantities, and mixed models can often be combined to reach the minimum. Custom packs and containerized systems are quoted from the specification; send your target quantity and we will confirm the MOQ in writing."
+      },
+      {
+        "question": "How long is the lead time?",
+        "answer": "Lead time is confirmed in the quotation once the model, quantity, specification approval and destination are known. Repeat catalogue models and custom pack builds follow different schedules, and containerized BESS projects include design review, factory testing and inspection milestones. We provide a production schedule with the order confirmation."
+      },
+      {
+        "question": "What payment terms do you accept?",
+        "answer": "Payment terms are agreed with each quotation and stated on the proforma invoice. They depend on the order value, model, destination and whether the customer is new or a repeat account. Tell us the terms your finance team prefers and we will confirm what is available for your order."
+      },
+      {
+        "question": "Which Incoterms and loading ports do you use?",
+        "answer": "Oliter quotes on the Incoterms agreed for each shipment, with FOB, CIF, CFR and DAP terms available. Loading ports depend on the product, forwarder and destination; tell us the destination port and we will confirm the nearest loading option and a freight estimate with the quotation."
+      }
+    ]
+  },
+  {
+    "category": "Technical",
+    "items": [
+      {
+        "question": "Should I choose LiFePO4 or lead-acid for my project?",
+        "answer": "Choose LiFePO4 when you need more usable capacity per kilogram, longer cycle life, higher round-trip efficiency or a smaller footprint. Lead-acid can still suit low-cost standby duties with existing chargers. Oliter's 12.8 V and 25.6 V lead-acid replacement batteries are designed for many existing 12 V and 24 V systems; check charger voltages and the guide to lead-acid versus LiFePO4 first."
+      },
+      {
+        "question": "What information do you need to size a battery storage system?",
+        "answer": "Send the continuous and peak load in kW, the required backup or discharge duration in hours, the DC bus voltage window of your inverter or UPS, daily energy consumption if solar shifting is involved, the installation environment and the destination country. With those inputs our engineers can confirm the battery model, series-parallel arrangement and quantity."
+      },
+      {
+        "question": "Can Oliter batteries communicate with my inverter or EMS?",
+        "answer": "Oliter storage batteries use a managed BMS and provide RS485 or CAN communication on the wall-mounted, stackable and rack models where specified on the datasheet. Protocol compatibility varies by inverter and EMS brand, so send your inverter list and we will confirm the supported protocol and connector before order."
+      },
+      {
+        "question": "Which battery fits a home: wall-mounted or stackable?",
+        "answer": "A single 5.12 kWh wall-mounted battery suits a compact solar self-consumption system with modest evening load. The 15.36 kWh slim stack and 20.48 kWh stack suit homes with larger daily consumption or longer backup requirements. Sizing depends on the load and backup hours; our sizing guide explains the calculation step by step."
+      },
+      {
+        "question": "Do you support OEM, ODM and private-label production?",
+        "answer": "Yes, subject to confirmation for each model. We support private-label production, label and manual customisation, and packed-to-order configurations. Custom enclosures, BMS settings and communication protocols depend on the model and volume; share your requirement and we will confirm feasibility, tooling and minimum quantities."
+      }
+    ]
+  },
+  {
+    "category": "Quality and Compliance",
+    "items": [
+      {
+        "question": "Which certifications and test reports are available?",
+        "answer": "Oliter's management systems are aligned with ISO 9001 and ISO 14001, and the company states that its products have obtained TUV, CE, IEC and UL certifications where applicable. Certificates are model-specific: current copies, report numbers, issuing bodies and validity dates are provided with the quotation for the exact models ordered."
+      },
+      {
+        "question": "What documents are supplied with each shipment?",
+        "answer": "Each order includes a packing list, commercial invoice, certificate of origin and model datasheet. Lithium batteries are shipped with the applicable UN 38.3 test summary and safety data sheet, and project orders can add approved drawings, routine test records and third-party inspection reports."
+      },
+      {
+        "question": "Do you accept third-party inspection before shipment?",
+        "answer": "Yes. We welcome inspectors from SGS, BV, TUV, Intertek or your own quality team and can arrange witnessed capacity, insulation, BMS communication and packing checks before dispatch. Please tell us the inspection scope and standard in the purchase order so we can schedule the visit and prepare the sampling plan."
+      },
+      {
+        "question": "How do you trace quality issues after delivery?",
+        "answer": "Every battery receives a serial number linked to its cell batch, BMS firmware, test results and inspection records. If a fault appears, our engineers use that record to review the batch, analyze the returned unit and provide root-cause feedback, replacement units or spare parts under the agreed warranty terms."
+      }
+    ]
+  },
+  {
+    "category": "Shipping and Support",
+    "items": [
+      {
+        "question": "How are lithium batteries packed for international shipping?",
+        "answer": "Batteries are packed with terminal protection, desiccant and cushioning in UN-compliant fibreboard boxes or plywood cases, then secured on export pallets. State of charge is set to the level required by the carrier, and each package carries the Class 9 hazard label, UN number, proper shipping name and required marks."
+      },
+      {
+        "question": "What warranty do you offer?",
+        "answer": "Warranty terms follow the sales contract and the product datasheet. They differ by battery family and are confirmed in the quotation, so please review the proposed terms before order. The 25.6 V 120 Ah lead-acid replacement battery datasheet, for example, lists more than 4,500 cycles at 0.5C and 80% depth of discharge."
+      },
+      {
+        "question": "Do you provide installation and commissioning support?",
+        "answer": "Each battery ships with its datasheet and installation instructions. For high-voltage stacks, rack systems and containerized BESS projects, Oliter's engineers support commissioning remotely and can arrange on-site supervision for larger orders under a separate service agreement."
+      },
+      {
+        "question": "What after-sales support is available?",
+        "answer": "Oliter provides 7×24 after-sales technical support. For non-urgent enquiries, our support desk replies within one business day and coordinates diagnostics, spare parts and warranty claims with the sales engineer who handled your order."
+      }
+    ]
+  }
+]

@@ -1,0 +1,15 @@
+name = "site-open-relay"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+workers_dev = true
+
+# Secrets (set with `wrangler secret put <NAME> --config integrations/wecom-relay/wrangler.toml`):
+#   WECOM_WEBHOOK     = https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=...   (email link-open notices)
+#   INQUIRY_WEBHOOK   = optional, separate robot for enquiry form submissions; falls back to WECOM_WEBHOOK
+#   TURNSTILE_SECRET  = optional, Cloudflare Turnstile secret; when set, enquiry payloads need a valid turnstileToken
+#
+# Recommended plain variables (set ALLOWED_ORIGIN before exposing the Worker):
+# [vars]
+# ALLOWED_ORIGIN = "https://www.example.com"
+# TZ_OFFSET_MIN = "480"
+# INQUIRY_RATE_MAX = "10"   # max POSTs per IP per 10 minutes (best-effort per isolate)

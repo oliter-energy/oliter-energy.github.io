@@ -1,0 +1,110 @@
+---
+import '@/styles/global.css';
+import site from '@/data/site.json';
+import SeoHead from '@/components/SeoHead.astro';
+import JsonLd from '@/components/JsonLd.astro';
+import Header from '@/components/Header.astro';
+import Footer from '@/components/Footer.astro';
+import OpenTracker from '@/components/OpenTracker.astro';
+import { organizationLd, breadcrumbLd, websiteLd } from '@/lib/seo';
+import { ui } from '@/lib/ui';
+
+const tracking = ((site as any).tracking ?? {}) as { enabled?: boolean; endpoint?: string };
+const trackingActive = tracking.enabled === true && String(tracking.endpoint ?? '').trim() !== '';
+
+interface Props {
+  title: string;
+  description: string;
+  canonicalPath?: string | null;
+  noindex?: boolean;
+  ogType?: 'website' | 'article' | 'product';
+  jsonLd?: Record<string, unknown>[];
+  breadcrumbs?: { name: string; href: string }[];
+  includeWebsite?: boolean;
+}
+
+const {
+  title,
+  description,
+  canonicalPath,
+  noindex = false,
+  ogType = 'website',
+  jsonLd = [],
+  breadcrumbs,
+  includeWebsite = false,
+} = Astro.props;
+
+const cssVars = [
+  `--brand:${site.theme.brand}`,
+  `--brand-dark:${site.theme.brandDark}`,
+  `--accent:${site.theme.accent}`,
+  `--accent-warm:${site.theme.accentWarm}`,
+].join(';');
+---
+
+<!doctype html>
+<html lang="en" style={cssVars}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <SeoHead
+      title={title}
+      description={description}
+      canonicalPath={canonicalPath}
+      noindex={noindex}
+      ogType={ogType}
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
+    <meta name="generator" content={Astro.generator} />
+  </head>
+  <body class="flex min-h-screen flex-col bg-white">
+    <a
+      href="#main"
+      class="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[60] focus:rounded-md focus:bg-brand focus:px-4 focus:py-2 focus:text-sm focus:text-white"
+    >
+      {ui.common.skipToContent}
+    </a>
+
+    {
+      site.demoMode && (
+        <div class="bg-brand-dark text-white" role="note" data-demo-banner>
+          <div class="wrap flex items-start gap-2 py-2 text-[0.72rem] leading-snug text-slate-200 sm:items-center">
+            <span class="mt-0.5 shrink-0 rounded bg-accent px-1.5 py-0.5 text-[0.62rem] font-bold uppercase tracking-wider text-white sm:mt-0">
+              {ui.common.demoLabel}
+            </span>
+            <span>{site.demoNotice}</span>
+          </div>
+        </div>
+      )
+    }
+
+    <Header />
+
+    <main id="main" class="flex-1">
+      <slot />
+    </main>
+
+    <Footer />
+
+    {trackingActive && <OpenTracker />}
+
+    <JsonLd data={organizationLd()} />
+    {includeWebsite && <JsonLd data={websiteLd()} />}
+    {breadcrumbs && breadcrumbs.length > 1 && <JsonLd data={breadcrumbLd(breadcrumbs)} />}
+    {jsonLd.map((item) => <JsonLd data={item} />)}
+
+    <script>
+      const toggle = document.querySelector<HTMLButtonElement>('[data-nav-toggle]');
+      const panel = document.querySelector<HTMLElement>('[data-nav-panel]');
+      if (toggle && panel) {
+        toggle.addEventListener('click', () => {
+          const isHidden = panel.hasAttribute('hidden');
+          if (isHidden) panel.removeAttribute('hidden');
+          else panel.setAttribute('hidden', '');
+          toggle.setAttribute('aria-expanded', String(isHidden));
+        });
+      }
+    </script>
+  </body>
+</html>

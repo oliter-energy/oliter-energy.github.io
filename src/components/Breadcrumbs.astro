@@ -1,0 +1,35 @@
+---
+import { ui } from '@/lib/ui';
+
+interface Props {
+  items: { name: string; href: string }[];
+}
+
+const { items } = Astro.props;
+---
+
+<nav aria-label={ui.nav.breadcrumbAria} class="border-b border-slate-100 bg-slate-50/60">
+  <div class="wrap">
+    <ol class="flex flex-wrap items-center gap-x-1.5 gap-y-1 py-3 text-[0.8rem] text-slate-500">
+      {
+        items.map((item, index) => {
+          const isLast = index === items.length - 1;
+          return (
+            <li class="flex items-center gap-1.5">
+              {isLast ? (
+                <span aria-current="page" class="font-medium text-slate-700">{item.name}</span>
+              ) : (
+                <>
+                  <a href={item.href} class="hover:text-accent">{item.name}</a>
+                  <svg width="12" height="12" viewBox="0 0 20 20" fill="none" aria-hidden="true" class="text-slate-300">
+                    <path d="M7.5 4.5L13 10l-5.5 5.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </>
+              )}
+            </li>
+          );
+        })
+      }
+    </ol>
+  </div>
+</nav>

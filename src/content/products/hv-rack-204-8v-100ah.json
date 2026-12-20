@@ -1,0 +1,60 @@
+{
+  "title": "High-Voltage Rack LiFePO4 Battery — 204.8V 100Ah",
+  "slug": "hv-rack-204-8v-100ah",
+  "category": "commercial-utility-storage",
+  "summary": "The Oliter 204.8 V rack battery is a 19-inch cabinet with 3U modules, 64S1P, 100 Ah and 20.48 kWh. Its 179.2 V to 227.2 V range supports 1,000 V DC system architectures with 50 A charge and 100 A discharge current. IP20 protection, front access and a 600 × 600 × 1,100 mm footprint suit equipment rooms, data centers and commercial storage.",
+  "featuredImage": "/images/products/hv-rack-204-8v-100ah.jpg",
+  "gallery": [],
+  "certifications": ["CE / TUV certification per model", "IEC 62619 test documentation on request", "UN 38.3 transport documentation"],
+  "attachments": [
+    { "label": "Datasheet (PDF)", "file": "/docs/oliter-hv-rack-204-8v-100ah-datasheet.pdf" }
+  ],
+  "specs": [
+    { "label": "Module Format", "value": "19-inch standard rack modules, 3U height" },
+    { "label": "Configuration", "value": "64S1P" },
+    { "label": "Rated Capacity", "value": "100 Ah" },
+    { "label": "Nominal Voltage", "value": "DC 204.8 V" },
+    { "label": "Operating Voltage Range", "value": "179.2 V to 227.2 V" },
+    { "label": "Rated Energy", "value": "20.48 kWh" },
+    { "label": "Max. Charge Current", "value": "50 A" },
+    { "label": "Max. Discharge Current", "value": "100 A" },
+    { "label": "IP Rating", "value": "IP20" },
+    { "label": "Discharge Temperature", "value": "-20 °C to +45 °C" },
+    { "label": "Charge Temperature", "value": "0 °C to +45 °C" },
+    { "label": "Dimensions (W × D × H)", "value": "600 × 600 × 1100 mm" },
+    { "label": "System Voltage Range", "value": "Up to 1000 V DC system design" },
+    { "label": "Cell Construction", "value": "3.2 V 100 Ah square aluminium-cased cells" }
+  ],
+  "highlights": [
+    "19-inch standardized rack with 3U modules and front service access",
+    "204.8 V nominal high-voltage string lowers DC current and cable size",
+    "IP20 enclosure for equipment rooms and data-center white space",
+    "System voltage range up to 1,000 V DC when paired with a compatible PCS",
+    "Extruded aluminium-cased 3.2 V 100 Ah cells for stable performance"
+  ],
+  "applications": [
+    "Data-center UPS and battery-backed power shelves",
+    "Commercial solar self-consumption with high-voltage PCS",
+    "Peak-shaving systems for factories and cold storage",
+    "Telecom central offices and network equipment rooms",
+    "Microgrid battery banks in healthcare and campus buildings"
+  ],
+  "relatedProducts": ["stackable-204-8v-100ah", "rack-51-2v-100ah", "containerized-bess-mw"],
+  "faq": [
+    {
+      "question": "Is this battery a single module or a complete cabinet?",
+      "answer": "It is supplied as a complete 204.8 V battery cabinet configuration rated 100 Ah and 20.48 kWh, built from 19-inch 3U modules. Each module uses 3.2 V 100 Ah aluminium-cased cells. The 600 × 600 × 1,100 mm cabinet is intended for an indoor equipment room with ventilation."
+    },
+    {
+      "question": "Can it connect to a 1,000 V DC PCS?",
+      "answer": "The datasheet lists a system voltage range of up to 1,000 V DC. The battery's own operating window is 179.2 V to 227.2 V, so the PCS must be configurable to that window. Send the PCS model and DC input range and we will confirm compatibility and the series configuration."
+    }
+  ],
+  "order": 4,
+  "featured": true,
+  "seoTitle": "204.8V 100Ah High-Voltage Rack Battery | 20.48 kWh | Oliter",
+  "metaDescription": "Oliter 204.8V 100Ah rack LiFePO4 battery: 19-inch 3U modules, 20.48 kWh, 50A charge, 100A discharge, IP20 cabinet and ≤1000V DC system design. View specs.",
+  "noindex": false,
+  "published": true,
+  "lastmod": "2026-12-19"
+}

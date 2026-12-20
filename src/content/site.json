@@ -1,0 +1,22 @@
+{
+  "companyName": "trade-site",
+  "brandName": "trade-site",
+  "tagline": "",
+  "logoText": "trade-site",
+  "logoUrl": "/images/logo.svg",
+  "siteUrl": "https://example.com",
+  "defaultSeoTitle": "trade-site",
+  "defaultMetaDescription": "trade-site official website",
+  "defaultOgImage": "/images/og-cover.svg",
+  "factoryAddress": "Please update the factory address in Global Settings",
+  "email": "sales@example.com",
+  "phone": "+86 000 0000 0000",
+  "whatsapp": "",
+  "footerText": "© 2026 trade-site",
+  "social": {
+    "linkedin": "",
+    "youtube": "",
+    "facebook": "",
+    "x": ""
+  }
+}

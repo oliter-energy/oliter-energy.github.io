@@ -1,0 +1,102 @@
+{
+  "/favicon.svg": {
+    "width": 64,
+    "height": 64,
+    "bytes": 521
+  },
+  "/images/about-factory.jpg": {
+    "width": 1200,
+    "height": 800,
+    "bytes": 212427
+  },
+  "/images/hero-storage-site.jpg": {
+    "width": 1600,
+    "height": 900,
+    "bytes": 426467
+  },
+  "/images/logo.png": {
+    "width": 670,
+    "height": 112,
+    "bytes": 26372
+  },
+  "/images/og-default.png": {
+    "width": 1200,
+    "height": 630,
+    "bytes": 1490832
+  },
+  "/images/products/containerized-bess-mw.jpg": {
+    "width": 1200,
+    "height": 900,
+    "bytes": 70575
+  },
+  "/images/products/drop-in-12-8v-100ah.jpg": {
+    "width": 1200,
+    "height": 900,
+    "bytes": 41341
+  },
+  "/images/products/drop-in-25-6v-100ah.jpg": {
+    "width": 1200,
+    "height": 900,
+    "bytes": 34683
+  },
+  "/images/products/drop-in-25-6v-120ah.jpg": {
+    "width": 1200,
+    "height": 900,
+    "bytes": 48175
+  },
+  "/images/products/e-motorcycle-battery.jpg": {
+    "width": 1200,
+    "height": 900,
+    "bytes": 54050
+  },
+  "/images/products/hv-rack-204-8v-100ah.jpg": {
+    "width": 1200,
+    "height": 900,
+    "bytes": 75545
+  },
+  "/images/products/prismatic-cell-3-2v-100ah.jpg": {
+    "width": 1200,
+    "height": 900,
+    "bytes": 48128
+  },
+  "/images/products/rack-51-2v-100ah.jpg": {
+    "width": 1200,
+    "height": 900,
+    "bytes": 84486
+  },
+  "/images/products/slim-stackable-153-6v-100ah.jpg": {
+    "width": 1200,
+    "height": 900,
+    "bytes": 31098
+  },
+  "/images/products/stackable-204-8v-100ah.jpg": {
+    "width": 1200,
+    "height": 900,
+    "bytes": 45350
+  },
+  "/images/products/standard-battery-pack.jpg": {
+    "width": 1200,
+    "height": 900,
+    "bytes": 65153
+  },
+  "/images/products/wall-mounted-51-2v-100ah.jpg": {
+    "width": 1200,
+    "height": 900,
+    "bytes": 36409
+  },
+  "/images/solutions/data-center-power.jpg": {
+    "width": 1200,
+    "height": 800,
+    "bytes": 157848
+  },
+  "/images/solutions/solar-storage-microgrids.jpg": {
+    "width": 1200,
+    "height": 800,
+    "bytes": 182279
+  },
+  "/images/solutions/telecom-site-power.jpg": {
+    "width": 1200,
+    "height": 800,
+    "bytes": 106391
+  }
+}

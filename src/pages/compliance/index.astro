@@ -1,0 +1,149 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import AnswerBox from '@/components/AnswerBox.astro';
+import CtaBand from '@/components/CtaBand.astro';
+import { getCompliance } from '@/lib/content';
+import { absUrl, formatDate } from '@/lib/seo';
+import pages from '@/data/pages.json';
+import { ui } from '@/lib/ui';
+
+const compliance = await getCompliance();
+const copy = pages.complianceIndex;
+const title = copy.title;
+const description = copy.metaDescription;
+const breadcrumbs = [
+  { name: ui.nav.home, href: '/' },
+  { name: ui.nav.compliance, href: '/compliance/' },
+];
+const answerText = copy.answer;
+
+const orderDocs = copy.orderDocs;
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  breadcrumbs={breadcrumbs}
+  jsonLd={[
+    {
+      '@context': 'https://schema.org',
+      '@type': 'CollectionPage',
+      name: copy.jsonLdName,
+      description,
+      url: absUrl('/compliance/'),
+      mainEntity: {
+        '@type': 'ItemList',
+        numberOfItems: compliance.length,
+        itemListElement: compliance.map((c, i) => ({
+          '@type': 'ListItem',
+          position: i + 1,
+          name: c.data.certificateName,
+          url: absUrl(`/compliance/${c.id}/`),
+        })),
+      },
+    },
+  ]}
+>
+  <Breadcrumbs items={breadcrumbs} />
+
+  <section class="border-b border-slate-100 bg-slate-50">
+    <div class="wrap py-12 lg:py-16">
+      <p class="eyebrow">{copy.eyebrow}</p>
+      <h1 class="mt-3 max-w-3xl text-3xl font-bold leading-tight sm:text-4xl lg:text-[2.7rem]">
+        {copy.h1}
+      </h1>
+      <p class="mt-4 max-w-2xl text-lg leading-relaxed text-slate-600">
+        {copy.lead}
+      </p>
+      <div class="mt-7 max-w-3xl">
+        <AnswerBox label={ui.common.quickAnswer} text={answerText} />
+      </div>
+    </div>
+  </section>
+
+  <section class="py-14 lg:py-18">
+    <div class="wrap">
+      <h2 class="text-2xl font-bold sm:text-3xl">{copy.recordsHeading}</h2>
+      <div class="mt-8 grid gap-6 sm:grid-cols-2">
+        {
+          compliance.map((item) => (
+            <article class="card card-hover flex h-full flex-col p-6">
+              <div class="flex items-start justify-between gap-4">
+                <h3 class="text-xl font-semibold leading-snug">
+                  <a href={`/compliance/${item.id}/`} class="hover:text-accent">{item.data.title}</a>
+                </h3>
+                <span class="shrink-0 rounded-full bg-accent/10 px-2.5 py-1 text-[0.68rem] font-bold uppercase tracking-wider text-accent">
+                  {ui.complianceIndex.recordBadge}
+                </span>
+              </div>
+              <dl class="mt-5 grid gap-x-6 gap-y-3 text-sm sm:grid-cols-2">
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-slate-400">{ui.complianceIndex.certificateNumber}</dt>
+                  <dd class="mt-0.5 font-semibold text-brand-dark">{item.data.certificateNumber}</dd>
+                </div>
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-slate-400">{ui.complianceIndex.validUntil}</dt>
+                  <dd class="mt-0.5 font-medium text-slate-700">{item.data.validUntil}</dd>
+                </div>
+                <div class="sm:col-span-2">
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-slate-400">{ui.complianceIndex.issuedBy}</dt>
+                  <dd class="mt-0.5 text-slate-600">{item.data.issuedBy}</dd>
+                </div>
+              </dl>
+              <p class="mt-4 text-[0.92rem] leading-relaxed text-slate-600 line-clamp-3">{item.data.summary}</p>
+              <div class="mt-auto flex flex-wrap items-center gap-x-5 gap-y-2 pt-5 text-sm font-semibold">
+                <a href={`/compliance/${item.id}/`} class="link-arrow">
+                  {ui.complianceIndex.viewRecord}
+                </a>
+                {
+                  item.data.attachments[0] && (
+                    <a
+                      href={item.data.attachments[0].file}
+                      class="text-slate-500 underline decoration-slate-300 underline-offset-2 hover:text-brand"
+                    >
+                      {ui.complianceIndex.pdfCopy}
+                    </a>
+                  )
+                }
+                <span class="ml-auto text-xs font-normal text-slate-400">{ui.common.updatedPrefix} {formatDate(item.data.lastmod)}</span>
+              </div>
+            </article>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="border-t border-slate-100 bg-slate-50 py-14 lg:py-18">
+    <div class="wrap">
+      <div class="max-w-2xl">
+        <p class="eyebrow">{copy.docsEyebrow}</p>
+        <h2 class="mt-3 text-2xl font-bold sm:text-3xl">{copy.docsHeading}</h2>
+        <p class="mt-3 text-[0.98rem] leading-relaxed text-slate-600">
+          {copy.docsLead}
+        </p>
+      </div>
+      <div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        {
+          orderDocs.map((doc, index) => (
+            <div class="card flex h-full flex-col p-6">
+              <span class="grid h-9 w-9 place-items-center rounded-lg bg-brand text-sm font-bold text-white">
+                {String(index + 1).padStart(2, '0')}
+              </span>
+              <h3 class="mt-4 text-lg font-semibold">{doc.title}</h3>
+              <p class="mt-2 text-[0.9rem] leading-relaxed text-slate-600">{doc.text}</p>
+            </div>
+          ))
+        }
+      </div>
+      <p class="mt-8 text-sm leading-relaxed text-slate-600">
+        {copy.docsFootnote}
+        <a href="/contact/" class="font-semibold text-accent hover:text-brand">{copy.docsFootnoteLink}</a>
+        {copy.docsFootnoteTail}
+      </p>
+    </div>
+  </section>
+
+  <CtaBand {...copy.cta} />
+</BaseLayout>

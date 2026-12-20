@@ -1,0 +1,188 @@
+---
+/**
+ * Email link-open tracker.
+ *
+ * Rendered by BaseLayout only when `site.json#tracking.enabled` is true and an endpoint is set.
+ * When tracking is disabled this component is never emitted, so the page ships zero tracking JS
+ * and makes zero third-party requests (the SEO/GEO gate enforces this in both directions).
+ *
+ * URL convention for links placed in outreach emails (see scripts/make-tracked-link.mjs):
+ *   ?e=<recipient email>&c=<campaign>&n=<recipient name>
+ *   or a single opaque token: ?e=b64.<base64url(JSON { e, n, c })>
+ */
+import site from '@/data/site.json';
+
+const tracking = ((site as any).tracking ?? {}) as {
+  enabled?: boolean;
+  provider?: string;
+  endpoint?: string;
+  dedupeMinutes?: number;
+};
+const provider = tracking.provider === 'formspree' ? 'formspree' : 'webhook';
+const endpoint = String(tracking.endpoint ?? '').trim();
+const dedupeMinutes = Number.isFinite(Number(tracking.dedupeMinutes)) ? Number(tracking.dedupeMinutes) : 30;
+---
+
+<div
+  id="open-tracker"
+  hidden
+  data-open-tracker
+  data-provider={provider}
+  data-endpoint={endpoint}
+  data-dedupe-minutes={String(dedupeMinutes)}
+>
+</div>
+
+<script>
+  function initOpenTracker(hook: HTMLElement): void {
+    const provider = hook.dataset.provider === 'formspree' ? 'formspree' : 'webhook';
+    const endpoint = (hook.dataset.endpoint ?? '').trim();
+    const dedupeMinutes = Math.max(0, Number(hook.dataset.dedupeMinutes ?? '30') || 0);
+    const dedupeMs = dedupeMinutes * 60_000;
+
+    const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i;
+    const ATTR_KEY = 'fl:attr';
+    const VISITOR_KEY = 'fl:vid';
+
+    const store = {
+      get(key: string): string | null {
+        try {
+          return window.localStorage.getItem(key);
+        } catch {
+          return null;
+        }
+      },
+      set(key: string, value: string): void {
+        try {
+          window.localStorage.setItem(key, value);
+        } catch {
+          /* storage unavailable (private mode): tracking still fires, dedupe just falls back to per-load */
+        }
+      },
+    };
+
+    const decodeBase64Url = (value: string): string => {
+      const normalized = value.replace(/-/g, '+').replace(/_/g, '/');
+      const padded = normalized + '='.repeat((4 - (normalized.length % 4)) % 4);
+      const binary = atob(padded);
+      const bytes = Uint8Array.from(binary, (char) => char.charCodeAt(0));
+      return new TextDecoder().decode(bytes);
+    };
+
+    const clean = (value: string, max = 80): string => value.replace(/[\r\n\t]+/g, ' ').trim().slice(0, max);
+
+    function handleOpen(): void {
+      const params = new URLSearchParams(window.location.search);
+      const token = params.get('e') ?? '';
+
+      let email = '';
+      let name = '';
+      let campaign = '';
+
+      if (token.startsWith('b64.')) {
+        try {
+          const decoded = JSON.parse(decodeBase64Url(token.slice(4))) as { e?: string; n?: string; c?: string };
+          email = clean(String(decoded.e ?? ''), 160);
+          name = clean(String(decoded.n ?? ''));
+          campaign = clean(String(decoded.c ?? ''));
+        } catch {
+          /* malformed token: ignore, do not strip anything */
+        }
+      } else {
+        email = clean(token, 160);
+      }
+      if (!campaign) campaign = clean(params.get('c') ?? '');
+      if (!name) name = clean(params.get('n') ?? '');
+
+      if (!EMAIL_RE.test(email)) return;
+      email = email.toLowerCase();
+
+      const now = Date.now();
+      const landingPath = window.location.pathname;
+      const iso = new Date(now).toISOString();
+
+      // 1) Remember who opened the link so later pages (contact form) can prefill + attribute the lead.
+      store.set(ATTR_KEY, JSON.stringify({ email, name, campaign, landingPath, ts: iso }));
+
+      // 2) Strip tracking params from the address bar so copied/shared URLs stay clean and a refresh is not re-counted.
+      const rest = new URLSearchParams(window.location.search);
+      rest.delete('e');
+      rest.delete('c');
+      rest.delete('n');
+      const query = rest.toString();
+      try {
+        window.history.replaceState(null, '', window.location.pathname + (query ? `?${query}` : '') + window.location.hash);
+      } catch {
+        /* history API unavailable: harmless */
+      }
+
+      // 3) Count opens and notify at most once per dedupe window for the same recipient + campaign.
+      const dedupeKey = `fl:open:${campaign || '-'}:${email}`;
+      let state = { n: 0, t: 0 };
+      try {
+        const raw = store.get(dedupeKey);
+        if (raw) {
+          const parsed = JSON.parse(raw) as { n?: number; t?: number };
+          state = { n: Number(parsed.n) || 0, t: Number(parsed.t) || 0 };
+        }
+      } catch {
+        /* corrupt state: start fresh */
+      }
+
+      if (state.t && now - state.t < dedupeMs) return;
+
+      state = { n: state.n + 1, t: now };
+      store.set(dedupeKey, JSON.stringify(state));
+
+      if (!endpoint) return;
+
+      let visitorId = store.get(VISITOR_KEY) ?? '';
+      if (!visitorId) {
+        visitorId =
+          typeof crypto.randomUUID === 'function'
+            ? crypto.randomUUID()
+            : `${now.toString(36)}-${Math.random().toString(36).slice(2, 10)}`;
+        store.set(VISITOR_KEY, visitorId);
+      }
+
+      const payload = {
+        event: state.n > 1 ? 'email_link_reopen' : 'email_link_open',
+        email,
+        name,
+        campaign,
+        openCount: state.n,
+        page: landingPath,
+        pageTitle: clean(document.title, 160),
+        referrer: clean(document.referrer, 300),
+        ts: iso,
+        visitorId,
+      };
+
+      const headers: Record<string, string> = { 'Content-Type': 'application/json' };
+      const body =
+        provider === 'formspree'
+          ? {
+              _subject: `[${clean(window.location.host, 80)}] Email link opened: ${email}${campaign ? ` (${campaign})` : ''}`,
+              ...payload,
+            }
+          : payload;
+
+      if (provider === 'formspree') headers.Accept = 'application/json';
+
+      // Best-effort notification: never block or break the page if the sink is unreachable.
+      fetch(endpoint, {
+        method: 'POST',
+        mode: 'cors',
+        credentials: 'omit',
+        keepalive: true,
+        headers,
+        body: JSON.stringify(body),
+      }).catch(() => {});
+    }
+
+    handleOpen();
+  }
+
+  const hook = document.querySelector<HTMLElement>('[data-open-tracker]');
+  if (hook) initOpenTracker(hook);
+</script>

@@ -1,0 +1,524 @@
+{
+  "cta": {
+    "title": "Tell us the load, the site and the backup hours. We will size the battery.",
+    "text": "Share your daily energy use, peak demand, DC bus voltage and destination. Oliter's engineers reply with a recommended battery configuration, datasheet and quotation within one business day.",
+    "primaryLabel": "Request a Quote / RFQ",
+    "primaryHref": "/contact/#rfq",
+    "secondaryLabel": "Request a Datasheet",
+    "secondaryHref": "/contact/?intent=datasheet#rfq"
+  },
+  "home": {
+    "title": "Oliter Energy | LiFePO4 Batteries & Energy Storage Systems",
+    "metaDescription": "Oliter makes LiFePO4 home batteries, commercial and utility storage, lead-acid replacement packs, prismatic cells and EV power packs. Request a datasheet.",
+    "itemListName": "Oliter Energy battery and storage product families",
+    "hero": {
+      "eyebrow": "Energy storage and batteries",
+      "h1": "Energy storage built for the zero-carbon factory",
+      "lead": "From a 5.12 kWh wall-mounted home battery to a 2 MWh containerized BESS, OLITER designs and manufactures LiFePO4 storage, lead-acid replacement packs and EV power for solar, UPS and microgrid projects.",
+      "badges": [
+        "LiFePO4 storage",
+        "5.12 kWh – 2 MWh",
+        "80+ export countries",
+        "Residential · C&I · Utility",
+        "OEM&ODM"
+      ]
+    },
+    "facts": [
+      {
+        "value": "1998",
+        "label": "Founded in Gaoyou, Jiangsu"
+      },
+      {
+        "value": "50,000 m²",
+        "label": "Modern production base"
+      },
+      {
+        "value": "20+",
+        "label": "Industries served"
+      },
+      {
+        "value": "80+",
+        "label": "Countries and regions supplied"
+      }
+    ],
+    "offer": {
+      "eyebrow": "What we make",
+      "heading": "Four battery families, one manufacturing platform",
+      "answer": "Oliter manufactures four battery families: residential and commercial energy storage, LiFePO4 lead-acid replacement batteries and cells, and EV power battery packs. Capacities run from 1.28 kWh drop-in packs to 2 MWh containerized systems, supported by in-house pack assembly, BMS integration and export documentation.",
+      "listHeading": "Browse by battery family",
+      "listIntro": "Each family page explains where the products fit, the electrical and mechanical ratings available, and links to individual models with datasheets and RFQ support.",
+      "listLinkLabel": "View all {count} products"
+    },
+    "solutions": {
+      "eyebrow": "Solutions by application",
+      "heading": "Storage sized around the load, not the catalogue",
+      "linkLabel": "All solutions",
+      "cardLink": "Read the solution"
+    },
+    "plant": {
+      "eyebrow": "Inside Oliter",
+      "heading": "A 50,000 m² production base in Gaoyou, Jiangsu",
+      "linkLabel": "About Oliter"
+    },
+    "compliance": {
+      "eyebrow": "Certifications and compliance",
+      "heading": "Documentation that supports project approval",
+      "lead": "Oliter's quality and environmental systems, battery safety testing and transport documentation support buyer audits and project approvals. Request current certificate copies and test reports matched to the models you order.",
+      "badge": "Record",
+      "linkLabel": "All compliance records"
+    },
+    "guides": {
+      "eyebrow": "Guides and technical notes",
+      "heading": "Practical answers for engineers and buyers",
+      "lead": "Sizing, chemistry, application design and certification guides written for the questions that come up in real storage enquiries.",
+      "linkLabel": "All guides"
+    }
+  },
+  "productsIndex": {
+    "title": "Energy Storage & Battery Products | LiFePO4, BESS & EV Packs | Oliter",
+    "metaDescription": "Browse Oliter products: wall-mounted and stackable home batteries, rack and container BESS, LiFePO4 drop-in batteries, prismatic cells and EV power packs.",
+    "eyebrow": "Product range",
+    "h1": "Energy storage and battery products",
+    "lead": "Residential, commercial, utility, replacement and traction batteries — with the capacities, voltages and documents project teams ask for.",
+    "answer": "Oliter makes twelve core products across four families: wall-mounted and stackable LiFePO4 home batteries, low-voltage and high-voltage rack batteries, a megawatt-class containerized BESS, 12.8 V to 25.6 V lead-acid replacement packs, a 3.2 V 100 Ah prismatic cell, and electric motorcycle and EV battery packs.",
+    "families": {
+      "heading": "Browse by battery family",
+      "intro": "Each family page explains where the products fit and which voltages, capacities and enclosures are available.",
+      "cardLink": "View category"
+    },
+    "catalog": {
+      "eyebrow": "All models",
+      "heading": "Product catalogue",
+      "linkLabel": "Request datasheets for all models"
+    }
+  },
+  "categoryPage": {
+    "eyebrow": "Product category",
+    "modelsHeading": "Models in this family",
+    "allProductsLink": "All products",
+    "capabilitiesHeading": "Typical capabilities",
+    "helpHeading": "Not sure which model fits?",
+    "helpText": "Send the daily load, peak demand, backup hours, DC bus voltage and installation space. Oliter's engineers confirm the battery configuration, quantity and lead time in writing.",
+    "helpLink": "Read the ordering FAQ",
+    "othersHeading": "Other battery families"
+  },
+  "productPage": {
+    "imageAltSuffix": "Oliter battery product studio photograph",
+    "galleryAltSuffix": "product construction detail",
+    "quoteHeading": "Request this battery",
+    "quoteText": "Tell us the quantity, destination port, required voltage and project schedule. We reply with a datasheet, configuration proposal and price",
+    "resourcesHeading": "Need help selecting?",
+    "resourcesText": "Our technical guides explain system sizing, chemistry trade-offs and the data to send with an enquiry.",
+    "resources": [
+      {
+        "label": "How to size a battery storage system",
+        "href": "/guides/how-to-size-a-battery-storage-system/"
+      },
+      {
+        "label": "Lead-acid vs LiFePO4 batteries",
+        "href": "/guides/lead-acid-vs-lifepo4-batteries/"
+      },
+      {
+        "label": "IEC 62619 and UN 38.3 explained",
+        "href": "/guides/iec-62619-un383-battery-certifications/"
+      }
+    ]
+  },
+  "solutionsIndex": {
+    "title": "Battery Storage Solutions | Data Center, Telecom & Solar | Oliter",
+    "metaDescription": "Battery storage for data centers, telecom base stations and solar-plus-storage microgrids. Recommended Oliter batteries, sizing inputs and design checklists.",
+    "jsonLdName": "Oliter Battery Storage Solutions by Application",
+    "eyebrow": "Solutions by application",
+    "h1": "Battery storage solutions by application",
+    "lead": "Every site asks something different of a battery. These guides map the load profile, runtime and environmental requirements of common applications to battery families, configurations and documentation, so your RFQ starts from the duty rather than a catalogue number.",
+    "answer": "Oliter supplies battery storage for three core applications: data center and UPS backup, telecom base station and remote-site power, and solar-plus-storage microgrids for commercial and industrial sites. Each solution pairs recommended battery models with the runtime, voltage, environmental and documentation requirements that decide the final configuration."
+  },
+  "solutionPage": {
+    "quoteHeading": "Share your load profile",
+    "quoteText": "Send the critical load, required runtime, DC bus voltage and site conditions. We will return a matched battery proposal with datasheets and sizing notes."
+  },
+  "complianceIndex": {
+    "title": "Compliance & Certifications | ISO 9001, IEC 62619, UN 38.3 | Oliter",
+    "metaDescription": "Oliter compliance topics: ISO 9001 and ISO 14001 management systems, IEC 62619 battery safety, UN 38.3 transport testing, and CE, TUV and UL certifications.",
+    "jsonLdName": "Oliter Compliance and Certifications",
+    "eyebrow": "Compliance",
+    "h1": "Certifications and compliance",
+    "lead": "Summary records for the management systems, battery safety tests, transport tests and product certifications that support buyer qualification and project approval. Current certificate copies and report numbers are matched to your ordered models on request.",
+    "answer": "Oliter publishes four compliance topics: ISO 9001 and ISO 14001 management systems, IEC 62619 battery safety testing, UN 38.3 transport testing, and CE, TUV and UL product certifications. Summary statements are listed here; current certificate copies, report numbers, issuing bodies and validity dates are supplied on request for the exact models ordered.",
+    "recordsHeading": "Compliance records",
+    "docsEyebrow": "With every order",
+    "docsHeading": "How we document each shipment",
+    "docsLead": "A certificate matters most when it connects to the exact battery in your project. Each order is supported by a document set that references the model, serial number and approved specification.",
+    "docsFootnote": "Need to verify a certificate or complete a vendor questionnaire?",
+    "docsFootnoteLink": "Contact our quality team",
+    "docsFootnoteTail": "— we reply within one business day.",
+    "orderDocs": [
+      {
+        "title": "Datasheet and approved specification",
+        "text": "A model-specific datasheet with electrical, mechanical and environmental ratings, plus the approved drawing or configuration sheet for custom packs."
+      },
+      {
+        "title": "Test and inspection records",
+        "text": "Routine cell voltage, internal resistance, insulation and capacity checks recorded against the module or pack serial number before dispatch."
+      },
+      {
+        "title": "Transport documents",
+        "text": "UN 38.3 test summary, safety data sheet, packing list and Class 9 dangerous-goods paperwork prepared for ocean, rail or road shipment."
+      },
+      {
+        "title": "Compliance declaration",
+        "text": "A declaration of conformity or RoHS statement covering the supplied models, with certificate copies matched to the destination market."
+      }
+    ],
+    "cta": {
+      "title": "Need a certificate copy for your project file?",
+      "text": "Tell us the battery models and destination market. We will send the matching compliance records, test-report samples and documentation checklist.",
+      "primaryLabel": "Request Documents",
+      "primaryHref": "/contact/#rfq",
+      "secondaryLabel": "Browse Products",
+      "secondaryHref": "/products/"
+    }
+  },
+  "guidesIndex": {
+    "title": "Battery Storage Guides: Sizing, Chemistry & Compliance | Oliter",
+    "metaDescription": "Practical guides to battery storage sizing, lead-acid versus LiFePO4, BESS selection for data centers, solar-storage design and key safety certifications.",
+    "jsonLdName": "Oliter Battery Storage Guides and Technical Resources",
+    "eyebrow": "Guides and technical notes",
+    "h1": "Battery storage guides and technical resources",
+    "lead": "Plain-language answers to the questions that come up in real storage enquiries — written for engineers, distributors and project buyers.",
+    "answer": "This library collects Oliter's engineering guides on storage sizing, battery chemistry selection, data center backup, solar-storage design and compliance documentation. Each article opens with a direct answer, then explains the trade-offs and the data to check on a datasheet. Start with the sizing guide, or compare lead-acid and LiFePO4 for your application.",
+    "cta": {
+      "title": "Have a sizing question that is not covered here?",
+      "text": "Send us the load profile and site conditions and our engineers will answer directly — and show the reasoning so your team can check it.",
+      "primaryLabel": "Ask our engineers",
+      "primaryHref": "/contact/#rfq",
+      "secondaryLabel": "See all FAQs",
+      "secondaryHref": "/faq/"
+    }
+  },
+  "faqPage": {
+    "title": "Energy Storage Ordering, Technical & Shipping FAQ | Oliter",
+    "metaDescription": "Answers on Oliter battery MOQ, lead times, payment terms, battery selection, BMS integration, certifications, UN 38.3 shipping, warranty and technical support.",
+    "eyebrow": "Help centre",
+    "h1": "Energy storage and battery ordering FAQ",
+    "lead": "Straight answers on ordering, technical selection, quality documents and shipping. If your question is not here, send it to our engineers and we will reply with the reasoning.",
+    "answer": "Minimum order quantities, lead times and payment terms depend on the model, configuration and destination, so they are confirmed in each quotation. Standard packs are typically quoted in pallet quantities, while custom battery packs and containerized projects are priced from the specification. Technical selection, compliance documents and shipping requirements are covered in the sections below.",
+    "stillHeading": "Still have a question?",
+    "stillText": "Send your load profile, battery voltage, capacity, quantity and destination. Our engineers will answer with a specific recommendation instead of a generic reply."
+  },
+  "contactPage": {
+    "title": "Contact Oliter | Request a Battery Quote or Datasheet",
+    "metaDescription": "Send your battery requirement to Oliter. Request a quote, datasheet or technical review by email, WhatsApp or the RFQ form. We reply within one business day.",
+    "eyebrow": "Contact and RFQ",
+    "h1": "Request a battery quote or datasheet",
+    "lead": "Tell us what the battery has to power and for how long. Oliter's engineers confirm the configuration and come back with a datasheet, price and lead time",
+    "answer": "Send your enquiry by email, WhatsApp or the RFQ form on this page. Include the load in kW, backup hours, DC bus voltage, daily energy use, quantity and destination so our engineers can confirm the battery model and quote accurately. We reply with a datasheet and proposal within one business day.",
+    "nextSteps": [
+      {
+        "title": "We review your load profile",
+        "text": "An engineer checks the load, runtime, voltage and site conditions against the product range and flags anything missing before quoting."
+      },
+      {
+        "title": "You receive a configuration and proposal",
+        "text": "We reply within one business day with the recommended battery model, quantity, price, lead time and the relevant datasheet."
+      },
+      {
+        "title": "Specification approval before production",
+        "text": "For every order we send the configuration sheet and drawing for approval, then keep you updated at each production milestone."
+      }
+    ],
+    "usefulPages": [
+      {
+        "label": "How to size a battery storage system",
+        "href": "/guides/how-to-size-a-battery-storage-system/"
+      },
+      {
+        "label": "Lead-acid vs LiFePO4 batteries",
+        "href": "/guides/lead-acid-vs-lifepo4-batteries/"
+      },
+      {
+        "label": "Ordering and shipping FAQ",
+        "href": "/faq/"
+      },
+      {
+        "label": "Compliance and certifications",
+        "href": "/compliance/"
+      }
+    ]
+  },
+  "notFound": {
+    "title": "Page Not Found | Oliter Energy",
+    "metaDescription": "The page you requested does not exist. Browse Oliter battery and energy storage products, solutions, compliance records and technical guides.",
+    "h1": "Page not found",
+    "lead": "The page you requested may have been moved or renamed. Use the links below to find a battery product, a technical guide or our contact details."
+  },
+  "ui": {
+    "common": {
+      "skipToContent": "Skip to main content",
+      "demoLabel": "Demo",
+      "quickAnswer": "Quick answer",
+      "getQuote": "Get a Quote / RFQ",
+      "browseProducts": "Browse Products",
+      "allProducts": "All products",
+      "askEngineers": "Ask our engineers",
+      "viewDetails": "View details",
+      "viewDetailsAria": "View details for {title}",
+      "datasheetLink": "Datasheet (PDF)",
+      "downloadDatasheetAria": "Download datasheet for {title}",
+      "productImageAlt": "{title} — product illustration",
+      "pdfBadge": "PDF",
+      "updatedPrefix": "Updated",
+      "minRead": "min read",
+      "faqHeading": "Frequently asked questions",
+      "numberPrefix": "No."
+    },
+    "nav": {
+      "home": "Home",
+      "products": "Products",
+      "solutions": "Solutions",
+      "compliance": "Compliance",
+      "guides": "Guides",
+      "about": "About",
+      "faq": "FAQ",
+      "contact": "Contact",
+      "breadcrumbAria": "Breadcrumb"
+    },
+    "header": {
+      "quoteCta": "Get a Quote",
+      "mobileQuoteCta": "Get a Quote / RFQ",
+      "faqLink": "FAQ",
+      "primaryNavAria": "Primary",
+      "mobileNavAria": "Mobile",
+      "openMenuAria": "Open navigation menu"
+    },
+    "footer": {
+      "sitemap": "Sitemap",
+      "contact": "Contact",
+      "whatsappPrefix": "WhatsApp: "
+    },
+    "ctaBand": {
+      "eyebrow": "Next step"
+    },
+    "home": {
+      "heroSince": "since",
+      "inShortLabel": "In short",
+      "primaryCta": {
+        "label": "Request a Quote / RFQ",
+        "href": "/contact/#rfq"
+      },
+      "secondaryCta": {
+        "label": "Browse Products",
+        "href": "/products/"
+      }
+    },
+    "about": {
+      "breadcrumb": "About",
+      "eyebrow": "About {brand}",
+      "primaryCta": {
+        "label": "Start a Conversation",
+        "href": "/contact/#rfq"
+      },
+      "secondaryCta": {
+        "label": "Certifications",
+        "href": "/compliance/"
+      },
+      "factsAria": "Company facts",
+      "storyEyebrow": "Our story",
+      "capabilitiesEyebrow": "Capabilities",
+      "capabilitiesHeading": "What we do in-house",
+      "qualityEyebrow": "Quality",
+      "marketsEyebrow": "Export markets",
+      "visitHeading": "Visit or contact us",
+      "contactLabels": {
+        "address": "Address",
+        "email": "Email",
+        "phone": "Phone",
+        "hours": "Hours",
+        "whatsapp": "WhatsApp"
+      }
+    },
+    "notFound": {
+      "errorCode": "Error 404",
+      "homeCta": {
+        "label": "Back to Home",
+        "href": "/"
+      },
+      "productsCta": {
+        "label": "Browse Products",
+        "href": "/products/"
+      },
+      "contactCta": {
+        "label": "Contact Us",
+        "href": "/contact/"
+      },
+      "guidesLink": "Guides",
+      "faqLink": "FAQ"
+    },
+    "faq": {
+      "breadcrumb": "FAQ",
+      "topicsAria": "FAQ topics",
+      "primaryCta": {
+        "label": "Ask our engineers",
+        "href": "/contact/#rfq"
+      },
+      "secondaryCta": {
+        "label": "Read the guides",
+        "href": "/guides/"
+      }
+    },
+    "productsIndex": {
+      "categoriesAria": "Product categories",
+      "modelSingular": "model",
+      "modelPlural": "models"
+    },
+    "categoryPage": {
+      "seeTheModel": "See the model",
+      "seeModels": "See {count} models"
+    },
+    "productPage": {
+      "requestDatasheet": "Request Datasheet",
+      "downloadsLabel": "Downloads:",
+      "featuresHeading": "Key features",
+      "specsHeading": "Technical specifications",
+      "specsIntro": "Standard configuration shown. Values are subject to the approved drawing and the pressure-temperature rating table for the selected materials.",
+      "applicationsHeading": "Typical applications",
+      "certificationsHeading": "Certifications and standards",
+      "certificationsTextPrefix": "The following marks and standards apply to the standard configuration. See the",
+      "certificationsLinkLabel": "compliance page",
+      "certificationsTextSuffix": "for certificate numbers and scope statements.",
+      "documentsHeading": "Documents",
+      "docMeta": "PDF document — opens in a new tab or downloads",
+      "downloadLabel": "Download",
+      "contactEmailLabel": "Email:",
+      "contactPhoneLabel": "Phone:",
+      "contactWhatsappLabel": "WhatsApp:",
+      "relatedHeading": "Related products"
+    },
+    "solutionsIndex": {
+      "readLink": "Read the solution"
+    },
+    "solutionPage": {
+      "eyebrow": "Industry solution",
+      "industriesAria": "Industries served",
+      "statsHeading": "Package at a glance",
+      "productsHeading": "Recommended products"
+    },
+    "complianceIndex": {
+      "recordBadge": "Record",
+      "certificateNumber": "Certificate number",
+      "validUntil": "Valid until",
+      "issuedBy": "Issued by",
+      "viewRecord": "View certificate record",
+      "pdfCopy": "PDF copy"
+    },
+    "complianceDetail": {
+      "eyebrow": "Certification record",
+      "cardTitle": "Certificate record",
+      "downloadPrefix": "Download",
+      "lastReviewedPrefix": "Last reviewed",
+      "documentReferenceLabel": "Document reference",
+      "recordLabels": {
+        "certificate": "Certificate",
+        "certificateNumber": "Certificate number",
+        "issuedBy": "Issued by",
+        "validFrom": "Valid from",
+        "validUntil": "Valid until",
+        "scope": "Scope"
+      },
+      "documentsHeading": "Documents",
+      "coveredHeading": "Covered products",
+      "promo": {
+        "title": "Need this certificate for a tender?",
+        "text": "Send the project name and required document list. We will prepare the matching certificate copies and test-report samples.",
+        "buttonLabel": "Request Documents",
+        "buttonHref": "/contact/#rfq",
+        "secondaryLabel": "All certificate records",
+        "secondaryHref": "/compliance/"
+      }
+    },
+    "guidesIndex": {
+      "readLink": "Read the guide"
+    },
+    "guidePage": {
+      "byline": "By the {brand} engineering team",
+      "topicsAria": "Topics",
+      "backLink": "Back to all guides",
+      "productsHeading": "Products mentioned in this guide"
+    },
+    "contact": {
+      "breadcrumb": "Contact",
+      "formHeading": "Send an enquiry",
+      "formIntro": "Just your email is enough to get started — everything else is optional. Attachments such as line lists or drawings can be sent by email after you submit.",
+      "labels": {
+        "name": "Full name",
+        "company": "Company",
+        "email": "Business email",
+        "phone": "Phone / WhatsApp",
+        "country": "Country or destination port",
+        "intent": "Enquiry type",
+        "product": "Product of interest",
+        "quantity": "Quantity",
+        "message": "Your requirement",
+        "messageOptional": "(optional)"
+      },
+      "placeholders": {
+        "name": "Jane Miller",
+        "company": "Company or project name",
+        "email": "you@company.com",
+        "phone": "+1 555 000 0000",
+        "country": "e.g. Germany, Hamburg",
+        "quantity": "e.g. 20 pcs, 1 line item",
+        "message": "Tell us the capacity, voltage, application, quantity or anything else that matters — a few words is enough.",
+        "productEmpty": "Not sure yet — help me select"
+      },
+      "intents": [
+        {
+          "value": "rfq",
+          "label": "Get a quote / RFQ"
+        },
+        {
+          "value": "datasheet",
+          "label": "Request a datasheet"
+        },
+        {
+          "value": "technical",
+          "label": "Technical question"
+        },
+        {
+          "value": "other",
+          "label": "Other"
+        }
+      ],
+      "honeypotLabel": "Leave this field empty",
+      "consent": "I agree that {brand} may use these details to respond to my enquiry.",
+      "submitLabel": "Send Enquiry",
+      "preferEmail": "Prefer email? Write to",
+      "fallbackTitle": "Your enquiry is ready to send by email",
+      "fallbackBody": "If the online form could not be delivered, your answers have been prepared as an email draft to {email}. Open the draft and press send — nothing is lost.",
+      "fallbackOpenLabel": "Open email draft",
+      "fallbackCopyLabel": "Copy enquiry text",
+      "fallbackCopiedLabel": "Copied to clipboard",
+      "fallbackCopyFailedLabel": "Select the text above and copy manually",
+      "fallbackDirectWrite": "You can also write to us directly at {email}.",
+      "detailsHeading": "Contact details",
+      "detailsTags": {
+        "email": "Email",
+        "phone": "Phone",
+        "whatsapp": "WhatsApp",
+        "factory": "Factory"
+      },
+      "detailsEmailNote": "Sales and RFQ desk",
+      "whatsappButton": "Message us on WhatsApp",
+      "nextStepsHeading": "What happens next",
+      "usefulPagesHeading": "Useful pages before you send",
+      "messages": {
+        "emailRequired": "Please enter your email address so we can reply to you.",
+        "emailInvalid": "This email does not look right. Please check it and try again.",
+        "notConfigured": "Online form delivery is not configured yet. Your enquiry has been prepared as an email draft below.",
+        "sending": "Sending your enquiry...",
+        "success": "Thank you. Your enquiry has been sent and we will reply within one business day.",
+        "failed": "We could not deliver the form automatically. Your enquiry has been prepared as an email draft below, or email us directly at {email}."
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+---
+import { ui } from '@/lib/ui';
+
+interface Props {
+  text: string;
+  label?: string;
+}
+
+const { text, label = ui.common.quickAnswer } = Astro.props;
+---
+
+<aside
+  class="relative overflow-hidden rounded-xl border border-slate-200 border-l-4 border-l-accent bg-slate-50/80 p-5 sm:p-6"
+  data-answer-first
+  aria-label={label}
+>
+  <p class="flex items-center gap-2 text-[0.7rem] font-bold uppercase tracking-[0.16em] text-accent">
+    <svg width="14" height="14" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+      <path d="M10 2l2.2 5.1L18 8l-4 3.9.9 5.6L10 14.8 5.1 17.5 6 11.9 2 8l5.8-.9L10 2z" fill="currentColor"></path>
+    </svg>
+    {label}
+  </p>
+  <p class="mt-2.5 text-[1.05rem] leading-relaxed text-slate-800 sm:text-lg">{text}</p>
+</aside>

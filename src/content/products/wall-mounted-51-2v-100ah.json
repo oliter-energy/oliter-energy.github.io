@@ -1,0 +1,59 @@
+{
+  "title": "Wall-Mounted LiFePO4 Battery — 51.2V 100Ah",
+  "slug": "wall-mounted-51-2v-100ah",
+  "category": "residential-energy-storage",
+  "summary": "The Oliter wall-mounted battery is a 51.2 V 100 Ah LiFePO4 unit storing 5.12 kWh in an IP55 enclosure for outdoor or utility-room installation. A 0.5C maximum charge rate and 1.0C maximum discharge rate suit daily solar self-consumption and backup loads. Square aluminium-cased 3.2 V cells and intelligent system control support long service life.",
+  "featuredImage": "/images/products/wall-mounted-51-2v-100ah.jpg",
+  "gallery": [],
+  "certifications": ["CE / TUV certification per model", "IEC 62619 test documentation on request", "UN 38.3 transport documentation"],
+  "attachments": [
+    { "label": "Datasheet (PDF)", "file": "/docs/oliter-wall-mounted-51-2v-100ah-datasheet.pdf" }
+  ],
+  "specs": [
+    { "label": "Battery Type", "value": "LiFePO4 (lithium-ion), 16S LiFePO4" },
+    { "label": "Model Reference", "value": "51.2V 100Ah" },
+    { "label": "Nominal Voltage", "value": "51.2 V" },
+    { "label": "Rated Capacity", "value": "100 Ah" },
+    { "label": "Rated Energy", "value": "5,120 Wh (5.12 kWh)" },
+    { "label": "Charge Cut-off Voltage", "value": "56.8 V" },
+    { "label": "Discharge Cut-off Voltage", "value": "44.8 V" },
+    { "label": "Max. Charge / Discharge Rate", "value": "0.5C (50 A) / 1.0C (100 A)" },
+    { "label": "Internal Resistance", "value": "30 ± 0.05 mΩ" },
+    { "label": "Enclosure Protection", "value": "IP55, suitable for outdoor placement" },
+    { "label": "Dimensions (W × D × H)", "value": "675 × 475 × 186 mm" },
+    { "label": "Weight", "value": "53 ± 0.20 kg" },
+    { "label": "Cell Construction", "value": "3.2 V 100 Ah square aluminium-cased cells" }
+  ],
+  "highlights": [
+    "IP55 waterproof enclosure rated for outdoor placement",
+    "3.2 V 100 Ah square aluminium-cased LiFePO4 cells",
+    "Intelligent system control with 0.5C charge and 1.0C discharge",
+    "Extruded enclosure design for longer service life",
+    "Compact 675 × 475 × 186 mm wall-mounted footprint"
+  ],
+  "applications": [
+    "Household solar self-consumption and backup",
+    "Off-grid cabins and remote homes",
+    "Small commercial backup power",
+    "CCTV, street lighting and monitoring stations",
+    "Residential retrofits with limited floor space"
+  ],
+  "relatedProducts": ["stackable-204-8v-100ah", "slim-stackable-153-6v-100ah", "drop-in-25-6v-120ah"],
+  "faq": [
+    {
+      "question": "Can the wall-mounted battery be installed outdoors?",
+      "answer": "The enclosure is rated IP55 and the datasheet lists it for outdoor placement. Mount it vertically on a wall that can carry the 53 kg unit, keep it out of standing water and direct flooding, avoid continuous direct sunlight where possible, and follow the installation clearances in the product manual."
+    },
+    {
+      "question": "What inverter voltage window does it need?",
+      "answer": "The battery charges to a 56.8 V cut-off and discharges to 44.8 V, so the inverter or hybrid charger must be configurable for a 51.2 V LiFePO4 pack with those limits. Send your inverter model and we will confirm the compatible charge and discharge settings before order."
+    }
+  ],
+  "order": 1,
+  "featured": true,
+  "seoTitle": "51.2V 100Ah Wall-Mounted LiFePO4 Battery | 5.12 kWh | Oliter",
+  "metaDescription": "Oliter 51.2V 100Ah wall-mounted LiFePO4 battery: 5.12 kWh, IP55 enclosure, 0.5C charge, 1.0C discharge, 56.8V charge and 44.8V cut-off. View specs.",
+  "noindex": false,
+  "published": true,
+  "lastmod": "2026-12-19"
+}

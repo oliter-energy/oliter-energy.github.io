@@ -1,0 +1,52 @@
+---
+import site from '@/data/site.json';
+import { absUrl } from '@/lib/seo';
+
+interface Props {
+  title: string;
+  description: string;
+  /** undefined = current path; null = omit canonical (used by 404). */
+  canonicalPath?: string | null;
+  noindex?: boolean;
+  ogType?: 'website' | 'article' | 'product';
+  ogImage?: string;
+}
+
+const {
+  title,
+  description,
+  canonicalPath,
+  noindex = false,
+  ogType = 'website',
+  ogImage = site.ogImage.path,
+} = Astro.props;
+
+const canonical = canonicalPath === null ? null : absUrl(canonicalPath ?? Astro.url.pathname);
+const ogImageUrl = absUrl(ogImage);
+---
+
+<title>{title}</title>
+<meta name="description" content={description} />
+{canonical && <link rel="canonical" href={canonical} />}
+{noindex
+  ? <meta name="robots" content="noindex, follow" />
+  : <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />}
+{canonical && !noindex && <link rel="alternate" hreflang="en" href={canonical} />}
+{canonical && !noindex && <link rel="alternate" hreflang="x-default" href={canonical} />}
+<meta name="theme-color" content={site.theme.brand} />
+
+<meta property="og:site_name" content={site.legalName} />
+<meta property="og:type" content={ogType === 'product' ? 'website' : ogType} />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={description} />
+{canonical && <meta property="og:url" content={canonical} />}
+<meta property="og:image" content={ogImageUrl} />
+<meta property="og:image:width" content={String(site.ogImage.width)} />
+<meta property="og:image:height" content={String(site.ogImage.height)} />
+<meta property="og:image:alt" content={site.ogImage.alt} />
+<meta property="og:locale" content="en_US" />
+
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={title} />
+<meta name="twitter:description" content={description} />
+<meta name="twitter:image" content={ogImageUrl} />

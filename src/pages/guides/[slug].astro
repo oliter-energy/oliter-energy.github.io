@@ -1,0 +1,141 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { render } from 'astro:content';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import AnswerBox from '@/components/AnswerBox.astro';
+import FaqList from '@/components/FaqList.astro';
+import ProductCard from '@/components/ProductCard.astro';
+import CtaBand from '@/components/CtaBand.astro';
+import { getGuides, getProducts, pickProducts, type GuideEntry } from '@/lib/content';
+import { faqLd, techArticleLd, isoDate, formatDate } from '@/lib/seo';
+import site from '@/data/site.json';
+import { fill, ui } from '@/lib/ui';
+
+export const getStaticPaths: GetStaticPaths = async () => {
+  const guides = await getGuides();
+  return guides.map((guide) => ({
+    params: { slug: guide.id },
+    props: { guide },
+  }));
+};
+
+interface Props {
+  guide: GuideEntry;
+}
+
+const { guide } = Astro.props;
+const g = guide.data;
+const { Content } = await render(guide);
+const products = await getProducts();
+const related = pickProducts(products, g.relatedProducts);
+
+const path = `/guides/${guide.id}/`;
+const breadcrumbs = [
+  { name: ui.nav.home, href: '/' },
+  { name: ui.nav.guides, href: '/guides/' },
+  { name: g.title, href: path },
+];
+const lastmod = isoDate(g.lastmod);
+---
+
+<BaseLayout
+  title={g.seoTitle}
+  description={g.metaDescription}
+  canonicalPath={g.canonicalUrl ?? path}
+  noindex={g.noindex}
+  ogType="article"
+  breadcrumbs={breadcrumbs}
+  jsonLd={[
+    techArticleLd({
+      url: path,
+      headline: g.title,
+      description: g.metaDescription,
+      date: lastmod,
+      section: g.category,
+      tags: g.tags,
+    }),
+    ...(g.faq.length > 0 ? [faqLd(g.faq)] : []),
+  ]}
+>
+  <Breadcrumbs items={breadcrumbs} />
+
+  <header class="border-b border-slate-100 bg-slate-50">
+    <div class="wrap py-10 lg:py-14">
+      <div class="mx-auto max-w-3xl">
+        <p class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs font-semibold uppercase tracking-[0.14em] text-accent">
+          <span>{g.category}</span>
+          <span class="text-slate-300" aria-hidden="true">/</span>
+          <span class="text-slate-500">{g.readingTime} {ui.common.minRead}</span>
+        </p>
+        <h1 class="mt-3 text-3xl font-bold leading-tight sm:text-4xl">{g.title}</h1>
+        <p class="mt-3 text-sm text-slate-500">
+          {ui.common.updatedPrefix} <time datetime={lastmod}>{formatDate(g.lastmod)}</time> · {fill(ui.guidePage.byline, { brand: site.brand })}
+        </p>
+        <div class="mt-6">
+          <AnswerBox label={ui.common.quickAnswer} text={g.summary} />
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <article class="py-12 lg:py-16">
+    <div class="wrap">
+      <div class="mx-auto max-w-3xl">
+        <div class="article-body">
+          <Content />
+        </div>
+
+        {
+          g.faq.length > 0 && (
+            <section class="mt-14" aria-labelledby="guide-faq">
+              <h2 id="guide-faq" class="text-2xl font-bold">{ui.common.faqHeading}</h2>
+              <div class="mt-5">
+                <FaqList items={g.faq} />
+              </div>
+            </section>
+          )
+        }
+
+        {
+          g.tags.length > 0 && (
+            <ul class="mt-10 flex flex-wrap gap-2" aria-label={ui.guidePage.topicsAria}>
+              {g.tags.map((tag) => (
+                <li class="rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-xs font-semibold text-slate-600">
+                  {tag}
+                </li>
+              ))}
+            </ul>
+          )
+        }
+
+        <div class="mt-10 border-t border-slate-200 pt-8">
+          <a href="/guides/" class="link-arrow text-sm">
+            <svg width="15" height="15" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M16 10H5m0 0l4.2-4.2M5 10l4.2 4.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            {ui.guidePage.backLink}
+          </a>
+        </div>
+      </div>
+    </div>
+  </article>
+
+  {
+    related.length > 0 && (
+      <section class="border-t border-slate-100 bg-slate-50 py-14 lg:py-18">
+        <div class="wrap">
+          <div class="flex items-end justify-between gap-4">
+            <h2 class="text-2xl font-bold">{ui.guidePage.productsHeading}</h2>
+            <a href="/products/" class="link-arrow text-sm">{ui.common.allProducts}</a>
+          </div>
+          <div class="mt-7 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {related.map((rp) => <ProductCard product={rp} />)}
+          </div>
+        </div>
+      </section>
+    )
+  }
+
+  <CtaBand />
+</BaseLayout>

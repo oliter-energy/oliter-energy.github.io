@@ -1,0 +1,63 @@
+{
+  "title": "MW-Level Containerized Battery Energy Storage System",
+  "slug": "containerized-bess-mw",
+  "category": "commercial-utility-storage",
+  "summary": "Oliter's containerized BESS packages battery racks, power conversion, energy management and forced-air cooling into an outdoor 20 to 40 ft container. Energy-type modules span 50 kW / 500 kWh to 250 kW / 2 MWh; power-type modules span 250 kW / 250 kWh to 1 MW / 1 MWh. Three-phase output, at least 90% system efficiency and 3,000-cycle life support utility and C&I projects.",
+  "featuredImage": "/images/products/containerized-bess-mw.jpg",
+  "gallery": [],
+  "certifications": ["CE / TUV certification per model", "IEC 62619 test documentation on request", "UN 38.3 transport documentation"],
+  "attachments": [
+    { "label": "Datasheet (PDF)", "file": "/docs/oliter-containerized-bess-mw-datasheet.pdf" }
+  ],
+  "specs": [
+    { "label": "Energy-type Configurations", "value": "50 kW / 500 kWh; 100 kW / 1 MWh; 250 kW / 2 MWh" },
+    { "label": "Power-type Configurations", "value": "250 kW / 250 kWh; 500 kW / 500 kWh; 1 MW / 1 MWh" },
+    { "label": "Rated Grid Voltage", "value": "380 V / 220 V (480 V / 220 V)" },
+    { "label": "Allowed Grid Voltage Range", "value": "85% to 110% of rated voltage" },
+    { "label": "Rated Grid Frequency", "value": "50 Hz (60 Hz)" },
+    { "label": "Allowed Frequency Range", "value": "48.5–50.5 Hz / 59–60.5 Hz" },
+    { "label": "Output Connection", "value": "Three-phase four-wire" },
+    { "label": "Voltage Total Harmonic Distortion", "value": "< 3%" },
+    { "label": "Current Total Harmonic Distortion", "value": "< 4.5%" },
+    { "label": "Energy Conversion Efficiency", "value": "≥ 90% (total system efficiency)" },
+    { "label": "Cooling Method", "value": "Forced air cooling" },
+    { "label": "Operating Temperature", "value": "-20 °C to +60 °C" },
+    { "label": "Recommended Storage Temperature", "value": "-10 °C to +45 °C" },
+    { "label": "Relative Humidity", "value": "< 90%, non-condensing" },
+    { "label": "Installation", "value": "Outdoor, 20 to 40 ft container, customised" },
+    { "label": "Cycle Life", "value": "≥ 3,000 cycles at 70% capacity" }
+  ],
+  "highlights": [
+    "Energy-type and power-type configurations from 250 kWh to 2 MWh",
+    "Outdoor 20 to 40 ft container customised to the site",
+    "Three-phase four-wire output at 380/220 V or 480/220 V and 50/60 Hz",
+    "Voltage THD below 3% and current THD below 4.5%",
+    "Forced-air cooling for -20 °C to +60 °C operation",
+    "Cycle life of at least 3,000 cycles at 70% capacity"
+  ],
+  "applications": [
+    "Utility-scale solar and wind firming",
+    "Commercial and industrial peak shaving",
+    "Microgrids and weak-grid or island sites",
+    "Backup power for industrial parks",
+    "Data-center campus energy storage"
+  ],
+  "relatedProducts": ["hv-rack-204-8v-100ah", "rack-51-2v-100ah", "standard-battery-pack"],
+  "faq": [
+    {
+      "question": "What is the difference between the energy-type and power-type configurations?",
+      "answer": "Energy-type configurations pair a lower power rating with a larger energy capacity for 1 to 4-hour discharge duties such as peak shaving and solar shifting, for example 250 kW / 2 MWh. Power-type configurations pair higher power with shorter duration, such as 1 MW / 1 MWh, for high-power backup, frequency support and rapid load changes."
+    },
+    {
+      "question": "Can the container be customised for the site and grid?",
+      "answer": "The datasheet specifies outdoor installation in a customised 20 to 40 ft container, with 380/220 V or 480/220 V output and 50 Hz or 60 Hz grid frequency. Send the site ambient temperature, altitude, grid voltage and required capacity so Oliter can confirm the container layout and cooling design."
+    }
+  ],
+  "order": 6,
+  "featured": true,
+  "seoTitle": "MW-Level Containerized Battery Energy Storage System | Oliter",
+  "metaDescription": "Oliter MW-level containerized BESS: 500 kWh–2 MWh energy-type or 250 kWh–1 MWh power-type modules, 380/220V output, ≥90% efficiency. View specs.",
+  "noindex": false,
+  "published": true,
+  "lastmod": "2026-12-19"
+}

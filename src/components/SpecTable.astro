@@ -1,0 +1,31 @@
+---
+import { ui } from '@/lib/ui';
+
+interface Props {
+  specs: { label: string; value: string }[];
+  caption?: string;
+}
+
+const { specs, caption = ui.productPage.specsHeading } = Astro.props;
+---
+
+<div class="overflow-x-auto rounded-xl border border-slate-200">
+  <table class="w-full border-collapse text-left text-[0.925rem] leading-snug">
+    <caption class="sr-only">{caption}</caption>
+    <tbody>
+      {specs.map((spec, index) => (
+        <tr class={index % 2 === 0 ? 'bg-white' : 'bg-slate-50'}>
+          <th
+            scope="row"
+            class="w-2/5 border-b border-slate-100 px-4 py-3.5 align-top font-semibold text-brand-dark sm:px-5"
+          >
+            {spec.label}
+          </th>
+          <td class="border-b border-slate-100 px-4 py-3.5 align-top text-slate-600 sm:px-5">
+            {spec.value}
+          </td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</div>

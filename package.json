@@ -1,0 +1,31 @@
+{
+  "name": "trade-site",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Oliter Energy static export site (Astro + TypeScript + Tailwind CSS) with inquiry relay server for WeCom group robot.",
+  "scripts": {
+    "dev": "astro dev",
+    "predev": "node scripts/build-image-manifest.mjs",
+    "prebuild": "node scripts/build-image-manifest.mjs",
+    "build": "astro build && node scripts/verify-seo.mjs",
+    "preview": "astro preview",
+    "start": "node server/serve.mjs",
+    "serve": "node server/serve.mjs",
+    "verify:seo": "node scripts/verify-seo.mjs",
+    "check:content": "node scripts/verify-seo.mjs --content-only",
+    "links:tracked": "node scripts/make-tracked-link.mjs",
+    "assets:manifest": "node scripts/build-image-manifest.mjs",
+    "publish:gh": "node scripts/publish-gh.mjs"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.5.2",
+    "tailwindcss": "^4.3.5"
+  },
+  "devDependencies": {
+    "pdfkit": "^0.21.0",
+    "sharp": "^0.34.0",
+    "typescript": "^5.9.0"
+  }
+}

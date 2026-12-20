@@ -1,0 +1,85 @@
+{
+  "title": "About Oliter",
+  "h1": "Battery Storage and Power Systems Manufactured in Gaoyou, China",
+  "summary": "Jiangsu Oliter Energy Technology Co., Ltd. is a Gaoyou-based manufacturer of LiFePO4 energy storage batteries, lead-acid replacement packs, prismatic cells and EV power packs. Founded in 1998, Oliter operates a 50,000 m² production base and supplies residential, commercial, utility and transport customers in more than 60 countries, supported by in-house pack assembly, BMS integration and export documentation.",
+  "seoTitle": "About Oliter | Energy Storage Manufacturer in Gaoyou, China",
+  "metaDescription": "Oliter Energy: founded 1998 in Gaoyou, Jiangsu; 50,000 m² production base; LiFePO4 storage, lead-acid replacement batteries and EV power packs.",
+  "lastmod": "2026-12-19",
+  "image": "/images/about-factory.jpg",
+  "imageAlt": "Main office building and landscaped entrance of the Oliter Energy campus in Gaoyou, Jiangsu",
+  "story": [
+    "Jiangsu Oliter Energy Technology Co., Ltd. was founded in 1998 in Gaoyou, Yangzhou, Jiangsu, and grew from a battery manufacturer into a supplier of energy storage batteries, microgrid systems and power packs. The company operates a 50,000 m² modern production base and serves more than 20 industries.",
+    "Oliter's range covers wall-mounted and stackable LiFePO4 home batteries, 51.2 V and 204.8 V rack batteries, containerized BESS from 500 kWh to 2 MWh, 12.8 V and 25.6 V lead-acid replacement batteries, 3.2 V 100 Ah prismatic cells, electric motorcycle packs and standard EV battery packs. In-house engineering covers cell selection, pack assembly, BMS integration, routine testing and system configuration.",
+    "The company is recognised as a National High-Tech Enterprise, a National Specialized 'Little Giant' Enterprise and a National Green Factory, and holds 94 patents, including 31 invention patents. Oliter products are exported to more than 60 countries and regions, with delivered projects that include a 1 MW grid-connected PV plant in Tonga, solar street lighting in Uganda, household storage in Mexico and a data-center UPS battery replacement for Huatai Securities."
+  ],
+  "stats": [
+    {
+      "value": "1998",
+      "label": "Year founded in Gaoyou, Jiangsu"
+    },
+    {
+      "value": "50,000 m²",
+      "label": "Modern production base"
+    },
+    {
+      "value": "94",
+      "label": "Patents held, including 31 invention patents"
+    },
+    {
+      "value": "60+",
+      "label": "Countries and regions supplied"
+    }
+  ],
+  "capabilities": [
+    {
+      "title": "LiFePO4 cell selection and pack assembly",
+      "description": "Cells are graded and matched before module assembly, then integrated with busbars, BMS boards and enclosures for 12.8 V to 204.8 V batteries and higher-voltage stacks."
+    },
+    {
+      "title": "BMS integration and system engineering",
+      "description": "Engineers review the load profile, inverter voltage window, backup hours and site environment, then confirm battery quantity, series-parallel arrangement and communication requirements before quotation."
+    },
+    {
+      "title": "Containerized BESS integration",
+      "description": "Battery racks, power conversion, energy management, forced-air cooling and auxiliary distribution are integrated into outdoor 20 to 40 ft containers for commercial, utility and microgrid projects."
+    },
+    {
+      "title": "OEM, ODM and export support",
+      "description": "Private-label enclosures, labels and documentation, custom pack configurations, UN 38.3 transport documentation and export packing are arranged for distributors, installers and system integrators."
+    }
+  ],
+  "qualityPoints": [
+    "Incoming inspection of cells, BMS boards, busbars, enclosures and terminals against the approved specification",
+    "Cell batching by capacity and internal resistance before module assembly, with matched groups recorded",
+    "In-process checks on torque, insulation, polarity and BMS communication at each assembly station",
+    "Voltage and insulation screening on every module, plus sample capacity verification by production batch",
+    "Final label, packaging and document review against the approved configuration sheet before dispatch"
+  ],
+  "markets": [
+    "Europe",
+    "Southeast Asia",
+    "Africa",
+    "Latin America",
+    "Middle East",
+    "Central Asia",
+    "Oceania"
+  ],
+  "storyHeading": "From a Gaoyou battery maker to an international storage supplier",
+  "capabilitiesLead": "Engineering, pack assembly, testing and export preparation stay under one roof. Cells, BMS boards, connectors and enclosures come from a qualified supplier base audited against Oliter's incoming inspection standard.",
+  "qualityHeading": "Quality managed from cell selection to final dispatch",
+  "qualityLead": "Quality checks run at each production stage rather than at the end of the line. The steps below are carried out under Oliter's ISO 9001 quality management system and ISO 14001 environmental management system.",
+  "qualityLink": {
+    "label": "See the ISO 9001 / ISO 14001 record",
+    "href": "/compliance/iso-9001-iso-14001/"
+  },
+  "marketsHeading": "Serving more than 60 countries and regions",
+  "marketsLead": "Export shipments are prepared with UN 38.3 test summaries, safety data sheets and Class 9 dangerous-goods documentation. Incoterms, loading ports and destination-specific labels are confirmed with each quotation.",
+  "cta": {
+    "title": "Working on a storage or battery project? Let our engineers review the requirement.",
+    "text": "Send the load schedule, voltage window or pack specification. We will come back with a matched battery configuration, datasheets and a consolidated quotation.",
+    "primaryLabel": "Request a Quote / RFQ",
+    "primaryHref": "/contact/#rfq",
+    "secondaryLabel": "Browse Products",
+    "secondaryHref": "/products/"
+  }
+}

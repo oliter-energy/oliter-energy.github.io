@@ -1,0 +1,56 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { categories } from '@/lib/content';
+import pages from '@/data/pages.json';
+import { ui } from '@/lib/ui';
+
+const copy = pages.notFound;
+const title = copy.title;
+const description = copy.metaDescription;
+---
+
+<BaseLayout title={title} description={description} canonicalPath={null} noindex>
+  <section class="wrap flex flex-col items-center py-20 text-center lg:py-28">
+    <p class="eyebrow">{ui.notFound.errorCode}</p>
+    <p class="mt-4 text-6xl font-bold tracking-tight text-brand-dark sm:text-7xl">404</p>
+    <h1 class="mt-4 text-3xl font-bold sm:text-4xl">{copy.h1}</h1>
+    <p class="mt-4 max-w-lg text-base leading-relaxed text-slate-600">
+      {copy.lead}
+    </p>
+    <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+      <a href={ui.notFound.homeCta.href} class="btn btn-primary">{ui.notFound.homeCta.label}</a>
+      <a href={ui.notFound.productsCta.href} class="btn btn-outline">{ui.notFound.productsCta.label}</a>
+      <a href={ui.notFound.contactCta.href} class="btn btn-outline">{ui.notFound.contactCta.label}</a>
+    </div>
+    <ul class="mt-10 flex max-w-2xl flex-wrap justify-center gap-2">
+      {
+        categories.map((c) => (
+          <li>
+            <a
+              href={`/products/category/${c.slug}/`}
+              class="rounded-full border border-slate-200 px-3.5 py-1.5 text-sm font-medium text-slate-600 hover:border-accent hover:text-accent"
+            >
+              {c.name}
+            </a>
+          </li>
+        ))
+      }
+      <li>
+        <a
+          href="/guides/"
+          class="rounded-full border border-slate-200 px-3.5 py-1.5 text-sm font-medium text-slate-600 hover:border-accent hover:text-accent"
+        >
+          {ui.notFound.guidesLink}
+        </a>
+      </li>
+      <li>
+        <a
+          href="/faq/"
+          class="rounded-full border border-slate-200 px-3.5 py-1.5 text-sm font-medium text-slate-600 hover:border-accent hover:text-accent"
+        >
+          {ui.notFound.faqLink}
+        </a>
+      </li>
+    </ul>
+  </section>
+</BaseLayout>

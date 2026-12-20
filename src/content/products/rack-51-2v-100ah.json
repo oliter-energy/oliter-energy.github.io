@@ -1,0 +1,58 @@
+{
+  "title": "Rack-Mounted LiFePO4 Battery — 51.2V 100Ah (3U)",
+  "slug": "rack-51-2v-100ah",
+  "category": "commercial-utility-storage",
+  "summary": "The Oliter 51.2 V 100 Ah rack battery fits a standard 19-inch cabinet in 3U and stores 5.12 kWh. Its 56.8 V charge and 44.8 V cut-off voltages match 48 V inverters and UPS strings, while 0.5C charge and 1.0C discharge rates support backup and solar duties. Each module weighs 41 kg and measures 480 × 133 × 440 mm.",
+  "featuredImage": "/images/products/rack-51-2v-100ah.jpg",
+  "gallery": [],
+  "certifications": ["CE / TUV certification per model", "IEC 62619 test documentation on request", "UN 38.3 transport documentation"],
+  "attachments": [
+    { "label": "Datasheet (PDF)", "file": "/docs/oliter-rack-51-2v-100ah-datasheet.pdf" }
+  ],
+  "specs": [
+    { "label": "Battery Type", "value": "LiFePO4 (lithium-ion)" },
+    { "label": "Module Format", "value": "19-inch standard rack, 3U height" },
+    { "label": "Nominal Voltage", "value": "51.2 V" },
+    { "label": "Rated Capacity", "value": "100 Ah" },
+    { "label": "Rated Energy", "value": "5,120 Wh (5.12 kWh)" },
+    { "label": "Charge Cut-off Voltage", "value": "56.8 V" },
+    { "label": "Discharge Cut-off Voltage", "value": "44.8 V" },
+    { "label": "Max. Charge / Discharge Rate", "value": "0.5C (50 A) / 1.0C (100 A)" },
+    { "label": "Internal Resistance", "value": "30 ± 0.05 mΩ" },
+    { "label": "Dimensions (W × D × H)", "value": "480 × 133 × 440 mm" },
+    { "label": "Weight", "value": "41 ± 0.20 kg" },
+    { "label": "Cell Construction", "value": "3.2 V 100 Ah square aluminium-cased cells" }
+  ],
+  "highlights": [
+    "Standard 19-inch 3U enclosure for cabinets, telecom racks and UPS strings",
+    "5.12 kWh per module with 0.5C charge and 1.0C discharge",
+    "30 mΩ internal resistance for stable output under load",
+    "Front-access enclosure with 480 × 133 × 440 mm footprint",
+    "3.2 V 100 Ah square aluminium-cased cells"
+  ],
+  "applications": [
+    "48 V UPS and telecom battery strings",
+    "Telecom base stations and indoor cabinets",
+    "Commercial backup and peak shaving",
+    "Rack-mounted solar storage",
+    "Modular battery banks for equipment rooms"
+  ],
+  "relatedProducts": ["hv-rack-204-8v-100ah", "wall-mounted-51-2v-100ah", "containerized-bess-mw"],
+  "faq": [
+    {
+      "question": "How many modules can be connected in parallel?",
+      "answer": "Paralleling and series configuration limits depend on the inverter or UPS current limits and the BMS design. The module is rated 51.2 V and 100 Ah with a 100 A discharge current. Send the target capacity and bus voltage and we will confirm the permitted parallel string and protection requirements."
+    },
+    {
+      "question": "Can it replace a 48 V lead-acid battery string?",
+      "answer": "The 51.2 V nominal voltage and 56.8 V charge limit suit many 48 V UPS and telecom systems, but the UPS float and boost settings may need adjustment for LiFePO4. Check the existing charger settings against the datasheet and confirm with Oliter before replacing a lead-acid string."
+    }
+  ],
+  "order": 5,
+  "featured": false,
+  "seoTitle": "51.2V 100Ah 3U Rack LiFePO4 Battery | 5.12 kWh | Oliter",
+  "metaDescription": "Oliter 51.2V 100Ah 3U rack LiFePO4 battery: 5.12 kWh, 56.8V charge, 44.8V cut-off, 0.5C/1.0C, 30 mΩ internal resistance and 480×133×440 mm. View specs.",
+  "noindex": false,
+  "published": true,
+  "lastmod": "2026-12-19"
+}

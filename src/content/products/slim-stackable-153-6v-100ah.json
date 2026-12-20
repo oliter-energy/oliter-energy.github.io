@@ -1,0 +1,59 @@
+{
+  "title": "Slim Stackable High-Voltage LiFePO4 Battery — 153.6V 100Ah",
+  "slug": "slim-stackable-153-6v-100ah",
+  "category": "residential-energy-storage",
+  "summary": "The Oliter slim stackable battery is a 153.6 V 100 Ah high-voltage LiFePO4 system storing 15.36 kWh in an ultra-thin 200 mm deep enclosure. A 48S1P configuration covers 134.4 V to 170.4 V with 50 A charge and 100 A discharge current. IP55 protection and stack-and-connect installation suit space-constrained walls.",
+  "featuredImage": "/images/products/slim-stackable-153-6v-100ah.jpg",
+  "gallery": [],
+  "certifications": ["CE / TUV certification per model", "IEC 62619 test documentation on request", "UN 38.3 transport documentation"],
+  "attachments": [
+    { "label": "Datasheet (PDF)", "file": "/docs/oliter-slim-stackable-153-6v-100ah-datasheet.pdf" }
+  ],
+  "specs": [
+    { "label": "Configuration", "value": "48S1P" },
+    { "label": "Rated Capacity", "value": "100 Ah" },
+    { "label": "Nominal Voltage", "value": "DC 153.6 V" },
+    { "label": "Operating Voltage Range", "value": "134.4 V to 170.4 V" },
+    { "label": "Rated Energy", "value": "15.36 kWh" },
+    { "label": "Max. Charge Current", "value": "50 A" },
+    { "label": "Max. Discharge Current", "value": "100 A" },
+    { "label": "IP Rating", "value": "IP55" },
+    { "label": "Discharge Temperature", "value": "-20 °C to +45 °C" },
+    { "label": "Charge Temperature", "value": "0 °C to +45 °C" },
+    { "label": "Dimensions (W × D × H)", "value": "600 × 200 × 1620 mm" },
+    { "label": "Cell Construction", "value": "3.2 V 100 Ah square aluminium-cased cells" }
+  ],
+  "highlights": [
+    "Ultra-thin 200 mm deep wall design saves installation space",
+    "153.6 V, 15.36 kWh high-voltage stack for residential inverters",
+    "IP55 enclosure suitable for outdoor placement",
+    "Stacked installation without complicated inter-module wiring",
+    "Friendly man-machine interface, user app and data management",
+    "3.2 V 100 Ah square aluminium-cased cells"
+  ],
+  "applications": [
+    "Space-constrained residential solar storage",
+    "Home backup power",
+    "Garage and utility-room installations",
+    "Off-grid and weak-grid homes",
+    "Small shop or office backup"
+  ],
+  "relatedProducts": ["wall-mounted-51-2v-100ah", "stackable-204-8v-100ah", "hv-rack-204-8v-100ah"],
+  "faq": [
+    {
+      "question": "What is the difference between the slim stack and the standard stack?",
+      "answer": "The slim stack is 153.6 V and 15.36 kWh in a 600 × 200 × 1620 mm tower, about 200 mm deep, while the standard stack is 204.8 V and 20.48 kWh in a 590 × 420 × 845 mm tower. Choose the slim model where wall space is tight and 15.36 kWh covers the daily load; choose the standard model for higher capacity."
+    },
+    {
+      "question": "Does the slim stack need a high-voltage inverter?",
+      "answer": "Yes. The battery operates between 134.4 V and 170.4 V DC, so it requires an inverter or hybrid charger with a compatible high-voltage battery input. Share your inverter model and we will confirm the voltage window and communication settings before order."
+    }
+  ],
+  "order": 3,
+  "featured": false,
+  "seoTitle": "153.6V 100Ah Slim Stackable LiFePO4 Battery | Oliter",
+  "metaDescription": "Oliter 153.6V 100Ah slim stackable LiFePO4 battery: 15.36 kWh, 48S1P, 134.4–170.4V, 50A charge, 100A discharge, IP55, 600×200×1620 mm. View specs.",
+  "noindex": false,
+  "published": true,
+  "lastmod": "2026-12-19"
+}

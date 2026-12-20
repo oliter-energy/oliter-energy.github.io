@@ -1,0 +1,257 @@
+{
+  "common": {
+    "skipToContent": "Skip to main content",
+    "demoLabel": "Demo",
+    "quickAnswer": "Quick answer",
+    "getQuote": "Get a Quote / RFQ",
+    "browseProducts": "Browse Products",
+    "allProducts": "All products",
+    "askEngineers": "Ask our engineers",
+    "viewDetails": "View details",
+    "viewDetailsAria": "View details for {title}",
+    "datasheetLink": "Datasheet (PDF)",
+    "downloadDatasheetAria": "Download datasheet for {title}",
+    "productImageAlt": "{title} — product illustration",
+    "pdfBadge": "PDF",
+    "updatedPrefix": "Updated",
+    "minRead": "min read",
+    "faqHeading": "Frequently asked questions",
+    "numberPrefix": "No."
+  },
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "solutions": "Solutions",
+    "compliance": "Compliance",
+    "guides": "Guides",
+    "about": "About",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "breadcrumbAria": "Breadcrumb"
+  },
+  "header": {
+    "quoteCta": "Get a Quote",
+    "mobileQuoteCta": "Get a Quote / RFQ",
+    "faqLink": "FAQ",
+    "primaryNavAria": "Primary",
+    "mobileNavAria": "Mobile",
+    "openMenuAria": "Open navigation menu"
+  },
+  "footer": {
+    "sitemap": "Sitemap",
+    "contact": "Contact",
+    "whatsappPrefix": "WhatsApp: "
+  },
+  "ctaBand": {
+    "eyebrow": "Next step"
+  },
+  "home": {
+    "heroSince": "since",
+    "inShortLabel": "In short",
+    "primaryCta": {
+      "label": "Request a Quote / RFQ",
+      "href": "/contact/#rfq"
+    },
+    "secondaryCta": {
+      "label": "Browse Products",
+      "href": "/products/"
+    }
+  },
+  "about": {
+    "breadcrumb": "About",
+    "eyebrow": "About {brand}",
+    "primaryCta": {
+      "label": "Start a Conversation",
+      "href": "/contact/#rfq"
+    },
+    "secondaryCta": {
+      "label": "Certifications",
+      "href": "/compliance/"
+    },
+    "factsAria": "Company facts",
+    "storyEyebrow": "Our story",
+    "capabilitiesEyebrow": "Capabilities",
+    "capabilitiesHeading": "What we do in-house",
+    "qualityEyebrow": "Quality",
+    "marketsEyebrow": "Export markets",
+    "visitHeading": "Visit or contact us",
+    "contactLabels": {
+      "address": "Address",
+      "email": "Email",
+      "phone": "Phone",
+      "hours": "Hours",
+      "whatsapp": "WhatsApp"
+    }
+  },
+  "notFound": {
+    "errorCode": "Error 404",
+    "homeCta": {
+      "label": "Back to Home",
+      "href": "/"
+    },
+    "productsCta": {
+      "label": "Browse Products",
+      "href": "/products/"
+    },
+    "contactCta": {
+      "label": "Contact Us",
+      "href": "/contact/"
+    },
+    "guidesLink": "Guides",
+    "faqLink": "FAQ"
+  },
+  "faq": {
+    "breadcrumb": "FAQ",
+    "topicsAria": "FAQ topics",
+    "primaryCta": {
+      "label": "Ask our engineers",
+      "href": "/contact/#rfq"
+    },
+    "secondaryCta": {
+      "label": "Read the guides",
+      "href": "/guides/"
+    }
+  },
+  "productsIndex": {
+    "categoriesAria": "Product categories",
+    "modelSingular": "model",
+    "modelPlural": "models"
+  },
+  "categoryPage": {
+    "seeTheModel": "See the model",
+    "seeModels": "See {count} models"
+  },
+  "productPage": {
+    "requestDatasheet": "Request Datasheet",
+    "downloadsLabel": "Downloads:",
+    "featuresHeading": "Key features",
+    "specsHeading": "Technical specifications",
+    "specsIntro": "Standard configuration shown. Values are subject to the approved drawing and the pressure-temperature rating table for the selected materials.",
+    "applicationsHeading": "Typical applications",
+    "certificationsHeading": "Certifications and standards",
+    "certificationsTextPrefix": "The following marks and standards apply to the standard configuration. See the",
+    "certificationsLinkLabel": "compliance page",
+    "certificationsTextSuffix": "for certificate numbers and scope statements.",
+    "documentsHeading": "Documents",
+    "docMeta": "PDF document — opens in a new tab or downloads",
+    "downloadLabel": "Download",
+    "contactEmailLabel": "Email:",
+    "contactPhoneLabel": "Phone:",
+    "contactWhatsappLabel": "WhatsApp:",
+    "relatedHeading": "Related products"
+  },
+  "solutionsIndex": {
+    "readLink": "Read the solution"
+  },
+  "solutionPage": {
+    "eyebrow": "Industry solution",
+    "industriesAria": "Industries served",
+    "statsHeading": "Package at a glance",
+    "productsHeading": "Recommended products"
+  },
+  "complianceIndex": {
+    "recordBadge": "Record",
+    "certificateNumber": "Certificate number",
+    "validUntil": "Valid until",
+    "issuedBy": "Issued by",
+    "viewRecord": "View certificate record",
+    "pdfCopy": "PDF copy"
+  },
+  "complianceDetail": {
+    "eyebrow": "Certification record",
+    "cardTitle": "Certificate record",
+    "downloadPrefix": "Download",
+    "lastReviewedPrefix": "Last reviewed",
+    "documentReferenceLabel": "Document reference",
+    "recordLabels": {
+      "certificate": "Certificate",
+      "certificateNumber": "Certificate number",
+      "issuedBy": "Issued by",
+      "validFrom": "Valid from",
+      "validUntil": "Valid until",
+      "scope": "Scope"
+    },
+    "documentsHeading": "Documents",
+    "coveredHeading": "Covered products",
+    "promo": {
+      "title": "Need this certificate for a tender?",
+      "text": "Send the project name and required document list. We will prepare the matching certificate copies and test-report samples.",
+      "buttonLabel": "Request Documents",
+      "buttonHref": "/contact/#rfq",
+      "secondaryLabel": "All certificate records",
+      "secondaryHref": "/compliance/"
+    }
+  },
+  "guidesIndex": {
+    "readLink": "Read the guide"
+  },
+  "guidePage": {
+    "byline": "By the {brand} engineering team",
+    "topicsAria": "Topics",
+    "backLink": "Back to all guides",
+    "productsHeading": "Products mentioned in this guide"
+  },
+  "contact": {
+    "breadcrumb": "Contact",
+    "formHeading": "Send an enquiry",
+    "formIntro": "Just your email is enough to get started — everything else is optional. Attachments such as line lists or drawings can be sent by email after you submit.",
+    "labels": {
+      "name": "Full name",
+      "company": "Company",
+      "email": "Business email",
+      "phone": "Phone / WhatsApp",
+      "country": "Country or destination port",
+      "intent": "Enquiry type",
+      "product": "Product of interest",
+      "quantity": "Quantity",
+      "message": "Your requirement",
+      "messageOptional": "(optional)"
+    },
+    "placeholders": {
+      "name": "Jane Miller",
+      "company": "Company or project name",
+      "email": "you@company.com",
+      "phone": "+1 555 000 0000",
+      "country": "e.g. Germany, Hamburg",
+      "quantity": "e.g. 20 pcs, 1 line item",
+      "message": "Tell us the capacity, voltage, application, quantity or anything else that matters — a few words is enough.",
+      "productEmpty": "Not sure yet — help me select"
+    },
+    "intents": [
+      { "value": "rfq", "label": "Get a quote / RFQ" },
+      { "value": "datasheet", "label": "Request a datasheet" },
+      { "value": "technical", "label": "Technical question" },
+      { "value": "other", "label": "Other" }
+    ],
+    "honeypotLabel": "Leave this field empty",
+    "consent": "I agree that {brand} may use these details to respond to my enquiry.",
+    "submitLabel": "Send Enquiry",
+    "preferEmail": "Prefer email? Write to",
+    "fallbackTitle": "Your enquiry is ready to send by email",
+    "fallbackBody": "If the online form could not be delivered, your answers have been prepared as an email draft to {email}. Open the draft and press send — nothing is lost.",
+    "fallbackOpenLabel": "Open email draft",
+    "fallbackCopyLabel": "Copy enquiry text",
+    "fallbackCopiedLabel": "Copied to clipboard",
+    "fallbackCopyFailedLabel": "Select the text above and copy manually",
+    "fallbackDirectWrite": "You can also write to us directly at {email}.",
+    "detailsHeading": "Contact details",
+    "detailsTags": {
+      "email": "Email",
+      "phone": "Phone",
+      "whatsapp": "WhatsApp",
+      "factory": "Factory"
+    },
+    "detailsEmailNote": "Sales and RFQ desk",
+    "whatsappButton": "Message us on WhatsApp",
+    "nextStepsHeading": "What happens next",
+    "usefulPagesHeading": "Useful pages before you send",
+    "messages": {
+      "emailRequired": "Please enter your email address so we can reply to you.",
+      "emailInvalid": "This email does not look right. Please check it and try again.",
+      "notConfigured": "Online form delivery is not configured yet. Your enquiry has been prepared as an email draft below.",
+      "sending": "Sending your enquiry...",
+      "success": "Thank you. Your enquiry has been sent and we will reply within one business day.",
+      "failed": "We could not deliver the form automatically. Your enquiry has been prepared as an email draft below, or email us directly at {email}."
+    }
+  }
+}

@@ -1,0 +1,182 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { render } from 'astro:content';
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import AnswerBox from '@/components/AnswerBox.astro';
+import FaqList from '@/components/FaqList.astro';
+import CtaBand from '@/components/CtaBand.astro';
+import { getCompliance, getProducts, pickProducts, type ComplianceEntry } from '@/lib/content';
+import { faqLd, webPageLd, isoDate, formatDate } from '@/lib/seo';
+import { ui } from '@/lib/ui';
+
+export const getStaticPaths: GetStaticPaths = async () => {
+  const items = await getCompliance();
+  return items.map((item) => ({
+    params: { slug: item.id },
+    props: { item },
+  }));
+};
+
+interface Props {
+  item: ComplianceEntry;
+}
+
+const { item } = Astro.props;
+const c = item.data;
+const { Content } = await render(item);
+const products = await getProducts();
+const covered = pickProducts(products, c.relatedProducts);
+
+const path = `/compliance/${item.id}/`;
+const breadcrumbs = [
+  { name: ui.nav.home, href: '/' },
+  { name: ui.nav.compliance, href: '/compliance/' },
+  { name: c.title, href: path },
+];
+
+const record = [
+  { label: ui.complianceDetail.recordLabels.certificate, value: c.certificateName },
+  { label: ui.complianceDetail.recordLabels.certificateNumber, value: c.certificateNumber },
+  { label: ui.complianceDetail.recordLabels.issuedBy, value: c.issuedBy },
+  { label: ui.complianceDetail.recordLabels.validFrom, value: c.validFrom },
+  { label: ui.complianceDetail.recordLabels.validUntil, value: c.validUntil },
+  { label: ui.complianceDetail.recordLabels.scope, value: c.scope },
+];
+---
+
+<BaseLayout
+  title={c.seoTitle}
+  description={c.metaDescription}
+  canonicalPath={c.canonicalUrl ?? path}
+  noindex={c.noindex}
+  ogType="article"
+  breadcrumbs={breadcrumbs}
+  jsonLd={[
+    webPageLd({ url: path, name: c.title, description: c.metaDescription, date: isoDate(c.lastmod) }),
+    ...(c.faq.length > 0 ? [faqLd(c.faq)] : []),
+  ]}
+>
+  <Breadcrumbs items={breadcrumbs} />
+
+  <section class="border-b border-slate-100 bg-gradient-to-b from-slate-50 to-white">
+    <div class="wrap grid gap-10 py-10 lg:grid-cols-12 lg:py-14">
+      <div class="lg:col-span-7">
+        <p class="eyebrow">{ui.complianceDetail.eyebrow}</p>
+        <h1 class="mt-3 text-3xl font-bold leading-tight sm:text-4xl">{c.title}</h1>
+        <div class="mt-6">
+          <AnswerBox label={ui.common.quickAnswer} text={c.summary} />
+        </div>
+        <div class="mt-6 flex flex-col gap-3 sm:flex-row">
+          {
+            c.attachments.map((att, index) => (
+              <a
+                href={att.file}
+                class:list={['btn', index === 0 ? 'btn-primary' : 'btn-outline']}
+              >
+                {ui.complianceDetail.downloadPrefix} {att.label}
+              </a>
+            ))
+          }
+        </div>
+        <p class="mt-4 text-xs text-slate-500">{ui.complianceDetail.lastReviewedPrefix} {formatDate(c.lastmod)} · {ui.complianceDetail.documentReferenceLabel} {c.certificateNumber}</p>
+      </div>
+
+      <div class="lg:col-span-5">
+        <div class="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-[0_24px_60px_-36px_rgba(13,43,69,0.45)]">
+          <div class="flex items-center justify-between gap-3 border-b border-slate-100 bg-slate-50 px-5 py-3.5">
+            <span class="text-[0.7rem] font-bold uppercase tracking-[0.16em] text-accent">{ui.complianceDetail.cardTitle}</span>
+            <span class="text-xs font-semibold text-slate-500">{c.certificateNumber}</span>
+          </div>
+          <dl class="divide-y divide-slate-100">
+            {
+              record.map((row) => (
+                <div class="grid grid-cols-5 gap-3 px-5 py-3">
+                  <dt class="col-span-2 text-xs font-semibold uppercase tracking-wider text-slate-400">{row.label}</dt>
+                  <dd class="col-span-3 text-sm leading-snug text-slate-700">{row.value}</dd>
+                </div>
+              ))
+            }
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-14 lg:py-18">
+    <div class="wrap grid gap-12 lg:grid-cols-12">
+      <div class="lg:col-span-8">
+        <div class="article-body">
+          <Content />
+        </div>
+
+        {
+          c.faq.length > 0 && (
+            <div class="mt-14">
+              <h2 class="text-2xl font-bold">{ui.common.faqHeading}</h2>
+              <div class="mt-5">
+                <FaqList items={c.faq} />
+              </div>
+            </div>
+          )
+        }
+      </div>
+
+      <aside class="space-y-6 lg:sticky lg:top-24 lg:col-span-4 lg:self-start">
+        {
+          c.attachments.length > 0 && (
+            <div class="card p-6">
+              <h2 class="text-lg font-semibold">{ui.complianceDetail.documentsHeading}</h2>
+              <ul class="mt-3 space-y-2">
+                {c.attachments.map((att) => (
+                  <li>
+                    <a href={att.file} class="flex items-center justify-between gap-3 rounded-lg border border-slate-200 px-4 py-3 text-sm font-semibold text-brand-dark hover:border-accent hover:text-accent">
+                      <span>{att.label}</span>
+                      <span class="shrink-0 text-xs font-bold uppercase tracking-wider text-accent">{ui.common.pdfBadge}</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )
+        }
+
+        {
+          covered.length > 0 && (
+            <div class="card p-6">
+              <h2 class="text-lg font-semibold">{ui.complianceDetail.coveredHeading}</h2>
+              <ul class="mt-3 divide-y divide-slate-100">
+                {covered.map((rp) => (
+                  <li>
+                    <a
+                      href={`/products/${rp.data.slug}/`}
+                      class="group flex items-center justify-between gap-3 py-3 text-sm font-semibold text-brand-dark hover:text-accent"
+                    >
+                      {rp.data.title}
+                      <svg width="14" height="14" viewBox="0 0 20 20" fill="none" aria-hidden="true" class="shrink-0 text-slate-300">
+                        <path d="M4 10h11m0 0l-4.2-4.2M15 10l-4.2 4.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )
+        }
+
+        <div class="rounded-2xl bg-brand p-6 text-white">
+          <h2 class="text-lg font-semibold text-white">{ui.complianceDetail.promo.title}</h2>
+          <p class="mt-2 text-sm leading-relaxed text-slate-300">
+            {ui.complianceDetail.promo.text}
+          </p>
+          <a href={ui.complianceDetail.promo.buttonHref} class="btn btn-light mt-4 w-full">{ui.complianceDetail.promo.buttonLabel}</a>
+          <a href={ui.complianceDetail.promo.secondaryHref} class="mt-3 block text-center text-sm font-semibold text-slate-200 underline underline-offset-4 hover:text-white">
+            {ui.complianceDetail.promo.secondaryLabel}
+          </a>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <CtaBand />
+</BaseLayout>

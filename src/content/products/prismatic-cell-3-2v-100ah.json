@@ -1,0 +1,58 @@
+{
+  "title": "3.2V 100Ah Prismatic LiFePO4 Cell",
+  "slug": "prismatic-cell-3-2v-100ah",
+  "category": "lifepo4-batteries",
+  "summary": "The Oliter WLD50160120 is a 3.2 V 100 Ah prismatic LiFePO4 cell measuring 50 × 160 × 120 mm and weighing 1.9 kg. It offers at least 160 Wh/kg energy density, 0.3 mΩ typical internal resistance and a 4,000-cycle life at 100% state of charge. It is intended for OEM pack assembly and custom battery modules.",
+  "featuredImage": "/images/products/prismatic-cell-3-2v-100ah.jpg",
+  "gallery": [],
+  "certifications": ["CE / TUV certification per model", "IEC 62619 test documentation on request", "UN 38.3 transport documentation"],
+  "attachments": [
+    { "label": "Datasheet (PDF)", "file": "/docs/oliter-prismatic-cell-3-2v-100ah-datasheet.pdf" }
+  ],
+  "specs": [
+    { "label": "Model Reference", "value": "WLD50160120 / 100Ah" },
+    { "label": "Battery Type", "value": "LiFePO4 (lithium-ion)" },
+    { "label": "Nominal Voltage", "value": "3.2 V" },
+    { "label": "Rated Capacity", "value": "100 Ah" },
+    { "label": "Energy Density", "value": "≥ 160 Wh/kg (datasheet rating)" },
+    { "label": "Internal Resistance", "value": "0.3 ± 0.05 mΩ" },
+    { "label": "Charge Cut-off Voltage", "value": "3.65 V" },
+    { "label": "Discharge Cut-off Voltage", "value": "2.5 V" },
+    { "label": "Max. Charge / Discharge Rate", "value": "1.0C / 1.0C" },
+    { "label": "Cycle Life", "value": "4,000 cycles at 100% SOC (laboratory condition)" },
+    { "label": "Dimensions", "value": "50 × 160 × 120 mm" },
+    { "label": "Weight", "value": "1.9 ± 0.20 kg" }
+  ],
+  "highlights": [
+    "4,000-cycle life at 100% state of charge under laboratory conditions",
+    "Energy density of at least 160 Wh/kg",
+    "AC internal resistance of 0.35 mΩ or less",
+    "Prismatic aluminium case for compact pack layouts",
+    "1.0C charge and 1.0C discharge ratings"
+  ],
+  "applications": [
+    "OEM battery pack assembly",
+    "Residential and commercial storage modules",
+    "Light electric vehicle and motorcycle packs",
+    "Telecom and UPS battery strings",
+    "Replacement cells for custom enclosures"
+  ],
+  "relatedProducts": ["drop-in-12-8v-100ah", "drop-in-25-6v-120ah", "standard-battery-pack"],
+  "faq": [
+    {
+      "question": "Is the cell supplied with busbars and a BMS?",
+      "answer": "This product is the bare 3.2 V 100 Ah prismatic cell for pack builders. Busbars, cell holders, BMS boards and temperature sensors are selected according to the series-parallel arrangement and enclosure. Tell us the pack configuration and we can quote the matching accessories or discuss a complete pack build."
+    },
+    {
+      "question": "What are the storage and charging limits for pack assembly?",
+      "answer": "Charge to 3.65 V maximum and discharge to 2.5 V cut-off, with a maximum continuous charge and discharge rate of 1.0C. The BMS must limit cell voltage and temperature during charge and discharge. The cell is rated for 4,000 cycles at 100% state of charge under laboratory conditions; actual pack life depends on depth of discharge, temperature and C-rate."
+    }
+  ],
+  "order": 10,
+  "featured": false,
+  "seoTitle": "3.2V 100Ah LiFePO4 Prismatic Cell | 4,000 Cycles | Oliter",
+  "metaDescription": "Oliter WLD50160120 3.2V 100Ah LiFePO4 prismatic cell: 50×160×120 mm, 1.9 kg, ≥160 Wh/kg, 0.3 mΩ internal resistance, 4,000 cycles. View specs.",
+  "noindex": false,
+  "published": true,
+  "lastmod": "2026-12-19"
+}

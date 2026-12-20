@@ -1,0 +1,59 @@
+{
+  "title": "Electric Motorcycle Battery Pack",
+  "slug": "e-motorcycle-battery",
+  "category": "power-batteries",
+  "summary": "Oliter electric motorcycle battery packs cover eight models from 51.2 V 24 Ah (1.23 kWh) to 76.8 V 60 Ah (4.6 kWh), weighing 8.5 kg to 29 kg. The packs support 2C fast charging, Bluetooth app monitoring and BMS protection for over-charge, over-discharge and over-current. Built-in and swappable formats suit city mopeds, delivery fleets and high-speed motorcycles.",
+  "featuredImage": "/images/products/e-motorcycle-battery.jpg",
+  "gallery": [],
+  "certifications": ["UN 38.3 transport documentation", "CE / TUV certification per model", "IEC 62133 test documentation on request"],
+  "attachments": [
+    { "label": "Datasheet (PDF)", "file": "/docs/oliter-e-motorcycle-battery-datasheet.pdf" }
+  ],
+  "specs": [
+    { "label": "51.2V 24Ah", "value": "1.23 kWh · 265 × 170 × 150 mm · 8.5 kg · city e-moped and short commuting" },
+    { "label": "51.2V 30Ah", "value": "1.54 kWh · 300 × 180 × 155 mm · 10.8 kg · short delivery trips and extended range" },
+    { "label": "64V 30Ah", "value": "1.92 kWh · 320 × 190 × 170 mm · 13.2 kg · standard e-motorcycle and daily delivery" },
+    { "label": "64V 40Ah", "value": "2.56 kWh · 360 × 210 × 175 mm · 17 kg · long-range delivery" },
+    { "label": "76.8V 30Ah", "value": "2.3 kWh · 330 × 200 × 180 mm · 15.5 kg · entry high-speed e-motorcycle" },
+    { "label": "76.8V 40Ah", "value": "3.1 kWh · 360 × 220 × 190 mm · 20 kg · high-speed, long-range delivery" },
+    { "label": "76.8V 52Ah", "value": "4 kWh · 450 × 230 × 200 mm · 24.5 kg · high-power high-speed and long-distance riding" },
+    { "label": "76.8V 60Ah", "value": "4.6 kWh · 450 × 240 × 210 mm · 29 kg · high-performance modified motorcycles" },
+    { "label": "Fast Charging", "value": "2C fast charge; about 1 hour to full (per manufacturer datasheet)" },
+    { "label": "Monitoring", "value": "Bluetooth app for state of charge, mileage and battery health status" },
+    { "label": "Protection", "value": "BMS over-charge, over-discharge, over-current and temperature protection" },
+    { "label": "Pack Formats", "value": "Built-in or swappable pack options" }
+  ],
+  "highlights": [
+    "Eight models from 51.2 V 24 Ah to 76.8 V 60 Ah",
+    "2C fast charging, about one hour to full per the datasheet",
+    "Bluetooth app for state of charge, mileage and battery health",
+    "BMS protection against over-charge, over-discharge, over-current and temperature faults",
+    "Built-in and swappable pack formats for delivery and fleet use",
+    "Water- and dust-resistant construction"
+  ],
+  "applications": [
+    "City e-mopeds and commuting",
+    "Food delivery and courier fleets",
+    "Long-distance commuting",
+    "High-speed electric motorcycles",
+    "Battery-swapping fleet operations"
+  ],
+  "relatedProducts": ["standard-battery-pack", "prismatic-cell-3-2v-100ah", "drop-in-25-6v-100ah"],
+  "faq": [
+    {
+      "question": "How do I choose the right voltage and capacity for my scooter?",
+      "answer": "Match the pack voltage to the controller and motor rating first: 51.2 V for city e-mopeds, 64 V for standard e-motorcycles and 76.8 V for high-speed models. Then choose capacity from daily range and charging time. The specifications table lists dimensions and weight for each pack so you can confirm the battery bay."
+    },
+    {
+      "question": "What does the 2C fast charge rating mean in practice?",
+      "answer": "At 2C the pack charges in about one hour when paired with a compatible charger and adequate cell cooling, according to the manufacturer's datasheet. Fast charging should stay within the BMS temperature limits, and daily charging at a lower rate generally supports longer service life. Use only chargers approved for the pack voltage and chemistry."
+    }
+  ],
+  "order": 11,
+  "featured": true,
+  "seoTitle": "Electric Motorcycle Battery Pack | 51.2V–76.8V | Oliter",
+  "metaDescription": "Oliter electric motorcycle battery packs: 51.2V 24Ah to 76.8V 60Ah, 2C fast charging, Bluetooth app monitoring and BMS protection. View all models.",
+  "noindex": false,
+  "published": true,
+  "lastmod": "2026-12-19"
+}

@@ -1,0 +1,57 @@
+{
+  "title": "25.6V 100Ah Lead-Acid Replacement LiFePO4 Battery",
+  "slug": "drop-in-25-6v-100ah",
+  "category": "lifepo4-batteries",
+  "summary": "The Oliter 25.6 V 100 Ah battery provides 2,560 Wh in a 530 × 207 × 215 mm case weighing 24 kg for 24 V lead-acid replacement. It supports 1.0C charge and 1.0C discharge with 28.4 V charge and 22.4 V cut-off limits. RV, solar, small UPS and golf-cart users can upgrade without changing system voltage.",
+  "featuredImage": "/images/products/drop-in-25-6v-100ah.jpg",
+  "gallery": [],
+  "certifications": ["CE / TUV certification per model", "IEC 62619 test documentation on request", "UN 38.3 transport documentation"],
+  "attachments": [
+    { "label": "Datasheet (PDF)", "file": "/docs/oliter-drop-in-25-6v-100ah-datasheet.pdf" }
+  ],
+  "specs": [
+    { "label": "Battery Type", "value": "LiFePO4 (lithium-ion)" },
+    { "label": "Model Reference", "value": "25.6V 100Ah" },
+    { "label": "Nominal Voltage", "value": "25.6 V" },
+    { "label": "Rated Capacity", "value": "100 Ah" },
+    { "label": "Rated Energy", "value": "2,560 Wh" },
+    { "label": "Charge Cut-off Voltage", "value": "28.4 V" },
+    { "label": "Discharge Cut-off Voltage", "value": "22.4 V" },
+    { "label": "Max. Charge / Discharge Rate", "value": "1.0C / 1.0C" },
+    { "label": "Internal Resistance", "value": "0.7 ± 0.05 mΩ" },
+    { "label": "Dimensions (L × W × H)", "value": "530 × 207 × 215 mm" },
+    { "label": "Weight", "value": "24 ± 0.20 kg" }
+  ],
+  "highlights": [
+    "2,560 Wh in a 24 V lead-acid replacement case",
+    "1.0C charge and 1.0C discharge ratings",
+    "0.7 mΩ internal resistance for stable power delivery",
+    "24 kg case with a 530 × 207 × 215 mm footprint",
+    "BMS protection against over-charge, over-discharge and over-current"
+  ],
+  "applications": [
+    "RV and camper battery banks",
+    "Solar and wind storage",
+    "Small UPS backup systems",
+    "Golf carts and trolleys",
+    "Marine and off-grid leisure systems"
+  ],
+  "relatedProducts": ["drop-in-12-8v-100ah", "drop-in-25-6v-120ah", "prismatic-cell-3-2v-100ah"],
+  "faq": [
+    {
+      "question": "Why choose the 25.6 V 100 Ah model over the 120 Ah version?",
+      "answer": "The 100 Ah model is a lighter 24 kg pack for loads that stay within a 100 A continuous discharge. The 120 Ah model adds capacity, a 200 A pulse rating and an IP65 case. Choose the 100 Ah version when the case size, weight or budget matters and the peak load is modest."
+    },
+    {
+      "question": "How do I connect the battery in a 24 V system?",
+      "answer": "It is a single 25.6 V pack that replaces a 24 V lead-acid block or string of the same nominal voltage. Do not series-connect it with another 25.6 V pack to make 48 V unless Oliter confirms the configuration. Check the charger's LiFePO4 profile against the 28.4 V charge and 22.4 V cut-off limits."
+    }
+  ],
+  "order": 9,
+  "featured": false,
+  "seoTitle": "25.6V 100Ah LiFePO4 Lead-Acid Replacement Battery | Oliter",
+  "metaDescription": "Oliter 25.6V 100Ah LiFePO4 drop-in battery: 2,560 Wh, 530×207×215 mm, 24 kg, 28.4V charge, 22.4V cut-off, 1.0C charge and discharge. View specs.",
+  "noindex": false,
+  "published": true,
+  "lastmod": "2026-12-19"
+}

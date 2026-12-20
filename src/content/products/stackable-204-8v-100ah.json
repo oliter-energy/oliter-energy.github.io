@@ -1,0 +1,59 @@
+{
+  "title": "Stackable High-Voltage LiFePO4 Battery — 204.8V 100Ah",
+  "slug": "stackable-204-8v-100ah",
+  "category": "residential-energy-storage",
+  "summary": "The Oliter 204.8 V stackable battery delivers 20.48 kWh from a 64S1P LiFePO4 assembly in a floor-standing tower. Its 179.2 V to 227.2 V operating range, 50 A charge current and 100 A discharge current suit high-voltage residential inverters. IP55 protection, wiring-free stacking and app-based data management simplify installation.",
+  "featuredImage": "/images/products/stackable-204-8v-100ah.jpg",
+  "gallery": [],
+  "certifications": ["CE / TUV certification per model", "IEC 62619 test documentation on request", "UN 38.3 transport documentation"],
+  "attachments": [
+    { "label": "Datasheet (PDF)", "file": "/docs/oliter-stackable-204-8v-100ah-datasheet.pdf" }
+  ],
+  "specs": [
+    { "label": "Configuration", "value": "64S1P" },
+    { "label": "Rated Capacity", "value": "100 Ah" },
+    { "label": "Nominal Voltage", "value": "DC 204.8 V" },
+    { "label": "Operating Voltage Range", "value": "179.2 V to 227.2 V" },
+    { "label": "Rated Energy", "value": "20.48 kWh" },
+    { "label": "Max. Charge Current", "value": "50 A" },
+    { "label": "Max. Discharge Current", "value": "100 A" },
+    { "label": "IP Rating", "value": "IP55" },
+    { "label": "Discharge Temperature", "value": "-20 °C to +45 °C" },
+    { "label": "Charge Temperature", "value": "0 °C to +45 °C" },
+    { "label": "Dimensions (W × D × H)", "value": "590 × 420 × 845 mm" },
+    { "label": "Cell Construction", "value": "3.2 V 100 Ah square aluminium-cased cells" }
+  ],
+  "highlights": [
+    "IP55 waterproof enclosure for outdoor placement",
+    "64S1P high-voltage architecture with 50 A charge and 100 A discharge",
+    "Stacked installation without inter-module wiring",
+    "3.2 V 100 Ah square aluminium-cased cells",
+    "Friendly man-machine interface, user app and data management",
+    "Extruded module design for longer service life"
+  ],
+  "applications": [
+    "Residential solar self-consumption",
+    "Home backup power and outage ride-through",
+    "Off-grid houses and cabins",
+    "Small commercial and farm storage",
+    "Retrofits requiring a high-voltage DC bus"
+  ],
+  "relatedProducts": ["wall-mounted-51-2v-100ah", "slim-stackable-153-6v-100ah", "hv-rack-204-8v-100ah"],
+  "faq": [
+    {
+      "question": "How is the 204.8 V stack assembled?",
+      "answer": "The battery is delivered as a modular stack and the modules connect through the stacking interface rather than loose inter-module cabling. Final DC output is 204.8 V nominal, so it must be paired with a high-voltage inverter that accepts a 179.2 V to 227.2 V battery window."
+    },
+    {
+      "question": "Can I start with a smaller stack and expand later?",
+      "answer": "The stack is configured as a complete 204.8 V system rather than a single expandable module. If your daily load is below 20.48 kWh, compare the 15.36 kWh slim stack or the 5.12 kWh wall-mounted battery; send the load profile and we will confirm the better match."
+    }
+  ],
+  "order": 2,
+  "featured": true,
+  "seoTitle": "204.8V 100Ah Stackable LiFePO4 Battery | 20.48 kWh | Oliter",
+  "metaDescription": "Oliter 204.8V 100Ah stackable LiFePO4 battery: 20.48 kWh, 64S1P, 50A charge, 100A discharge, IP55 enclosure and 590×420×845 mm footprint. View specs.",
+  "noindex": false,
+  "published": true,
+  "lastmod": "2026-12-19"
+}

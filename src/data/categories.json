@@ -25,21 +25,22 @@
   {
     "slug": "commercial-utility-storage",
     "name": "Commercial & Utility Storage",
-    "h1": "Commercial and Utility Battery Storage: Rack Batteries to MW Containers",
-    "seoTitle": "Commercial & Utility Battery Storage | Rack & Container BESS | Oliter",
-    "metaDescription": "Oliter commercial and utility storage: 51.2V and 204.8V rack batteries plus a 500 kWh–2 MWh containerized BESS for backup, peak shaving and microgrids.",
-    "summary": "Oliter commercial and utility storage spans 51.2 V and 204.8 V rack batteries and a containerized BESS from 500 kWh to 2 MWh. Rack models fit 19-inch cabinets for UPS, telecom and commercial backup, while the outdoor container integrates batteries, power conversion, energy management and cooling for peak shaving, microgrids and renewable firming.",
+    "h1": "Commercial and Utility Battery Storage: Rack Batteries, Liquid-Cooled Cabinets to MW Containers",
+    "seoTitle": "Commercial & Utility Storage | Rack, Cabinet & Container BESS | Oliter",
+    "metaDescription": "Oliter commercial and utility storage: 51.2V and 204.8V rack batteries, a 100 kW / 241 kWh liquid-cooled cabinet and a 500 kWh–2 MWh containerized BESS.",
+    "summary": "Oliter commercial and utility storage spans 51.2 V and 204.8 V rack batteries, a 100 kW / 241 kWh liquid-cooled outdoor cabinet and a containerized BESS from 500 kWh to 2 MWh. Rack models fit 19-inch cabinets for UPS, telecom and commercial backup, the FH-241 cabinet integrates EMS, PCS and BMS for industrial parks and commercial complexes, and the outdoor container covers megawatt-scale projects.",
     "intro": [
       "Commercial storage projects rarely share a single load profile. One site needs short UPS ride-through, another needs daily peak shaving, and a third must absorb surplus solar. Oliter answers with modular building blocks that scale from a single 3U rack battery to a megawatt-class outdoor container.",
-      "Rack products use the same 3.2 V 100 Ah aluminium-cased cell platform as the residential line and fit standard 19-inch cabinets. For larger projects, the containerized BESS combines battery racks, bidirectional power conversion, energy management, forced-air cooling and auxiliary distribution in a factory-integrated 20 to 40 ft enclosure."
+      "Rack products use the same 3.2 V 100 Ah aluminium-cased cell platform as the residential line and fit standard 19-inch cabinets. Between the rack modules and the container sits the FH-241 liquid-cooled cabinet, a 100 kW / 241 kWh factory-integrated outdoor unit with built-in EMS, PCS and BMS, IP55 and C4 corrosion protection, and up to eight cabinets in parallel. For larger projects, the containerized BESS combines battery racks, bidirectional power conversion, energy management, forced-air cooling and auxiliary distribution in a factory-integrated 20 to 40 ft enclosure."
     ],
     "highlights": [
       "19-inch 3U rack battery and 204.8 V rack cabinet options",
+      "100 kW / 241 kWh liquid-cooled outdoor cabinet with built-in EMS, PCS and BMS",
       "Container platform from 500 kWh to 2 MWh in energy-type or power-type configurations",
       "Three-phase four-wire output at 380/220 V or 480/220 V, 50 Hz or 60 Hz",
-      "System efficiency of at least 90% in the container platform",
-      "Forced-air cooling and -20 °C to +60 °C operating range",
-      "Cycle life of at least 3,000 cycles at 70% capacity for container systems"
+      "System efficiency of at least 90% in the container platform and 92% cycle efficiency in the FH-241",
+      "Liquid cooling below 38 °C cell temperature in the FH-241; forced-air cooling from -20 °C to +60 °C in containers",
+      "Cycle life of at least 3,000 cycles at 70% capacity for container systems and 6,000 cycles for FH-241 modules"
     ],
     "image": "/images/products/containerized-bess-mw.jpg",
     "imageAlt": "Oliter containerized battery energy storage system with cooling and power cabinets",

@@ -20,6 +20,7 @@ const ascii = (value) =>
     .replace(/≤/g, '<=')
     .replace(/×/g, 'x')
     .replace(/±/g, '+/-')
+    .replace(/°C/g, ' deg C')
     .replace(/°/g, ' deg C')
     .replace(/Ω/g, 'ohm')
     .replace(/[–—]/g, '-')

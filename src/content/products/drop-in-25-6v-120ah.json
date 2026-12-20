@@ -53,7 +53,7 @@
       "answer": "The charger must follow a LiFePO4 profile: constant current up to 28.8 V, then constant voltage at 28.8 V until the current tapers. Many lead-acid chargers use different float or equalise voltages, so verify the settings or use a charger approved for 8S LiFePO4 batteries. The maximum charge current is 100 A."
     }
   ],
-  "order": 8,
+  "order": 9,
   "featured": false,
   "seoTitle": "25.6V 120Ah LiFePO4 Battery | 3.07 kWh, 200A Pulse | Oliter",
   "metaDescription": "Oliter 25.6V 120Ah LiFePO4 battery: 3,072 Wh, 100A continuous and 200A pulse discharge, over 4,500 cycles, IP65 ABS case and 25 kg. View full specs.",

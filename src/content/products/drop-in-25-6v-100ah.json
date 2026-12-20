@@ -47,7 +47,7 @@
       "answer": "It is a single 25.6 V pack that replaces a 24 V lead-acid block or string of the same nominal voltage. Do not series-connect it with another 25.6 V pack to make 48 V unless Oliter confirms the configuration. Check the charger's LiFePO4 profile against the 28.4 V charge and 22.4 V cut-off limits."
     }
   ],
-  "order": 9,
+  "order": 10,
   "featured": false,
   "seoTitle": "25.6V 100Ah LiFePO4 Lead-Acid Replacement Battery | Oliter",
   "metaDescription": "Oliter 25.6V 100Ah LiFePO4 drop-in battery: 2,560 Wh, 530×207×215 mm, 24 kg, 28.4V charge, 22.4V cut-off, 1.0C charge and discharge. View specs.",

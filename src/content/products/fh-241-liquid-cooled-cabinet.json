@@ -1,0 +1,85 @@
+{
+  "title": "FH-241 Liquid-Cooled Energy Storage Cabinet — 100 kW / 241 kWh",
+  "slug": "fh-241-liquid-cooled-cabinet",
+  "category": "commercial-utility-storage",
+  "summary": "The Oliter FH-241 is a liquid-cooled outdoor energy storage cabinet rated 100 kW / 241 kWh. Built-in EMS, PCS and BMS manage a 672–864 V LFP battery built from 3.2 V 314 Ah cells and 51.2 V / 16.1 kWh modules, with 152 A rated output and up to eight cabinets in parallel. Liquid cooling with low-temperature heating, IP55, C4 corrosion protection and aerosol fire suppression suit ground-mounted industrial and commercial sites.",
+  "featuredImage": "/images/products/fh-241-liquid-cooled-cabinet.jpg",
+  "gallery": [],
+  "certifications": ["CE / TUV certification per model", "IEC 62619 test documentation on request", "UN 38.3 transport documentation"],
+  "attachments": [
+    { "label": "Datasheet (PDF)", "file": "/docs/oliter-fh-241-liquid-cooled-cabinet-datasheet.pdf" }
+  ],
+  "specs": [
+    { "label": "Model", "value": "FH-241" },
+    { "label": "Rated Output Power", "value": "100 kW" },
+    { "label": "Rated Energy Capacity", "value": "241 kWh" },
+    { "label": "AC Output Frequency / Voltage", "value": "50/60 Hz; 380/400 Vac" },
+    { "label": "Grid Type", "value": "Three-phase four-wire" },
+    { "label": "Battery Operating Voltage", "value": "672 V to 864 V" },
+    { "label": "Cooling Method", "value": "Liquid cooling with low-temperature heating" },
+    { "label": "Maximum Cycle Efficiency", "value": "92%" },
+    { "label": "System Communication", "value": "ETH / 4G" },
+    { "label": "Ambient Temperature", "value": "-20 °C to +55 °C" },
+    { "label": "Operating Altitude", "value": "≤ 2,000 m" },
+    { "label": "IP Rating", "value": "IP55" },
+    { "label": "Corrosion Protection Level", "value": "C4" },
+    { "label": "Installation", "value": "Ground mounted" },
+    { "label": "Dimensions (W × D × H)", "value": "1554 × 1315 × 2394 mm" },
+    { "label": "Weight", "value": "≤ 2,600 kg" },
+    { "label": "PCS Rated Output Current", "value": "152 A" },
+    { "label": "PCS Maximum Output Current", "value": "167 A" },
+    { "label": "PCS Maximum Parallel Units", "value": "8" },
+    { "label": "PCS Peak Power", "value": "1.1× rated power (110 kW)" },
+    { "label": "PCS Power Factor", "value": "-1 to +1" },
+    { "label": "PCS Current Harmonics", "value": "≤ 3%" },
+    { "label": "PCS Operating Temperature", "value": "-20 °C to +65 °C (derating above 45 °C)" },
+    { "label": "PCS Operating Humidity", "value": "15% to 85%, non-condensing" },
+    { "label": "PCS Communication", "value": "CAN, RS485, LAN" },
+    { "label": "PCS Maximum Efficiency", "value": "≥ 98.5%" },
+    { "label": "Cell Type", "value": "LFP 3.2 V 314 Ah" },
+    { "label": "Module Nominal Voltage", "value": "51.2 V" },
+    { "label": "Module Capacity", "value": "16.1 kWh" },
+    { "label": "Module Communication", "value": "CAN" },
+    { "label": "Module Dimensions (W × D × H)", "value": "483 × 800 × 234 mm" },
+    { "label": "Module Weight", "value": "122 kg" },
+    { "label": "Battery Operating Temperature", "value": "Charge 0 °C to +55 °C; discharge -20 °C to +55 °C" },
+    { "label": "Cycle Life", "value": "≥ 6,000 cycles at 25 ± 2 °C, 0.5C/0.5C, 70% EOL" }
+  ],
+  "highlights": [
+    "Built-in EMS, PCS and BMS with auxiliary power redundancy",
+    "Liquid cooling with low-temperature heating; battery stays below 38 °C at full power with under 3 °C temperature difference",
+    "Cycle life of at least 6,000 cycles at 0.5C/0.5C and 70% end-of-life",
+    "LFP cells with aerosol fire extinguishing for packs and system, 5 cm fire-proof rock wool and 1-hour fire resistance",
+    "Explosion-proof whole-machine design; AC-side secondary lightning protection with fault alarm and leakage-current detection",
+    "IP55 enclosure and C4 corrosion protection for outdoor ground-mounted installation",
+    "One-cluster management with cloud-edge collaboration, real-time monitoring and fault warning",
+    "Integrated EMS can take part in virtual power plant (VPP) and demand-response markets; up to 8 units in parallel"
+  ],
+  "applications": [
+    "Peak shaving and valley filling to reduce electricity bills",
+    "Demand control and demand response",
+    "Surplus solar and wind storage with smoothed output",
+    "Microgrids and island or weak-grid supply",
+    "Virtual capacity expansion where distribution capacity is short",
+    "Standby power through outages and rationing",
+    "Industrial parks and commercial complexes"
+  ],
+  "relatedProducts": ["containerized-bess-mw", "hv-rack-204-8v-100ah", "rack-51-2v-100ah"],
+  "faq": [
+    {
+      "question": "What is inside the FH-241 cabinet?",
+      "answer": "The FH-241 is a factory-integrated outdoor cabinet with built-in EMS, PCS and BMS, plus auxiliary power redundancy. Its converter is rated 100 kW with three-phase four-wire 380/400 Vac output at 50/60 Hz, 152 A rated current and 167 A maximum current. The battery uses 3.2 V 314 Ah LFP cells assembled into 51.2 V / 16.1 kWh modules, and the whole cabinet is rated 241 kWh over a 672 V to 864 V operating range."
+    },
+    {
+      "question": "How does liquid cooling work and can cabinets be paralleled?",
+      "answer": "The liquid-cooled temperature control system supports low-temperature heating and keeps the battery below 38 °C at full power with a temperature difference under 3 °C. Up to eight FH-241 cabinets can run in parallel, and the built-in EMS supports one-cluster management with cloud-edge collaboration, real-time monitoring and fault warning. IP55, C4 corrosion protection and ground-mounted installation suit outdoor industrial and commercial sites."
+    }
+  ],
+  "order": 6,
+  "featured": false,
+  "seoTitle": "FH-241 Liquid-Cooled Energy Storage Cabinet — 100 kW / 241 kWh | Oliter",
+  "metaDescription": "Oliter FH-241 liquid-cooled energy storage cabinet: 100 kW / 241 kWh, 672–864 V LFP battery, IP55 and C4 protection, 6,000-cycle life and 8-unit parallel capability.",
+  "noindex": false,
+  "published": true,
+  "lastmod": "2026-12-21"
+}

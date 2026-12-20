@@ -48,7 +48,7 @@
       "answer": "Charge to 3.65 V maximum and discharge to 2.5 V cut-off, with a maximum continuous charge and discharge rate of 1.0C. The BMS must limit cell voltage and temperature during charge and discharge. The cell is rated for 4,000 cycles at 100% state of charge under laboratory conditions; actual pack life depends on depth of discharge, temperature and C-rate."
     }
   ],
-  "order": 10,
+  "order": 11,
   "featured": false,
   "seoTitle": "3.2V 100Ah LiFePO4 Prismatic Cell | 4,000 Cycles | Oliter",
   "metaDescription": "Oliter WLD50160120 3.2V 100Ah LiFePO4 prismatic cell: 50×160×120 mm, 1.9 kg, ≥160 Wh/kg, 0.3 mΩ internal resistance, 4,000 cycles. View specs.",

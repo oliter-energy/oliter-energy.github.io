@@ -1,28 +1,99 @@
 ---
+/**
+ * Privacy Policy & Cookie Notice (/privacy/).
+ *
+ * The analytics wording follows `site.json#analytics` automatically:
+ *   - `requireConsent: true`  → "only with your consent / Accept analytics / Cookie settings"
+ *   - `requireConsent: false` → "loads on visit / opt out via browser or Google opt-out add-on"
+ *   - analytics disabled      → "no analytics cookies"
+ * So toggling consent mode never leaves stale text on this page.
+ */
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import Breadcrumbs from '@/components/Breadcrumbs.astro';
 import site from '@/data/site.json';
 import { absUrl, SITE_URL } from '@/lib/seo';
 import { ui } from '@/lib/ui';
 
+// ---- analytics mode (mirrors src/components/Analytics.astro + verify-seo.mjs) ----
+const analyticsRaw = ((site as { analytics?: { provider?: string; id?: string; requireConsent?: boolean } }).analytics ?? {});
+const provider = ['ga4', 'plausible', 'umami'].includes(String(analyticsRaw.provider ?? ''))
+  ? String(analyticsRaw.provider)
+  : 'none';
+const measurementId = String(analyticsRaw.id ?? '').trim();
+const analyticsEnabled = provider !== 'none' && measurementId !== '';
+const consentRequired =
+  analyticsEnabled && (provider === 'ga4' ? analyticsRaw.requireConsent !== false : analyticsRaw.requireConsent === true);
+const analyticsName =
+  provider === 'ga4' ? 'Google Analytics 4' : provider === 'plausible' ? 'Plausible' : provider === 'umami' ? 'Umami' : 'analytics';
+const gaCookies = analyticsEnabled && provider === 'ga4';
+
+const siteHost = site.siteUrl.replace(/^https?:\/\//, '');
 const title = 'Privacy Policy & Cookie Notice';
-const seoTitle = 'Privacy Policy & Cookie Notice | Oliter Energy';
-const description =
-  'Privacy notice for oliter-energy.github.io: how Oliter Energy handles RFQ details, Google Analytics cookies, and your data rights and opt-out choices.';
+const seoTitle = `Privacy Policy & Cookie Notice | ${site.wordmark}`;
+const description = consentRequired
+  ? `Privacy notice for ${siteHost}: how ${site.wordmark} handles RFQ details, consent-based Google Analytics cookies and your data rights.`
+  : `Privacy notice for ${siteHost}: how ${site.wordmark} handles RFQ details, Google Analytics cookies, and your data rights and opt-out choices.`;
 const lastUpdated = '21 December 2026';
-const measurementId = String((site as { analytics?: { id?: string } }).analytics?.id ?? '');
 
 const breadcrumbs = [
   { name: ui.nav.home, href: '/' },
   { name: 'Privacy Policy', href: '/privacy/' },
 ];
 
-const sections = [
+const cookieRows: string[][] = gaCookies
+  ? [
+      ['_ga', 'Distinguishes browsers so Google Analytics can report visits across sessions.', '2 years'],
+      ['_ga_<measurement-id>', `Keeps a GA4 session state for the property ${measurementId}.`, '2 years'],
+      ...(consentRequired
+        ? [
+            [
+              'oe:analytics-consent',
+              'Local storage entry (not a cookie) that remembers whether you accepted or declined analytics.',
+              'Until you clear browser data',
+            ],
+          ]
+        : []),
+    ]
+  : [];
+
+const gaOptOut = 'tools.google.com/dlpage/gaoptout';
+
+const analyticsWhatWeCollect = !analyticsEnabled
+  ? 'This website does not run any third-party analytics or advertising scripts.'
+  : consentRequired
+    ? `Analytics data — only with your consent. If you click "Accept analytics", ${analyticsName} runs on our pages and collects page URLs, referrer, approximate location derived from your IP address, device and browser type, and interaction events such as outbound link clicks. We configure it without advertising features, and we never send your name, email address, phone number or message content to ${analyticsName}. If you decline, no analytics script is loaded at all.`
+    : `Analytics data. We use ${analyticsName} to understand which pages, products and guides help buyers. It collects page URLs, referrer, approximate location derived from your IP address, device and browser type, and interaction events such as outbound link clicks. We configure it without advertising features, and we never send your name, email address, phone number or message content to ${analyticsName}. You can stop it from loading by blocking cookies for this site in your browser or by installing the Google Analytics opt-out browser add-on.`;
+
+const cookiesIntro = !analyticsEnabled
+  ? 'We do not use advertising cookies, social plug-ins, third-party tracking pixels or analytics cookies.'
+  : !gaCookies
+    ? `We do not use advertising cookies, social plug-ins or third-party tracking pixels. ${analyticsName} is cookieless and does not store cookies or local storage on your device.`
+    : consentRequired
+      ? 'We do not use advertising cookies, social plug-ins or third-party tracking pixels. The only cookies are the Google Analytics cookies set after you accept analytics:'
+      : 'We do not use advertising cookies, social plug-ins or third-party tracking pixels. The only cookies are the Google Analytics cookies set when you visit our pages:';
+
+const analyticsHowWeUse = !analyticsEnabled
+  ? null
+  : consentRequired
+    ? 'We use analytics data, only where you have consented, to understand which products, guides and pages help buyers so we can improve the website. You can withdraw that consent at any time by clicking "Cookie settings" in the footer and declining, or by clearing your browser data for this site.'
+    : `We use analytics data to understand which products, guides and pages help buyers so we can improve the website. This is based on our legitimate interest in measuring and improving our B2B website. You can opt out at any time by blocking cookies for this site in your browser, clearing cookies already set, or installing the Google Analytics opt-out browser add-on (${gaOptOut}). Blocking analytics does not affect quotes or support.`;
+
+const processors = [
+  'GitHub (static website hosting)',
+  'Vercel (form relay)',
+  ...(analyticsEnabled
+    ? [provider === 'ga4' ? `Google (Google Analytics${consentRequired ? ', only after consent' : ''})` : analyticsName]
+    : []),
+];
+
+type Section = { id: string; heading: string; paragraphs: string[]; table?: string[][] };
+
+const sections: Section[] = [
   {
     id: 'who-we-are',
     heading: '1. Who we are',
     paragraphs: [
-      `${site.legalName} ("Oliter Energy", "we", "us") operates ${site.siteUrl.replace(/^https?:\/\//, '')}, the website you are reading. We are the controller of the personal data described in this notice. For any privacy question or request, contact us at ${site.contact.email} or write to us at ${site.address.street}, ${site.address.district}, ${site.address.city} ${site.address.postalCode}, ${site.address.countryName}.`,
+      `${site.legalName} ("${site.wordmark}", "we", "us") operates ${siteHost}, the website you are reading. We are the controller of the personal data described in this notice. For any privacy question or request, contact us at ${site.contact.email} or write to us at ${site.address.street}, ${site.address.district}, ${site.address.city} ${site.address.postalCode}, ${site.address.countryName}.`,
     ],
   },
   {
@@ -31,27 +102,22 @@ const sections = [
     paragraphs: [
       'Enquiry details you submit. When you send a request for quotation or a technical question, we collect what you enter in the form: your name, company, email address, phone or WhatsApp number, country or port, enquiry type, product of interest, quantity, how you found us and your message.',
       'Technical data attached to an enquiry. To deliver and route your enquiry we also record the page you submitted from, the selected product label, your browser language (as a country hint) and the time of submission. Our form relay is hosted by Vercel and is reachable from the public internet, so standard server logs (such as IP address, user agent and timestamp) may be processed for security and abuse prevention.',
-      'Analytics data. We use Google Analytics 4 to understand which pages, products and guides help buyers. It collects page URLs, referrer, approximate location derived from your IP address, device and browser type, and interaction events such as outbound link clicks. We configure it without advertising features, and we never send your name, email address, phone number or message content to Google Analytics. You can stop it from loading by blocking cookies for this site in your browser or by installing the Google Analytics opt-out browser add-on.',
+      analyticsWhatWeCollect,
       'We do not ask for or knowingly collect special-category data, and this B2B website is not directed at children.',
     ],
   },
   {
     id: 'cookies',
     heading: '3. Cookies and local storage',
-    paragraphs: [
-      'We do not use advertising cookies, social plug-ins or third-party tracking pixels. The only cookies are the Google Analytics cookies set when you visit our pages:',
-    ],
-    table: [
-      ['_ga', 'Distinguishes browsers so Google Analytics can report visits across sessions.', '2 years'],
-      ['_ga_<measurement-id>', `Keeps a GA4 session state for the property ${measurementId}.`, '2 years'],
-    ],
+    paragraphs: [cookiesIntro],
+    table: cookieRows.length > 0 ? cookieRows : undefined,
   },
   {
     id: 'how-we-use',
     heading: '4. How and why we use it',
     paragraphs: [
       'We use enquiry details to reply to your request, prepare quotations, provide technical support and keep records of our business relationship. This processing is necessary to take steps at your request before entering a contract and to pursue our legitimate interest in responding to business enquiries.',
-      'We use analytics data to understand which products, guides and pages help buyers so we can improve the website. This is based on our legitimate interest in measuring and improving our B2B website. You can opt out at any time by blocking cookies for this site in your browser, clearing cookies already set, or installing the Google Analytics opt-out browser add-on (tools.google.com/dlpage/gaoptout). Blocking analytics does not affect quotes or support.',
+      ...(analyticsHowWeUse ? [analyticsHowWeUse] : []),
       'We do not sell your personal data and we do not share it for cross-context behavioural advertising.',
     ],
   },
@@ -59,23 +125,23 @@ const sections = [
     id: 'sharing',
     heading: '5. Who processes it for us',
     paragraphs: [
-      'Enquiries are delivered to our sales team through our Enterprise WeChat (WeCom) group chat and our email inbox, and are hosted by our service providers: GitHub (static website hosting), Vercel (form relay) and Google (Google Analytics). These providers process data on our behalf under their data processing terms. Because we are based in China, your enquiry may be transferred to and handled by our team in China; we take reasonable steps to protect it in line with this notice.',
+      `Enquiries are delivered to our sales team through our Enterprise WeChat (WeCom) group chat and our email inbox, and are hosted by our service providers: ${processors.join(', ')}. These providers process data on our behalf under their data processing terms. Because we are based in China, your enquiry may be transferred to and handled by our team in China; we take reasonable steps to protect it in line with this notice.`,
     ],
   },
   {
     id: 'retention',
     heading: '6. How long we keep it',
     paragraphs: [
-      'Enquiry records are kept for as long as needed to answer your request and maintain our business records, and are then deleted or archived in line with our internal retention practice. Google Analytics event data is retained for up to 14 months. Server logs at our hosting providers are kept for the short periods those providers use for security and operations.',
+      `Enquiry records are kept for as long as needed to answer your request and maintain our business records, and are then deleted or archived in line with our internal retention practice.${analyticsEnabled ? ' Google Analytics event data is retained for up to 14 months.' : ''} Server logs at our hosting providers are kept for the short periods those providers use for security and operations.`,
     ],
   },
   {
     id: 'your-rights',
     heading: '7. Your rights',
     paragraphs: [
-      'Depending on where you live, you may have the right to access the personal data we hold about you, correct it, delete it, restrict or object to its processing, receive it in a portable format, or object to analytics at any time. You may also lodge a complaint with your local data protection authority. To exercise a right, email us at ' +
-        site.contact.email +
-        ' and we will respond within the time required by applicable law.',
+      `Depending on where you live, you may have the right to access the personal data we hold about you, correct it, delete it, restrict or object to its processing, receive it in a portable format, or ${
+        consentRequired ? 'withdraw consent at any time' : 'object to analytics at any time'
+      }. You may also lodge a complaint with your local data protection authority. To exercise a right, email us at ${site.contact.email} and we will respond within the time required by applicable law.`,
     ],
   },
   {
@@ -86,6 +152,13 @@ const sections = [
     ],
   },
 ];
+
+const heroLead = consentRequired
+  ? 'What we collect through this website, why we collect it, and the choices you have — including analytics cookies that load only after you accept.'
+  : 'What we collect through this website, why we collect it, and the choices you have — including how to opt out of analytics cookies.';
+const contactNote = consentRequired
+  ? 'You can change your analytics choice at any time with "Cookie settings" in the footer.'
+  : "You can opt out of analytics at any time by blocking cookies for this site or using Google's opt-out browser add-on.";
 ---
 
 <BaseLayout
@@ -111,10 +184,7 @@ const sections = [
     <div class="wrap py-12 lg:py-14">
       <p class="eyebrow">Legal</p>
       <h1 class="mt-3 max-w-3xl text-3xl font-bold leading-tight sm:text-4xl">{title}</h1>
-      <p class="mt-4 max-w-2xl text-lg leading-relaxed text-slate-600">
-        What we collect through this website, why we collect it, and the choices you have — including how to
-        opt out of analytics cookies.
-      </p>
+      <p class="mt-4 max-w-2xl text-lg leading-relaxed text-slate-600">{heroLead}</p>
       <p class="mt-3 text-sm text-slate-500">Last updated: {lastUpdated}</p>
     </div>
   </section>
@@ -159,7 +229,7 @@ const sections = [
         <p class="mt-2 text-sm leading-relaxed text-slate-600">
           Email <a href={`mailto:${site.contact.email}`} class="font-semibold text-accent hover:text-brand">{site.contact.email}</a>
           or call <a href={`tel:${site.contact.phone.replace(/[^+\d]/g, '')}`} class="font-semibold text-accent hover:text-brand">{site.contact.phone}</a>.
-          You can opt out of analytics at any time by blocking cookies for this site or using Google's opt-out browser add-on.
+          {contactNote}
         </p>
       </div>
     </div>

@@ -172,7 +172,7 @@ if (redeployFlag) {
   } else {
     const depId = dep.uid || dep.id;
     console.log('latest production deployment:', depId);
-    const r = await api('POST', '/v13/deployments?forceNew=1', { deploymentId: depId, target: 'production' });
+    const r = await api('POST', '/v13/deployments?forceNew=1', { name: project, deploymentId: depId, target: 'production' });
     if (r.status !== 200 && r.status !== 201) {
       console.error('Redeploy failed:', r.status, JSON.stringify(r.body).slice(0, 300));
       process.exitCode = 1;

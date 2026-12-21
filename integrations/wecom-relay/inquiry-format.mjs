@@ -17,7 +17,7 @@
 
 const encoder = new TextEncoder();
 
-export const DEFAULT_SOURCE = '英语独立站1';
+export const DEFAULT_SOURCE = '英语独立站';
 export const WECOM_MARKDOWN_LIMIT = 4000; // WeCom hard limit is 4096 bytes; keep a small margin.
 
 const INQUIRY_TYPES = {

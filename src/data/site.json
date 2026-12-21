@@ -168,12 +168,12 @@
     "provider": "webhook",
     "endpoint": "https://oliter-site.vercel.app/api/inquiry",
     "sourceLabel": {
-      "en": "英语独立站1",
-      "es": "西语独立站1",
-      "zh-CN": "中文独立站1",
-      "de": "德语独立站1",
-      "ru": "俄语独立站1",
-      "ar": "阿语独立站1"
+      "en": "英语独立站",
+      "es": "西语独立站",
+      "zh-CN": "中文独立站",
+      "de": "德语独立站",
+      "ru": "俄语独立站",
+      "ar": "阿语独立站"
     },
     "turnstileSiteKey": "",
     "mailtoFallback": true,

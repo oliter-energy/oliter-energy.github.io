@@ -14,7 +14,7 @@
  * Environment (.env / .env.local at the project root; real env wins):
  *   WECOM_WEBHOOK      WeCom group robot webhook (required to deliver inquiries).
  *                      Must be https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=...
- *   INQUIRY_SOURCE     Label shown in the group message (default: 英语独立站1)
+ *   INQUIRY_SOURCE     Label shown in the group message (default: 英语独立站)
  *   SITE_ORIGIN        Production origin, e.g. https://www.example.com. Used as the
  *                      default origin allowlist when ALLOWED_ORIGIN is unset.
  *   ALLOWED_ORIGIN     Comma-separated origins allowed to POST /api/inquiry.

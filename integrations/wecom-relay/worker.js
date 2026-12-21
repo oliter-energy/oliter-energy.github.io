@@ -13,7 +13,7 @@
  *   1. wrangler deploy --config integrations/wecom-relay/wrangler.toml
  *   2. wrangler secret put WECOM_WEBHOOK --config ...
  *      -> https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=...
- *   3. Set ALLOWED_ORIGIN (comma-separated) and INQUIRY_SOURCE=英语独立站1 in vars.
+ *   3. Set ALLOWED_ORIGIN (comma-separated) and INQUIRY_SOURCE=英语独立站 in vars.
  *   4. Point forms.endpoint at https://<worker-host>/inquiry (or a custom domain).
  *
  * Secrets never ship in the static site. Origin allowlist, per-IP best-effort

@@ -551,7 +551,7 @@ function runDistChecks() {
       } else if (!html.includes(`data-id="${analyticsConfig.id}"`)) {
         err(scope, `analytics hook does not carry the configured id "${analyticsConfig.id}" (stale build?)`);
       }
-      const hasBanner = html.includes('data-cookie-banner');
+      const hasBanner = /data-cookie-banner[\s=>]/.test(html); // markup attribute, not the querySelector string in the inline script
       if (analyticsConfig.consentRequired && !hasBanner) {
         err(scope, 'analytics consent is required but this page has no cookie banner');
       }

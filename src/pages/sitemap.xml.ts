@@ -10,7 +10,7 @@ import {
   solutionSlug,
 } from '@/lib/content';
 import { absUrl, isoDate } from '@/lib/seo';
-import { LOCALE_DEFS, localePath } from '@/lib/i18n';
+import { LOCALE_DEFS, ACTIVE_LOCALE_DEFS, localePath } from '@/lib/i18n';
 
 interface SitemapEntry {
   /** Locale-independent base path, e.g. "/products/foo/". */
@@ -143,11 +143,13 @@ export const GET: APIRoute = async () => {
 
   const xmlBlocks: string[] = [];
   const seen = new Set<string>();
+  const multiLocale = ACTIVE_LOCALE_DEFS.length > 1;
   for (const entry of entries) {
-    const locales = entry.translated ? LOCALE_DEFS : [LOCALE_DEFS[0]];
-    const alternates = entry.translated
+    const hasAlternates = entry.translated && multiLocale;
+    const locales = entry.translated ? ACTIVE_LOCALE_DEFS : [LOCALE_DEFS[0]];
+    const alternates = hasAlternates
       ? [
-          ...LOCALE_DEFS.map((d) => ({ hreflang: d.hreflang, href: absUrl(localePath(entry.base, d.code)) })),
+          ...ACTIVE_LOCALE_DEFS.map((d) => ({ hreflang: d.hreflang, href: absUrl(localePath(entry.base, d.code)) })),
           { hreflang: 'x-default', href: absUrl(entry.base) },
         ]
       : [];

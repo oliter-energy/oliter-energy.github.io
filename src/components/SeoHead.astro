@@ -1,7 +1,7 @@
 ---
 import site from '@/data/site.json';
 import { absUrl, normalizePath } from '@/lib/seo';
-import { localeFromPath, localeDef, isTranslatedBase, translatedAlternates } from '@/lib/i18n';
+import { localeFromPath, localeDef, isTranslatedBase, translatedAlternates, ACTIVE_LOCALE_DEFS } from '@/lib/i18n';
 
 interface Props {
   title: string;
@@ -34,8 +34,9 @@ const canonical = basePath === null ? null : absUrl(prefix + normalizePath(baseP
 const ogImageUrl = absUrl(ogImage);
 
 // Only core pages that exist in every active locale advertise hreflang alternates.
-// English-only pages (guides, compliance, 404) keep a single self-referencing hreflang.
-const translated = basePath !== null && isTranslatedBase(basePath);
+// A single-locale site has no alternate set (self + x-default only), and English-only
+// pages (guides, compliance, 404) keep a single self-referencing hreflang.
+const translated = basePath !== null && isTranslatedBase(basePath) && ACTIVE_LOCALE_DEFS.length > 1;
 const alternates = translated ? translatedAlternates(basePath as string) : null;
 const selfHreflang = def.hreflang;
 ---

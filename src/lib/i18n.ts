@@ -37,8 +37,21 @@ export const LOCALE_DEFS: LocaleDef[] = [
   { code: 'zh-CN', segment: 'zh', htmlLang: 'zh-CN', hreflang: 'zh-Hans', ogLocale: 'zh_CN', label: '简体中文', shortLabel: '中文', dir: 'ltr' },
 ];
 
+/** Locales switched on in site.json#locales (the default `en` is always published). */
+const SITE_LOCALES: string[] = Array.isArray((site as { locales?: unknown }).locales)
+  ? ((site as { locales: string[] }).locales)
+  : ['en'];
+
+/**
+ * Locale definitions this site actually publishes. Add a locale to LOCALE_DEFS, list its
+ * code in site.json#locales and provide `src/i18n/<code>/*.json`; nothing else is needed.
+ */
+export const ACTIVE_LOCALE_DEFS: LocaleDef[] = LOCALE_DEFS.filter(
+  (d) => d.code === 'en' || SITE_LOCALES.includes(d.code),
+);
+
 /** Locales that have translated pages in the current batch (used by getStaticPaths). */
-export const TRANSLATED_LOCALES: Locale[] = LOCALE_DEFS.filter((d) => d.code !== 'en').map((d) => d.code);
+export const TRANSLATED_LOCALES: Locale[] = ACTIVE_LOCALE_DEFS.filter((d) => d.code !== 'en').map((d) => d.code);
 
 const SEGMENT_TO_LOCALE: Record<string, Locale> = Object.fromEntries(
   LOCALE_DEFS.filter((d) => d.segment).map((d) => [d.segment.toLowerCase(), d.code]),
@@ -159,7 +172,7 @@ export interface AlternateLink {
 export function translatedAlternates(basePath: string): AlternateLink[] {
   const base = normalizePath(basePath);
   return [
-    ...LOCALE_DEFS.map((d) => ({
+    ...ACTIVE_LOCALE_DEFS.map((d) => ({
       hreflang: d.hreflang,
       href: absUrl(localePath(base, d.code)),
       code: d.code,
@@ -173,7 +186,7 @@ export function translatedAlternates(basePath: string): AlternateLink[] {
 export function switchLinks(pathname: string): { code: Locale; label: string; shortLabel: string; hreflang: string; htmlLang: string; href: string; current: boolean }[] {
   const base = stripLocale(pathname);
   const current = localeFromPath(pathname);
-  return LOCALE_DEFS.map((d) => ({
+  return ACTIVE_LOCALE_DEFS.map((d) => ({
     code: d.code,
     label: d.label,
     shortLabel: d.shortLabel,

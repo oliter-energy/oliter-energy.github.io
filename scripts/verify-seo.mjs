@@ -184,6 +184,11 @@ const missingTranslations = (reference, translation) => {
 /* ------------------------------------------------------------------ */
 
 const site = readJson('src/data/site.json');
+/** Locales this site actually publishes: `en` plus every code listed in site.json#locales. */
+const SITE_LOCALE_CODES = Array.isArray(site.locales) ? site.locales.filter((c) => typeof c === 'string') : [];
+const ACTIVE_LOCALES = I18N_LOCALES.filter((l) => l.code === 'en' || SITE_LOCALE_CODES.includes(l.code));
+const ACTIVE_TRANSLATED_DEFS = ACTIVE_LOCALES.filter((l) => l.code !== 'en');
+const MULTI_LOCALE = ACTIVE_TRANSLATED_DEFS.length > 0;
 const categories = readJson('src/data/categories.json');
 const faqData = readJson('src/data/faq.json');
 const about = readJson('src/data/about.json');
@@ -503,7 +508,7 @@ const scanTargets = [
         .filter((f) => f.endsWith('.md'))
         .map((f) => path.relative(ROOT, f).split(path.sep).join('/')),
     ),
-  ...TRANSLATED_LOCALE_DEFS.flatMap((def) => {
+  ...ACTIVE_TRANSLATED_DEFS.flatMap((def) => {
     const packDir = path.join(ROOT, 'src/i18n', def.code);
     if (!fs.existsSync(packDir)) return [];
     return fs
@@ -532,15 +537,20 @@ const i18nStats = { locales: 0, packs: 0, solutionTranslations: 0 };
 const uiDefaults = readJson('src/data/ui-defaults.json');
 const pagesDefaults = readJson('src/data/pages.json');
 
-if (!Array.isArray(site.locales) || site.locales.length < 2) {
-  err('site.json', 'site.locales must list the active locales (at least the default "en" and one translation)');
+if (!Array.isArray(site.locales) || site.locales.length < 1) {
+  err('site.json', 'site.locales must list the active locales and start with "en" (e.g. ["en"], or ["en","es"] once translated)');
 } else {
   if (site.locales[0] !== 'en') err('site.json', 'site.locales must start with the default locale "en"');
+  const seenLocales = new Set();
   for (const code of site.locales) {
     if (!LOCALE_BY_CODE[code]) err('site.json', `site.locales contains "${code}" which is not defined in the i18n model (src/lib/i18n.ts / verify-seo.mjs)`);
+    if (seenLocales.has(code)) err('site.json', `site.locales lists "${code}" twice`);
+    seenLocales.add(code);
   }
-  for (const def of TRANSLATED_LOCALE_DEFS) {
-    if (!site.locales.includes(def.code)) err('site.json', `translated locale "${def.code}" is implemented but missing from site.locales`);
+}
+for (const def of TRANSLATED_LOCALE_DEFS) {
+  if (fs.existsSync(path.join(ROOT, 'src/i18n', def.code)) && !SITE_LOCALE_CODES.includes(def.code)) {
+    err('site.json', `translation packs exist for "${def.code}" but it is not listed in site.locales`);
   }
 }
 if (site.reservedLocales !== undefined) {
@@ -556,7 +566,7 @@ if (site.reservedLocales !== undefined) {
 const MODEL_LABEL_RE = /^(51\.2V|64V|76\.8V) \d+Ah$|^OLT-\d+[CH]$/;
 const UNIT_STRIP_RE = /Wh\/kg|kWh|MWh|Hz|Vac|IP\d+|mm|kg|mΩ|°C|Ah|kW|PCS|BMS|EMS|RS485|CAN|LAN|ETH|USB|LFP|UN|IEC|CE|TUV|APP|WiFi|±|≤|≥|×/g;
 
-for (const def of TRANSLATED_LOCALE_DEFS) {
+for (const def of ACTIVE_TRANSLATED_DEFS) {
   const locale = def.code;
   const dir = path.join(ROOT, 'src/i18n', locale);
   if (!fs.existsSync(dir)) {
@@ -1116,8 +1126,8 @@ function runDistChecks() {
         actualAlts.set(a.hreflang, a.href ?? '');
       }
       const expectedAlts = new Map();
-      if (translatedBase) {
-        for (const def of I18N_LOCALES) {
+      if (translatedBase && MULTI_LOCALE) {
+        for (const def of ACTIVE_LOCALES) {
           expectedAlts.set(def.hreflang, SITE_URL + localeUrlFor(basePath, def));
         }
         expectedAlts.set('x-default', SITE_URL + basePath);
@@ -1142,7 +1152,7 @@ function runDistChecks() {
         .filter((a) => (a.property ?? '') === 'og:locale:alternate')
         .map((a) => a.content ?? '')
         .sort();
-      const ogAltExpected = (translatedBase ? I18N_LOCALES.filter((d) => d.code !== pageLocale.code).map((d) => d.ogLocale) : []).sort();
+      const ogAltExpected = (translatedBase && MULTI_LOCALE ? ACTIVE_LOCALES.filter((d) => d.code !== pageLocale.code).map((d) => d.ogLocale) : []).sort();
       if (JSON.stringify(ogAltActual) !== JSON.stringify(ogAltExpected)) {
         err(scope, `og:locale:alternate must be ${JSON.stringify(ogAltExpected)}, got ${JSON.stringify(ogAltActual)}`);
       }
@@ -1307,10 +1317,14 @@ function runDistChecks() {
 
     if (!is404) {
       if (switcherLinks > 0) switcherPages += 1;
-      for (const def of I18N_LOCALES) {
-        if (!switchCounts.get(def.code)) {
-          err(scope, `language switcher is missing a link to "${def.label}" (${def.code})`);
+      if (MULTI_LOCALE) {
+        for (const def of ACTIVE_LOCALES) {
+          if (!switchCounts.get(def.code)) {
+            err(scope, `language switcher is missing a link to "${def.label}" (${def.code})`);
+          }
         }
+      } else if (switcherLinks > 0) {
+        err(scope, 'single-locale site must not render language switcher links');
       }
     }
 
@@ -1398,8 +1412,8 @@ function runDistChecks() {
       const locDef = LOCALE_BY_SEGMENT[firstSeg] ?? LOCALE_BY_CODE.en;
       const locBase = locDef.segment ? (pathname === `/${locDef.segment}/` ? '/' : pathname.slice(locDef.segment.length + 1)) : pathname;
       const expectedAlt = new Map();
-      if (isTranslatedBase(locBase)) {
-        for (const def of I18N_LOCALES) expectedAlt.set(def.hreflang, SITE_URL + localeUrlFor(locBase, def));
+      if (isTranslatedBase(locBase) && MULTI_LOCALE) {
+        for (const def of ACTIVE_LOCALES) expectedAlt.set(def.hreflang, SITE_URL + localeUrlFor(locBase, def));
         expectedAlt.set('x-default', SITE_URL + locBase);
       }
       for (const [hreflang, href] of expectedAlt) {
@@ -1521,7 +1535,7 @@ function report({ contentOnly = false } = {}) {
       );
     }
     console.log(
-      `  languages: ${I18N_LOCALES.map((l) => (l.segment ? `${l.code} -> /${l.segment}/` : `${l.code} -> /`)).join(', ')} | pages with language switcher: ${stats.switcherPages}`,
+      `  languages: ${ACTIVE_LOCALES.map((l) => (l.segment ? `${l.code} -> /${l.segment}/` : `${l.code} -> /`)).join(', ')}${MULTI_LOCALE ? '' : ' (single-locale)'} | pages with language switcher: ${stats.switcherPages}`,
     );
     if (site.forms?.provider && site.forms.provider !== 'none') {
       let endpointHost = String(site.forms.relayEndpoint || site.forms.endpoint || '');

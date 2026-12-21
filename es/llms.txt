@@ -1,0 +1,55 @@
+# OLITER Energy (Jiangsu Oliter Energy Technology Co., Ltd.)
+
+> Jiangsu Oliter Energy Technology Co., Ltd. es un fabricante con sede en Gaoyou de baterías LiFePO4 de almacenamiento, paquetes de sustitución de plomo-ácido, celdas prismáticas y paquetes de potencia para vehículos eléctricos. Fundada en 1998, Oliter opera una base de producción de 50.000 m² y suministra a clientes residenciales, comerciales, de servicios públicos y de transporte en más de 60 países, con ensamblaje propio, integración de BMS y documentación de exportación. Contacto: info@oltmail.com · +86 514 8443 3999 · Lun–Vie, 08:30–18:00 (GMT+8); soporte posventa 7×24. Mercados: Europa, Sudeste Asiático, África, América Latina, Oriente Medio, Asia Central, Oceanía.
+
+Sitio en español: https://oliter-energy.github.io/es/ — todos los datos proceden de las fichas técnicas y páginas publicadas en el sitio.
+
+## Productos
+
+- [Batería LiFePO4 de pared — 51.2V 100Ah](https://oliter-energy.github.io/es/products/wall-mounted-51-2v-100ah/): La batería LiFePO4 de pared de Oliter es una unidad de 51,2 V 100 Ah que almacena 5,12 kWh en un recinto IP55 para instalación exterior o en cuarto de instalaciones.
+- [Batería LiFePO4 apilable de alta tensión — 204.8V 100Ah](https://oliter-energy.github.io/es/products/stackable-204-8v-100ah/): La batería LiFePO4 apilable de Oliter es una torre de alta tensión de 204,8 V 100 Ah que almacena 20,48 kWh en un conjunto 64S1P de suelo.
+- [Batería LiFePO4 apilable slim de alta tensión — 153.6V 100Ah](https://oliter-energy.github.io/es/products/slim-stackable-153-6v-100ah/): La batería LiFePO4 apilable slim de Oliter es un sistema de alta tensión de 153,6 V 100 Ah que almacena 15,36 kWh en un recinto ultradelgado de 200 mm de fondo.
+- [Batería LiFePO4 de rack de alta tensión — 204.8V 100Ah](https://oliter-energy.github.io/es/products/hv-rack-204-8v-100ah/): La batería de rack de alta tensión Oliter es un sistema LiFePO4 de 204,8 V 100 Ah formado por módulos de 19 pulgadas 3U, con celdas 64S1P que almacenan 20,48 kWh en un gabinete de 600 × 600 × 1100 mm.
+- [Batería LiFePO4 para rack — 51.2V 100Ah (3U)](https://oliter-energy.github.io/es/products/rack-51-2v-100ah/): La batería LiFePO4 para rack de Oliter es un módulo de 51,2 V 100 Ah que ocupa 3U en un gabinete estándar de 19 pulgadas y almacena 5,12 kWh.
+- [Gabinete de almacenamiento de energía refrigerado por líquido FH-241 — 100 kW / 241 kWh](https://oliter-energy.github.io/es/products/fh-241-liquid-cooled-cabinet/): El Oliter FH-241 es un gabinete de almacenamiento de energía refrigerado por líquido de 100 kW / 241 kWh con EMS, PCS y BMS integrados.
+- [Sistema de almacenamiento de energía en baterías (BESS) contenedorizado — de 500 kWh a 2 MWh](https://oliter-energy.github.io/es/products/containerized-bess-mw/): El sistema de almacenamiento de energía en baterías (BESS) contenedorizado de Oliter integra bastidores de baterías, conversión de potencia, gestión de energía y refrigeración por aire forzado en un contenedor exterior de 20 a 40 ft.
+- [Batería LiFePO4 12.8V 100Ah, reemplazo directo de plomo-ácido](https://oliter-energy.github.io/es/products/drop-in-12-8v-100ah/): La batería LiFePO4 de reemplazo directo Oliter 12.8 V 100 Ah sustituye un bloque de plomo-ácido estándar con 1.280 Wh de almacenamiento en una caja de 330 × 171 × 214 mm y 12 kg.
+- [Batería LiFePO4 25.6V 120Ah, reemplazo directo de plomo-ácido](https://oliter-energy.github.io/es/products/drop-in-25-6v-120ah/): La batería LiFePO4 Oliter 25.6 V 120 Ah entrega 3.072 Wh en una caja ABS IP65 como reemplazo de plomo-ácido de 24 V.
+- [Batería LiFePO4 25.6V 100Ah, reemplazo directo de plomo-ácido](https://oliter-energy.github.io/es/products/drop-in-25-6v-100ah/): La batería LiFePO4 Oliter 25.6 V 100 Ah ofrece 2.560 Wh en una caja de 530 × 207 × 215 mm y 24 kg como reemplazo directo de plomo-ácido de 24 V.
+- [Celda prismática LiFePO4 3.2V 100Ah](https://oliter-energy.github.io/es/products/prismatic-cell-3-2v-100ah/): La Oliter WLD50160120 es una celda prismática LiFePO4 de 3,2 V 100 Ah que mide 50 × 160 × 120 mm y pesa 1,9 kg.
+- [Paquete de baterías para motocicleta eléctrica](https://oliter-energy.github.io/es/products/e-motorcycle-battery/): Los paquetes de baterías Oliter para motocicleta eléctrica cubren ocho modelos desde 51,2 V 24 Ah (1,23 kWh) hasta 76,8 V 60 Ah (4,6 kWh), con pesos de 8,5 kg a 29 kg.
+- [Paquete de baterías para vehículos comerciales — series C y H](https://oliter-energy.github.io/es/products/standard-battery-pack/): Los paquetes de baterías Oliter para vehículos comerciales se ofrecen en recintos de las series C y H con ocho modelos de 31,64 kWh a 70,66 kWh.
+
+## Categorías de producto
+
+- [Almacenamiento residencial: baterías de pared y apilables para el hogar](https://oliter-energy.github.io/es/products/category/residential-energy-storage/): El almacenamiento residencial Oliter incluye tres baterías para el hogar: una de pared de 5,12 kWh y dos apilables de alta tensión de 15,36 kWh y 20,48 kWh, construidas con celdas de 3,2 V 100 Ah.
+- [Almacenamiento comercial y de servicios públicos: racks, gabinetes líquidos y contenedores MW](https://oliter-energy.github.io/es/products/category/commercial-utility-storage/): El almacenamiento comercial y de servicios públicos de Oliter abarca baterías de rack de 51,2 V 100 Ah y 204,8 V 100 Ah, un gabinete refrigerado por líquido de 100 kW / 241 kWh y un BESS en contenedor de 500 kWh a 2 MWh.
+- [Baterías LiFePO4 de sustitución de plomo-ácido y celdas prismáticas](https://oliter-energy.github.io/es/products/category/lifepo4-batteries/): Las baterías y celdas LiFePO4 de Oliter sustituyen bloques de plomo-ácido en sistemas de 12 V y 24 V.
+- [Paquetes de baterías de litio para vehículos eléctricos y maquinaria](https://oliter-energy.github.io/es/products/category/power-batteries/): Las baterías de potencia de Oliter cubren motos eléctricas y vehículos eléctricos comerciales.
+
+## Soluciones
+
+- [Almacenamiento con baterías para centros de datos y respaldo UPS](https://oliter-energy.github.io/es/solutions/data-center-power/): Los centros de datos y las instalaciones de coubicación usan almacenamiento con baterías para atravesar perturbaciones de red y cubrir el intervalo hasta que arrancan los generadores de respaldo.
+- [Respaldo con baterías para estaciones base de telecomunicaciones y sitios remotos](https://oliter-energy.github.io/es/solutions/telecom-site-power/): Las estaciones base de telecomunicaciones necesitan baterías compactas y de larga vida que toleren el calor, grandes oscilaciones de temperatura y descargas parciales frecuentes.
+- [Microrredes solares con almacenamiento para sitios comerciales e industriales](https://oliter-energy.github.io/es/solutions/solar-storage-microgrids/): Las microrredes solares con almacenamiento guardan la producción fotovoltaica diurna para los picos nocturnos, mantienen las cargas críticas durante los cortes y reducen el uso de diésel en sitios con red débil.
+
+## Preguntas frecuentes
+
+- [Preguntas frecuentes](https://oliter-energy.github.io/es/faq/): Respuestas sobre dimensionamiento LiFePO4, kWh por batería de 51,2 V 100 Ah, baterías apilables frente a rack, pedidos, plazos, certificaciones, envío UN 38.3 y garantía.
+
+## Páginas de empresa
+
+- [Sobre Oliter](https://oliter-energy.github.io/es/about/): Oliter Energy: fundada en 1998 en Gaoyou, Jiangsu; base de producción de 50.000 m²; almacenamiento LiFePO4, baterías de sustitución de plomo-ácido y paquetes para VE.
+- [Contacto y solicitud de cotización](https://oliter-energy.github.io/es/contact/): Envíe su necesidad de baterías a Oliter. Solicite cotización, ficha técnica o revisión técnica por correo, WhatsApp o el formulario RFQ. Respondemos en un día hábil.
+
+## Idiomas
+
+- [English](https://oliter-energy.github.io/llms.txt): English index and full plain-text reference.
+- [简体中文 (zh-CN)](https://oliter-energy.github.io/zh/llms.txt): índice localizado y referencia completa del sitio en /zh/
+
+## Opcional
+
+- [Especificaciones completas en texto plano](https://oliter-energy.github.io/es/llms-full.txt): 13 productos: resumen, especificaciones, puntos destacados, aplicaciones y FAQ.
+- [Guías técnicas (en inglés)](https://oliter-energy.github.io/guides/)
+- [Certificaciones y cumplimiento (en inglés)](https://oliter-energy.github.io/compliance/)
+- [Mapa del sitio](https://oliter-energy.github.io/sitemap.xml)

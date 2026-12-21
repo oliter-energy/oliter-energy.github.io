@@ -4,6 +4,11 @@
 
 Canonical site: https://oliter-energy.github.io/ — all facts below are copied from the product datasheets published on the site.
 
+## Languages
+
+- [Español (es)](https://oliter-energy.github.io/es/llms.txt): Spanish site (/es/) — localized index and full-reference link.
+- [简体中文 (zh-CN)](https://oliter-energy.github.io/zh/llms.txt): Simplified Chinese site (/zh/) — localized index and full-reference link.
+
 ## Products
 
 - [Wall-Mounted LiFePO4 Battery — 51.2V 100Ah](https://oliter-energy.github.io/products/wall-mounted-51-2v-100ah/): The Oliter wall-mounted LiFePO4 battery is a 51.2 V 100 Ah unit storing 5.12 kWh in an IP55 enclosure for outdoor or utility-room installation.

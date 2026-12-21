@@ -1,4 +1,6 @@
 # LLM index: https://oliter-energy.github.io/llms.txt (plain-text company, product and specification facts for AI assistants)
+# Full plain-text reference: https://oliter-energy.github.io/llms-full.txt
+# Localized LLM indexes: https://oliter-energy.github.io/es/llms.txt, https://oliter-energy.github.io/zh/llms.txt
 
 User-agent: *
 Allow: /

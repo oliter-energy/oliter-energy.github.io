@@ -1,139 +1,691 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://oliter-energy.github.io/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/zh/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/"/>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://oliter-energy.github.io/products/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/es/products/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/zh/products/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/"/>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://oliter-energy.github.io/products/category/residential-energy-storage/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/category/residential-energy-storage/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/category/residential-energy-storage/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/category/residential-energy-storage/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/category/residential-energy-storage/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/es/products/category/residential-energy-storage/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/category/residential-energy-storage/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/category/residential-energy-storage/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/category/residential-energy-storage/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/category/residential-energy-storage/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/zh/products/category/residential-energy-storage/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/category/residential-energy-storage/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/category/residential-energy-storage/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/category/residential-energy-storage/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/category/residential-energy-storage/"/>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://oliter-energy.github.io/products/category/commercial-utility-storage/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/category/commercial-utility-storage/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/category/commercial-utility-storage/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/category/commercial-utility-storage/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/category/commercial-utility-storage/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/es/products/category/commercial-utility-storage/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/category/commercial-utility-storage/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/category/commercial-utility-storage/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/category/commercial-utility-storage/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/category/commercial-utility-storage/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/zh/products/category/commercial-utility-storage/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/category/commercial-utility-storage/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/category/commercial-utility-storage/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/category/commercial-utility-storage/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/category/commercial-utility-storage/"/>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://oliter-energy.github.io/products/category/lifepo4-batteries/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/category/lifepo4-batteries/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/category/lifepo4-batteries/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/category/lifepo4-batteries/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/category/lifepo4-batteries/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/es/products/category/lifepo4-batteries/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/category/lifepo4-batteries/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/category/lifepo4-batteries/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/category/lifepo4-batteries/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/category/lifepo4-batteries/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/zh/products/category/lifepo4-batteries/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/category/lifepo4-batteries/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/category/lifepo4-batteries/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/category/lifepo4-batteries/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/category/lifepo4-batteries/"/>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://oliter-energy.github.io/products/category/power-batteries/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/category/power-batteries/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/category/power-batteries/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/category/power-batteries/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/category/power-batteries/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/es/products/category/power-batteries/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/category/power-batteries/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/category/power-batteries/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/category/power-batteries/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/category/power-batteries/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/zh/products/category/power-batteries/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/category/power-batteries/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/category/power-batteries/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/category/power-batteries/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/category/power-batteries/"/>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://oliter-energy.github.io/products/wall-mounted-51-2v-100ah/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/wall-mounted-51-2v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/wall-mounted-51-2v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/wall-mounted-51-2v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/wall-mounted-51-2v-100ah/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/es/products/wall-mounted-51-2v-100ah/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/wall-mounted-51-2v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/wall-mounted-51-2v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/wall-mounted-51-2v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/wall-mounted-51-2v-100ah/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/zh/products/wall-mounted-51-2v-100ah/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/wall-mounted-51-2v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/wall-mounted-51-2v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/wall-mounted-51-2v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/wall-mounted-51-2v-100ah/"/>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://oliter-energy.github.io/products/stackable-204-8v-100ah/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/stackable-204-8v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/stackable-204-8v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/stackable-204-8v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/stackable-204-8v-100ah/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/es/products/stackable-204-8v-100ah/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/stackable-204-8v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/stackable-204-8v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/stackable-204-8v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/stackable-204-8v-100ah/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/zh/products/stackable-204-8v-100ah/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/stackable-204-8v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/stackable-204-8v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/stackable-204-8v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/stackable-204-8v-100ah/"/>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://oliter-energy.github.io/products/slim-stackable-153-6v-100ah/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/slim-stackable-153-6v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/slim-stackable-153-6v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/slim-stackable-153-6v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/slim-stackable-153-6v-100ah/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/es/products/slim-stackable-153-6v-100ah/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/slim-stackable-153-6v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/slim-stackable-153-6v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/slim-stackable-153-6v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/slim-stackable-153-6v-100ah/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/zh/products/slim-stackable-153-6v-100ah/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/slim-stackable-153-6v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/slim-stackable-153-6v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/slim-stackable-153-6v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/slim-stackable-153-6v-100ah/"/>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://oliter-energy.github.io/products/hv-rack-204-8v-100ah/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/hv-rack-204-8v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/hv-rack-204-8v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/hv-rack-204-8v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/hv-rack-204-8v-100ah/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/es/products/hv-rack-204-8v-100ah/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/hv-rack-204-8v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/hv-rack-204-8v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/hv-rack-204-8v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/hv-rack-204-8v-100ah/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/zh/products/hv-rack-204-8v-100ah/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/hv-rack-204-8v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/hv-rack-204-8v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/hv-rack-204-8v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/hv-rack-204-8v-100ah/"/>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://oliter-energy.github.io/products/rack-51-2v-100ah/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/rack-51-2v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/rack-51-2v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/rack-51-2v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/rack-51-2v-100ah/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/es/products/rack-51-2v-100ah/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/rack-51-2v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/rack-51-2v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/rack-51-2v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/rack-51-2v-100ah/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/zh/products/rack-51-2v-100ah/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/rack-51-2v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/rack-51-2v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/rack-51-2v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/rack-51-2v-100ah/"/>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://oliter-energy.github.io/products/fh-241-liquid-cooled-cabinet/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/fh-241-liquid-cooled-cabinet/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/fh-241-liquid-cooled-cabinet/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/fh-241-liquid-cooled-cabinet/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/fh-241-liquid-cooled-cabinet/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/es/products/fh-241-liquid-cooled-cabinet/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/fh-241-liquid-cooled-cabinet/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/fh-241-liquid-cooled-cabinet/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/fh-241-liquid-cooled-cabinet/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/fh-241-liquid-cooled-cabinet/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/zh/products/fh-241-liquid-cooled-cabinet/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/fh-241-liquid-cooled-cabinet/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/fh-241-liquid-cooled-cabinet/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/fh-241-liquid-cooled-cabinet/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/fh-241-liquid-cooled-cabinet/"/>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://oliter-energy.github.io/products/containerized-bess-mw/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/containerized-bess-mw/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/containerized-bess-mw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/containerized-bess-mw/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/containerized-bess-mw/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/es/products/containerized-bess-mw/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/containerized-bess-mw/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/containerized-bess-mw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/containerized-bess-mw/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/containerized-bess-mw/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/zh/products/containerized-bess-mw/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/containerized-bess-mw/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/containerized-bess-mw/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/containerized-bess-mw/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/containerized-bess-mw/"/>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://oliter-energy.github.io/products/drop-in-12-8v-100ah/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/drop-in-12-8v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/drop-in-12-8v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/drop-in-12-8v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/drop-in-12-8v-100ah/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/es/products/drop-in-12-8v-100ah/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/drop-in-12-8v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/drop-in-12-8v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/drop-in-12-8v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/drop-in-12-8v-100ah/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/zh/products/drop-in-12-8v-100ah/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/drop-in-12-8v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/drop-in-12-8v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/drop-in-12-8v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/drop-in-12-8v-100ah/"/>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://oliter-energy.github.io/products/drop-in-25-6v-120ah/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/drop-in-25-6v-120ah/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/drop-in-25-6v-120ah/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/drop-in-25-6v-120ah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/drop-in-25-6v-120ah/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/es/products/drop-in-25-6v-120ah/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/drop-in-25-6v-120ah/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/drop-in-25-6v-120ah/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/drop-in-25-6v-120ah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/drop-in-25-6v-120ah/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/zh/products/drop-in-25-6v-120ah/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/drop-in-25-6v-120ah/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/drop-in-25-6v-120ah/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/drop-in-25-6v-120ah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/drop-in-25-6v-120ah/"/>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://oliter-energy.github.io/products/drop-in-25-6v-100ah/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/drop-in-25-6v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/drop-in-25-6v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/drop-in-25-6v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/drop-in-25-6v-100ah/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/es/products/drop-in-25-6v-100ah/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/drop-in-25-6v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/drop-in-25-6v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/drop-in-25-6v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/drop-in-25-6v-100ah/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/zh/products/drop-in-25-6v-100ah/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/drop-in-25-6v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/drop-in-25-6v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/drop-in-25-6v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/drop-in-25-6v-100ah/"/>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://oliter-energy.github.io/products/prismatic-cell-3-2v-100ah/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/prismatic-cell-3-2v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/prismatic-cell-3-2v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/prismatic-cell-3-2v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/prismatic-cell-3-2v-100ah/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/es/products/prismatic-cell-3-2v-100ah/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/prismatic-cell-3-2v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/prismatic-cell-3-2v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/prismatic-cell-3-2v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/prismatic-cell-3-2v-100ah/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/zh/products/prismatic-cell-3-2v-100ah/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/prismatic-cell-3-2v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/prismatic-cell-3-2v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/prismatic-cell-3-2v-100ah/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/prismatic-cell-3-2v-100ah/"/>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://oliter-energy.github.io/products/e-motorcycle-battery/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/e-motorcycle-battery/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/e-motorcycle-battery/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/e-motorcycle-battery/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/e-motorcycle-battery/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/es/products/e-motorcycle-battery/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/e-motorcycle-battery/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/e-motorcycle-battery/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/e-motorcycle-battery/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/e-motorcycle-battery/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/zh/products/e-motorcycle-battery/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/e-motorcycle-battery/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/e-motorcycle-battery/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/e-motorcycle-battery/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/e-motorcycle-battery/"/>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://oliter-energy.github.io/products/standard-battery-pack/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/standard-battery-pack/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/standard-battery-pack/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/standard-battery-pack/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/standard-battery-pack/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/es/products/standard-battery-pack/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/standard-battery-pack/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/standard-battery-pack/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/standard-battery-pack/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/standard-battery-pack/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/zh/products/standard-battery-pack/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/products/standard-battery-pack/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/products/standard-battery-pack/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/products/standard-battery-pack/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/products/standard-battery-pack/"/>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://oliter-energy.github.io/solutions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/solutions/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/solutions/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/solutions/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/solutions/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/es/solutions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/solutions/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/solutions/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/solutions/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/solutions/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/zh/solutions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/solutions/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/solutions/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/solutions/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/solutions/"/>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://oliter-energy.github.io/solutions/data-center-power/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/solutions/data-center-power/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/solutions/data-center-power/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/solutions/data-center-power/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/solutions/data-center-power/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/es/solutions/data-center-power/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/solutions/data-center-power/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/solutions/data-center-power/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/solutions/data-center-power/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/solutions/data-center-power/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/zh/solutions/data-center-power/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/solutions/data-center-power/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/solutions/data-center-power/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/solutions/data-center-power/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/solutions/data-center-power/"/>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://oliter-energy.github.io/solutions/telecom-site-power/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/solutions/telecom-site-power/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/solutions/telecom-site-power/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/solutions/telecom-site-power/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/solutions/telecom-site-power/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/es/solutions/telecom-site-power/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/solutions/telecom-site-power/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/solutions/telecom-site-power/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/solutions/telecom-site-power/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/solutions/telecom-site-power/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/zh/solutions/telecom-site-power/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/solutions/telecom-site-power/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/solutions/telecom-site-power/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/solutions/telecom-site-power/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/solutions/telecom-site-power/"/>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://oliter-energy.github.io/solutions/solar-storage-microgrids/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/solutions/solar-storage-microgrids/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/solutions/solar-storage-microgrids/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/solutions/solar-storage-microgrids/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/solutions/solar-storage-microgrids/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/es/solutions/solar-storage-microgrids/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/solutions/solar-storage-microgrids/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/solutions/solar-storage-microgrids/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/solutions/solar-storage-microgrids/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/solutions/solar-storage-microgrids/"/>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/zh/solutions/solar-storage-microgrids/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/solutions/solar-storage-microgrids/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/solutions/solar-storage-microgrids/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/solutions/solar-storage-microgrids/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/solutions/solar-storage-microgrids/"/>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -248,25 +800,121 @@
   </url>
   <url>
     <loc>https://oliter-energy.github.io/about/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/about/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/about/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/about/"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/es/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/about/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/about/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/about/"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/zh/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/about/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/about/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/about/"/>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://oliter-energy.github.io/faq/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/faq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/faq/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/faq/"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/es/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/faq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/faq/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/faq/"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/zh/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/faq/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/faq/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/faq/"/>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://oliter-energy.github.io/contact/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/contact/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/contact/"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/es/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/contact/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/contact/"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/zh/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/contact/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/contact/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/contact/"/>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://oliter-energy.github.io/privacy/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/privacy/"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/es/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/privacy/"/>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/zh/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://oliter-energy.github.io/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://oliter-energy.github.io/es/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://oliter-energy.github.io/zh/privacy/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://oliter-energy.github.io/privacy/"/>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>

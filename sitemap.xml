@@ -170,7 +170,7 @@
   </url>
   <url>
     <loc>https://oliter-energy.github.io/guides/</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -201,6 +201,48 @@
   <url>
     <loc>https://oliter-energy.github.io/guides/iec-62619-un383-battery-certifications/</loc>
     <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/guides/48v-vs-51-2v-lifepo4-battery/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/guides/high-voltage-vs-low-voltage-stackable-battery/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/guides/liquid-cooled-vs-air-cooled-bess/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/guides/energy-type-vs-power-type-bess/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/guides/what-can-a-100kw-241kwh-battery-cabinet-power/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/guides/19-inch-rack-battery-guide/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://oliter-energy.github.io/guides/battery-for-electric-wheelchair-24v/</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

@@ -792,6 +792,34 @@ Summary: A solar-plus-storage system only performs as designed when the PV array
 URL: https://oliter-energy.github.io/guides/iec-62619-un383-battery-certifications/
 Summary: IEC 62619 and UN 38.3 are the two documents buyers and freight forwarders ask for most often, yet they answer different questions. This guide explains what each standard tests, who relies on the report, and how to check that a certificate covers the exact battery model, cell and configuration you are ordering.
 
+## 48V vs 51.2V LiFePO4 Batteries: What Buyers Actually Need to Know
+URL: https://oliter-energy.github.io/guides/48v-vs-51-2v-lifepo4-battery/
+Summary: A 48 V LiFePO4 battery and a 51.2 V LiFePO4 battery usually describe the same 48 V system class, but not always the same cell count. 51.2 V means 16 series cells, while 48 V can mean 15 or 16 series. This guide explains the difference, what it does to energy and charging, and what your 48 V inverter actually expects.
+
+## High-Voltage vs Low-Voltage Stackable Home Batteries: Which Fits Your Inverter?
+URL: https://oliter-energy.github.io/guides/high-voltage-vs-low-voltage-stackable-battery/
+Summary: High-voltage stackable batteries such as 204.8 V and 153.6 V systems move the same power at a quarter of the current of a 51.2 V battery, while low-voltage 51.2 V units work with the most common 48 V hybrid inverters. This guide compares energy, current, cabling, inverter matching and expansion so you can choose the right architecture for a home or small commercial site.
+
+## Liquid-Cooled vs Air-Cooled C&I BESS Cabinets: Cost, Density and Maintenance
+URL: https://oliter-energy.github.io/guides/liquid-cooled-vs-air-cooled-bess/
+Summary: Cooling is one of the biggest differences between commercial battery cabinets. Air-cooled containerized systems are simpler and cheaper per kilowatt-hour, while liquid-cooled cabinets hold cells within a few degrees of each other, pack more energy into a smaller footprint and claim longer cycle life. This guide compares cost, energy density, ambient limits and maintenance so you can match the cooling method to the site.
+
+## Energy-Type vs Power-Type Containerized BESS: How to Choose
+URL: https://oliter-energy.github.io/guides/energy-type-vs-power-type-bess/
+Summary: Energy-type containerized battery systems are rated to discharge over roughly 8 to 10 hours, while power-type systems deliver their full output in about one hour. The difference is the ratio of kilowatts to kilowatt-hours. This guide explains C-rate, duration and typical duty cycles, then gives a worked method for choosing between the two from a load profile.
+
+## What Can a 100 kW / 241 kWh Battery Cabinet Actually Power?
+URL: https://oliter-energy.github.io/guides/what-can-a-100kw-241kwh-battery-cabinet-power/
+Summary: A 100 kW / 241 kWh liquid-cooled cabinet delivers roughly 200 kWh of usable AC energy once depth of discharge and efficiency are allowed for. That is about 8 hours at 25 kW, 4 hours at 50 kW or 2 hours at its full 100 kW rating. This guide turns the nameplate into runtimes, worked examples and a sizing checklist for commercial sites.
+
+## 19-Inch Rack Batteries Explained: 3U, Capacity Strings and Parallel Limits
+URL: https://oliter-energy.github.io/guides/19-inch-rack-battery-guide/
+Summary: A 19-inch rack battery puts standard LiFePO4 modules into the cabinet format telecom and UPS rooms already use. This guide explains what 3U means, how 51.2 V 3U modules and 204.8 V high-voltage cabinets differ, how parallel strings add capacity and current, and which limits to check before filling a rack.
+
+## Best Battery for Electric Wheelchairs and Mobility Scooters: 24V 100Ah vs 120Ah
+URL: https://oliter-energy.github.io/guides/battery-for-electric-wheelchair-24v/
+Summary: Electric wheelchairs and mobility scooters usually run on a 24 V battery made from two 12 V blocks. A 25.6 V LiFePO4 pack is the drop-in upgrade, and the choice comes down to 100 Ah (2.56 kWh) or 120 Ah (3.07 kWh) for about one extra kilogram. This guide compares range, power, physical size, IP rating and charger settings.
+
 SOLUTIONS
 ============================================================
 

@@ -2,26 +2,69 @@
   "title": "Slim Stackable High-Voltage LiFePO4 Battery — 153.6V 100Ah",
   "slug": "slim-stackable-153-6v-100ah",
   "category": "residential-energy-storage",
-  "summary": "The Oliter slim stackable battery is a 153.6 V 100 Ah high-voltage LiFePO4 system storing 15.36 kWh in an ultra-thin 200 mm deep enclosure. A 48S1P configuration covers 134.4 V to 170.4 V with 50 A charge and 100 A discharge current. IP55 protection and stack-and-connect installation suit space-constrained walls.",
+  "summary": "The Oliter slim stackable LiFePO4 battery is a 153.6 V 100 Ah high-voltage system storing 15.36 kWh in an ultra-thin 200 mm deep enclosure. A 48S1P configuration covers 134.4 V to 170.4 V with 50 A charge and 100 A discharge current. IP55 protection and stack-and-connect installation suit space-constrained walls.",
   "featuredImage": "/images/products/slim-stackable-153-6v-100ah.jpg",
   "gallery": [],
-  "certifications": ["CE / TUV certification per model", "IEC 62619 test documentation on request", "UN 38.3 transport documentation"],
+  "certifications": [
+    "CE / TUV certification per model",
+    "IEC 62619 test documentation on request",
+    "UN 38.3 transport documentation"
+  ],
   "attachments": [
-    { "label": "Datasheet (PDF)", "file": "/docs/oliter-slim-stackable-153-6v-100ah-datasheet.pdf" }
+    {
+      "label": "Datasheet (PDF)",
+      "file": "/docs/oliter-slim-stackable-153-6v-100ah-datasheet.pdf"
+    }
   ],
   "specs": [
-    { "label": "Configuration", "value": "48S1P" },
-    { "label": "Rated Capacity", "value": "100 Ah" },
-    { "label": "Nominal Voltage", "value": "DC 153.6 V" },
-    { "label": "Operating Voltage Range", "value": "134.4 V to 170.4 V" },
-    { "label": "Rated Energy", "value": "15.36 kWh" },
-    { "label": "Max. Charge Current", "value": "50 A" },
-    { "label": "Max. Discharge Current", "value": "100 A" },
-    { "label": "IP Rating", "value": "IP55" },
-    { "label": "Discharge Temperature", "value": "-20 °C to +45 °C" },
-    { "label": "Charge Temperature", "value": "0 °C to +45 °C" },
-    { "label": "Dimensions (W × D × H)", "value": "600 × 200 × 1620 mm" },
-    { "label": "Cell Construction", "value": "3.2 V 100 Ah square aluminium-cased cells" }
+    {
+      "label": "Configuration",
+      "value": "48S1P"
+    },
+    {
+      "label": "Rated Capacity",
+      "value": "100 Ah"
+    },
+    {
+      "label": "Nominal Voltage",
+      "value": "DC 153.6 V"
+    },
+    {
+      "label": "Operating Voltage Range",
+      "value": "134.4 V to 170.4 V"
+    },
+    {
+      "label": "Rated Energy",
+      "value": "15.36 kWh"
+    },
+    {
+      "label": "Max. Charge Current",
+      "value": "50 A"
+    },
+    {
+      "label": "Max. Discharge Current",
+      "value": "100 A"
+    },
+    {
+      "label": "IP Rating",
+      "value": "IP55"
+    },
+    {
+      "label": "Discharge Temperature",
+      "value": "-20 °C to +45 °C"
+    },
+    {
+      "label": "Charge Temperature",
+      "value": "0 °C to +45 °C"
+    },
+    {
+      "label": "Dimensions (W × D × H)",
+      "value": "600 × 200 × 1620 mm"
+    },
+    {
+      "label": "Cell Construction",
+      "value": "3.2 V 100 Ah square aluminium-cased cells"
+    }
   ],
   "highlights": [
     "Ultra-thin 200 mm deep wall design saves installation space",
@@ -38,7 +81,11 @@
     "Off-grid and weak-grid homes",
     "Small shop or office backup"
   ],
-  "relatedProducts": ["wall-mounted-51-2v-100ah", "stackable-204-8v-100ah", "hv-rack-204-8v-100ah"],
+  "relatedProducts": [
+    "wall-mounted-51-2v-100ah",
+    "stackable-204-8v-100ah",
+    "hv-rack-204-8v-100ah"
+  ],
   "faq": [
     {
       "question": "What is the difference between the slim stack and the standard stack?",
@@ -47,13 +94,67 @@
     {
       "question": "Does the slim stack need a high-voltage inverter?",
       "answer": "Yes. The battery operates between 134.4 V and 170.4 V DC, so it requires an inverter or hybrid charger with a compatible high-voltage battery input. Share your inverter model and we will confirm the voltage window and communication settings before order."
+    },
+    {
+      "question": "Where can the slim stack be installed?",
+      "answer": "The 600 × 200 × 1620 mm enclosure is designed for floor-standing stack installation against a wall, for example in a garage, utility room or technical alcove. It is rated IP55 for dust and water jets. Keep the ventilation clearances listed in the installation manual and have the high-voltage DC wiring installed by a qualified electrician."
     }
   ],
   "order": 3,
   "featured": false,
-  "seoTitle": "153.6V 100Ah Slim Stackable LiFePO4 Battery | Oliter",
-  "metaDescription": "Oliter 153.6V 100Ah slim stackable LiFePO4 battery: 15.36 kWh, 48S1P, 134.4–170.4V, 50A charge, 100A discharge, IP55, 600×200×1620 mm. View specs.",
+  "seoTitle": "153.6V 100Ah Slim Stackable LiFePO4 Battery | 15.36 kWh | Oliter",
+  "metaDescription": "Oliter 153.6V 100Ah slim stackable LiFePO4 battery: 15.36 kWh, 48S1P, 134.4–170.4 V, IP55, 200 mm deep enclosure, 50 A charge and 100 A discharge. View specs.",
   "noindex": false,
   "published": true,
-  "lastmod": "2026-12-19"
+  "lastmod": "2026-12-21",
+  "compare": {
+    "heading": "Slim stack vs standard stack vs wall-mounted: picking by wall space and load",
+    "columns": [
+      "Oliter slim stack 153.6 V",
+      "Oliter stackable 204.8 V",
+      "Oliter wall-mounted 51.2 V"
+    ],
+    "rows": [
+      {
+        "label": "Nominal voltage / energy",
+        "values": [
+          "153.6 V · 15.36 kWh",
+          "204.8 V · 20.48 kWh",
+          "51.2 V · 5.12 kWh"
+        ]
+      },
+      {
+        "label": "Footprint",
+        "values": [
+          "600 × 200 × 1620 mm (200 mm deep)",
+          "590 × 420 × 845 mm (420 mm deep)",
+          "Wall-mounted, 53 kg"
+        ]
+      },
+      {
+        "label": "Enclosure",
+        "values": [
+          "IP55",
+          "IP55",
+          "IP55"
+        ]
+      },
+      {
+        "label": "Inverter class",
+        "values": [
+          "High-voltage",
+          "High-voltage",
+          "48 V low-voltage"
+        ]
+      },
+      {
+        "label": "Best for",
+        "values": [
+          "Narrow walls and hallways",
+          "Whole-home storage",
+          "Single-room or small backup loads"
+        ]
+      }
+    ]
+  }
 }

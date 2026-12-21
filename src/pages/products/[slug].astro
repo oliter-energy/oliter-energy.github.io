@@ -10,7 +10,7 @@ import CtaBand from '@/components/CtaBand.astro';
 import manifest from '@/data/image-manifest.json';
 import site from '@/data/site.json';
 import { getProducts, getCategory, pickProducts, type ProductEntry } from '@/lib/content';
-import { productLd, faqLd, isoDate } from '@/lib/seo';
+import { productLd, faqLd, isoDate, formatDate } from '@/lib/seo';
 import pages from '@/data/pages.json';
 import { ui } from '@/lib/ui';
 
@@ -47,6 +47,9 @@ const rfqHref = `/contact/?product=${p.slug}#rfq`;
 const datasheetHref = `/contact/?product=${p.slug}&intent=datasheet#rfq`;
 const telHref = 'tel:' + site.contact.phone.replace(/[^+\d]/g, '');
 const lastmod = isoDate(p.lastmod);
+// Model code (e.g. "FH-241") becomes Product.sku / mpn; generic references like "12.8V 100Ah" are skipped.
+const modelRow = p.specs.find((s) => /^model(\s*(reference|no\.?|number))?$/i.test(s.label.trim()));
+const sku = modelRow && /^[A-Z0-9][A-Z0-9./-]{2,23}$/i.test(modelRow.value.trim()) ? modelRow.value.trim() : undefined;
 ---
 
 <BaseLayout
@@ -67,6 +70,8 @@ const lastmod = isoDate(p.lastmod);
       gallery: p.gallery,
       specs: p.specs,
       certifications: p.certifications,
+      sku,
+      dateModified: lastmod,
     }),
     ...(p.faq.length > 0 ? [faqLd(p.faq)] : []),
   ]}
@@ -93,6 +98,10 @@ const lastmod = isoDate(p.lastmod);
           <a href={rfqHref} class="btn btn-primary">{ui.common.getQuote}</a>
           <a href={datasheetHref} class="btn btn-outline">{ui.productPage.requestDatasheet}</a>
         </div>
+
+        <p class="mt-4 text-xs text-slate-500">
+          {ui.common.updatedPrefix} <time datetime={lastmod}>{formatDate(p.lastmod)}</time> · By the Oliter Engineering Team
+        </p>
 
         {
           p.attachments.length > 0 && (
@@ -183,6 +192,41 @@ const lastmod = isoDate(p.lastmod);
           <div class="mt-5">
             <SpecTable specs={p.specs} caption={`${p.title} technical specifications`} />
           </div>
+          {
+            p.compare && (
+              <div class="mt-8">
+                <h3 class="text-lg font-semibold text-brand-dark">{p.compare.heading}</h3>
+                <div class="mt-3 overflow-x-auto rounded-xl border border-slate-200">
+                  <table class="w-full border-collapse text-left text-[0.925rem] leading-snug">
+                    <caption class="sr-only">{p.compare.heading}</caption>
+                    <thead>
+                      <tr class="bg-brand text-white">
+                        <th scope="col" class="w-1/5 px-4 py-3 font-semibold sm:px-5">Specification</th>
+                        {p.compare.columns.map((col) => (
+                          <th scope="col" class="px-4 py-3 font-semibold sm:px-5">{col}</th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {p.compare.rows.map((row, index) => (
+                        <tr class={index % 2 === 0 ? 'bg-white' : 'bg-slate-50'}>
+                          <th
+                            scope="row"
+                            class="border-b border-slate-100 px-4 py-3.5 align-top font-semibold text-brand-dark sm:px-5"
+                          >
+                            {row.label}
+                          </th>
+                          {row.values.map((val) => (
+                            <td class="border-b border-slate-100 px-4 py-3.5 align-top text-slate-600 sm:px-5">{val}</td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            )
+          }
         </div>
 
         {

@@ -43,6 +43,14 @@ const products = defineCollection({
     applications: z.array(z.string()).default([]),
     relatedProducts: z.array(z.string()).default([]),
     faq: z.array(faqItem).default([]),
+    /** Optional comparison table rendered under the specification table (same product family). */
+    compare: z
+      .object({
+        heading: z.string().min(10),
+        columns: z.array(z.string()).min(2).max(4),
+        rows: z.array(z.object({ label: z.string(), values: z.array(z.string()).min(2) })).min(2),
+      })
+      .optional(),
     order: z.number().default(100),
     featured: z.boolean().default(false),
     ...seoFields,

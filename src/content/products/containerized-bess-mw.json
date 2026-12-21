@@ -1,31 +1,86 @@
 {
-  "title": "MW-Level Containerized Battery Energy Storage System",
+  "title": "Containerized Battery Energy Storage System (BESS) — 500 kWh to 2 MWh",
   "slug": "containerized-bess-mw",
   "category": "commercial-utility-storage",
-  "summary": "Oliter's containerized BESS packages battery racks, power conversion, energy management and forced-air cooling into an outdoor 20 to 40 ft container. Energy-type modules span 50 kW / 500 kWh to 250 kW / 2 MWh; power-type modules span 250 kW / 250 kWh to 1 MW / 1 MWh. Three-phase output, at least 90% system efficiency and 3,000-cycle life support utility and C&I projects.",
+  "summary": "Oliter's containerized battery energy storage system (BESS) packages battery racks, power conversion, energy management and forced-air cooling into an outdoor 20 to 40 ft container. Energy-type modules span 50 kW / 500 kWh to 250 kW / 2 MWh; power-type modules span 250 kW / 250 kWh to 1 MW / 1 MWh. Three-phase output, at least 90% system efficiency and 3,000-cycle life support utility and C&I projects.",
   "featuredImage": "/images/products/containerized-bess-mw.jpg",
   "gallery": [],
-  "certifications": ["CE / TUV certification per model", "IEC 62619 test documentation on request", "UN 38.3 transport documentation"],
+  "certifications": [
+    "CE / TUV certification per model",
+    "IEC 62619 test documentation on request",
+    "UN 38.3 transport documentation"
+  ],
   "attachments": [
-    { "label": "Datasheet (PDF)", "file": "/docs/oliter-containerized-bess-mw-datasheet.pdf" }
+    {
+      "label": "Datasheet (PDF)",
+      "file": "/docs/oliter-containerized-bess-mw-datasheet.pdf"
+    }
   ],
   "specs": [
-    { "label": "Energy-type Configurations", "value": "50 kW / 500 kWh; 100 kW / 1 MWh; 250 kW / 2 MWh" },
-    { "label": "Power-type Configurations", "value": "250 kW / 250 kWh; 500 kW / 500 kWh; 1 MW / 1 MWh" },
-    { "label": "Rated Grid Voltage", "value": "380 V / 220 V (480 V / 220 V)" },
-    { "label": "Allowed Grid Voltage Range", "value": "85% to 110% of rated voltage" },
-    { "label": "Rated Grid Frequency", "value": "50 Hz (60 Hz)" },
-    { "label": "Allowed Frequency Range", "value": "48.5–50.5 Hz / 59–60.5 Hz" },
-    { "label": "Output Connection", "value": "Three-phase four-wire" },
-    { "label": "Voltage Total Harmonic Distortion", "value": "< 3%" },
-    { "label": "Current Total Harmonic Distortion", "value": "< 4.5%" },
-    { "label": "Energy Conversion Efficiency", "value": "≥ 90% (total system efficiency)" },
-    { "label": "Cooling Method", "value": "Forced air cooling" },
-    { "label": "Operating Temperature", "value": "-20 °C to +60 °C" },
-    { "label": "Recommended Storage Temperature", "value": "-10 °C to +45 °C" },
-    { "label": "Relative Humidity", "value": "< 90%, non-condensing" },
-    { "label": "Installation", "value": "Outdoor, 20 to 40 ft container, customised" },
-    { "label": "Cycle Life", "value": "≥ 3,000 cycles at 70% capacity" }
+    {
+      "label": "Energy-type Configurations",
+      "value": "50 kW / 500 kWh; 100 kW / 1 MWh; 250 kW / 2 MWh"
+    },
+    {
+      "label": "Power-type Configurations",
+      "value": "250 kW / 250 kWh; 500 kW / 500 kWh; 1 MW / 1 MWh"
+    },
+    {
+      "label": "Rated Grid Voltage",
+      "value": "380 V / 220 V (480 V / 220 V)"
+    },
+    {
+      "label": "Allowed Grid Voltage Range",
+      "value": "85% to 110% of rated voltage"
+    },
+    {
+      "label": "Rated Grid Frequency",
+      "value": "50 Hz (60 Hz)"
+    },
+    {
+      "label": "Allowed Frequency Range",
+      "value": "48.5–50.5 Hz / 59–60.5 Hz"
+    },
+    {
+      "label": "Output Connection",
+      "value": "Three-phase four-wire"
+    },
+    {
+      "label": "Voltage Total Harmonic Distortion",
+      "value": "< 3%"
+    },
+    {
+      "label": "Current Total Harmonic Distortion",
+      "value": "< 4.5%"
+    },
+    {
+      "label": "Energy Conversion Efficiency",
+      "value": "≥ 90% (total system efficiency)"
+    },
+    {
+      "label": "Cooling Method",
+      "value": "Forced air cooling"
+    },
+    {
+      "label": "Operating Temperature",
+      "value": "-20 °C to +60 °C"
+    },
+    {
+      "label": "Recommended Storage Temperature",
+      "value": "-10 °C to +45 °C"
+    },
+    {
+      "label": "Relative Humidity",
+      "value": "< 90%, non-condensing"
+    },
+    {
+      "label": "Installation",
+      "value": "Outdoor, 20 to 40 ft container, customised"
+    },
+    {
+      "label": "Cycle Life",
+      "value": "≥ 3,000 cycles at 70% capacity"
+    }
   ],
   "highlights": [
     "Energy-type and power-type configurations from 250 kWh to 2 MWh",
@@ -42,7 +97,11 @@
     "Backup power for industrial parks",
     "Data-center campus energy storage"
   ],
-  "relatedProducts": ["hv-rack-204-8v-100ah", "rack-51-2v-100ah", "standard-battery-pack"],
+  "relatedProducts": [
+    "hv-rack-204-8v-100ah",
+    "rack-51-2v-100ah",
+    "standard-battery-pack"
+  ],
   "faq": [
     {
       "question": "What is the difference between the energy-type and power-type configurations?",
@@ -51,13 +110,67 @@
     {
       "question": "Can the container be customised for the site and grid?",
       "answer": "The datasheet specifies outdoor installation in a customised 20 to 40 ft container, with 380/220 V or 480/220 V output and 50 Hz or 60 Hz grid frequency. Send the site ambient temperature, altitude, grid voltage and required capacity so Oliter can confirm the container layout and cooling design."
+    },
+    {
+      "question": "How much energy fits in a 20 ft or 40 ft BESS container?",
+      "answer": "Oliter configures containerized BESS from 500 kWh to 2 MWh for energy-type duty and from 250 kWh to 1 MWh for power-type duty in 20 to 40 ft containers. Energy-type modules (50 kW / 500 kWh up to 250 kW / 2 MWh) suit two- to four-hour shifting; power-type modules (250 kW / 250 kWh up to 1 MW / 1 MWh) suit short, high-power events such as demand spikes."
     }
   ],
   "order": 7,
   "featured": true,
-  "seoTitle": "MW-Level Containerized Battery Energy Storage System | Oliter",
-  "metaDescription": "Oliter MW-level containerized BESS: 500 kWh–2 MWh energy-type or 250 kWh–1 MWh power-type modules, 380/220V output, ≥90% efficiency. View specs.",
+  "seoTitle": "Containerized BESS 500 kWh–2 MWh | 20 ft / 40 ft | Oliter",
+  "metaDescription": "Oliter containerized BESS: 500 kWh–2 MWh energy-type or 250 kWh–1 MWh power-type modules in 20–40 ft containers, 380/220 V output, ≥90% efficiency. Specs and RFQ.",
   "noindex": false,
   "published": true,
-  "lastmod": "2026-12-19"
+  "lastmod": "2026-12-21",
+  "compare": {
+    "heading": "Containerized BESS vs FH-241 cabinet vs HV rack: scaling from 20 kWh to 2 MWh",
+    "columns": [
+      "Oliter containerized BESS",
+      "Oliter FH-241 cabinet",
+      "Oliter HV rack 204.8 V"
+    ],
+    "rows": [
+      {
+        "label": "Energy",
+        "values": [
+          "500 kWh–2 MWh (energy-type); 250 kWh–1 MWh (power-type)",
+          "241 kWh per cabinet",
+          "20.48 kWh per cabinet"
+        ]
+      },
+      {
+        "label": "Power",
+        "values": [
+          "50 kW–1 MW",
+          "100 kW (PCS included)",
+          "External PCS or UPS"
+        ]
+      },
+      {
+        "label": "Form",
+        "values": [
+          "Outdoor 20–40 ft container",
+          "Cabinet, 1554 × 1315 × 2394 mm",
+          "19-inch cabinet, 600 × 600 × 1100 mm"
+        ]
+      },
+      {
+        "label": "Cooling",
+        "values": [
+          "Forced air",
+          "Liquid cooling",
+          "Passive / room cooling"
+        ]
+      },
+      {
+        "label": "Typical site",
+        "values": [
+          "Utility-scale solar, wind and microgrids",
+          "Commercial and industrial sites",
+          "Data centres and equipment rooms"
+        ]
+      }
+    ]
+  }
 }

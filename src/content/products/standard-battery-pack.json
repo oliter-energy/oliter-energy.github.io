@@ -1,28 +1,74 @@
 {
-  "title": "Standard EV Battery Pack — C and H Series",
+  "title": "EV Battery Pack for Commercial Vehicles — C and H Series",
   "slug": "standard-battery-pack",
   "category": "power-batteries",
-  "summary": "Oliter standard EV battery packs come in C-series and H-series enclosures with eight models from 31.64 kWh to 70.66 kWh. Voltages run from 115.2 V to 307.2 V and capacities from 206 Ah to 304 Ah, with energy density of 140.2 to 159.5 Wh/kg. Liquid-cooling, air-cooling, remote monitoring and dynamic capacity expansion options are available.",
+  "summary": "Oliter's EV battery packs for commercial vehicles come in C-series and H-series enclosures with eight models from 31.64 kWh to 70.66 kWh. Voltages run from 115.2 V to 307.2 V and capacities from 206 Ah to 304 Ah, with energy density of 140.2 to 159.5 Wh/kg. Liquid-cooling, air-cooling, remote monitoring and dynamic capacity expansion options are available.",
   "featuredImage": "/images/products/standard-battery-pack.jpg",
   "gallery": [],
-  "certifications": ["UN 38.3 transport documentation", "CE / TUV certification per model", "IEC 62619 test documentation on request"],
+  "certifications": [
+    "UN 38.3 transport documentation",
+    "CE / TUV certification per model",
+    "IEC 62619 test documentation on request"
+  ],
   "attachments": [
-    { "label": "Datasheet (PDF)", "file": "/docs/oliter-standard-battery-pack-datasheet.pdf" }
+    {
+      "label": "Datasheet (PDF)",
+      "file": "/docs/oliter-standard-battery-pack-datasheet.pdf"
+    }
   ],
   "specs": [
-    { "label": "C-series Enclosure", "value": "1,060 × 630 × 240 mm" },
-    { "label": "H-series Enclosure", "value": "2,120 × 636 × 240 mm" },
-    { "label": "OLT-206C", "value": "1P48S · 153.6 V · 206 Ah · 31.6416 kWh · 220 kg · 143.8 Wh/kg" },
-    { "label": "OLT-230C", "value": "1P48S · 153.6 V · 230 Ah · 35.328 kWh · 224 kg · 157.7 Wh/kg" },
-    { "label": "OLT-280C", "value": "1P36S · 115.2 V · 280 Ah · 32.256 kWh · 230 kg · 140.2 Wh/kg" },
-    { "label": "OLT-304C", "value": "1P36S · 115.2 V · 304 Ah · 35.0208 kWh · 222 kg · 157.8 Wh/kg" },
-    { "label": "OLT-206H", "value": "1P96S · 307.2 V · 206 Ah · 63.2832 kWh · 450 kg · 140.6 Wh/kg" },
-    { "label": "OLT-230H", "value": "1P96S · 307.2 V · 230 Ah · 70.656 kWh · 460 kg · 153.6 Wh/kg" },
-    { "label": "OLT-280H", "value": "1P72S · 230.4 V · 280 Ah · 64.512 kWh · 452 kg · 142.7 Wh/kg" },
-    { "label": "OLT-304H", "value": "1P72S · 230.4 V · 304 Ah · 70.0416 kWh · 439 kg · 159.5 Wh/kg" },
-    { "label": "Thermal Options", "value": "Liquid cooling/heating or air cooling; balanced system option" },
-    { "label": "Monitoring and Expansion", "value": "Big-data backend, battery data FOTA, remote monitoring and dynamic capacity expansion" },
-    { "label": "Vehicle Integration", "value": "BMS communicates with the vehicle VCU for whole-vehicle control and safety protection" }
+    {
+      "label": "C-series Enclosure",
+      "value": "1,060 × 630 × 240 mm"
+    },
+    {
+      "label": "H-series Enclosure",
+      "value": "2,120 × 636 × 240 mm"
+    },
+    {
+      "label": "OLT-206C",
+      "value": "1P48S · 153.6 V · 206 Ah · 31.6416 kWh · 220 kg · 143.8 Wh/kg"
+    },
+    {
+      "label": "OLT-230C",
+      "value": "1P48S · 153.6 V · 230 Ah · 35.328 kWh · 224 kg · 157.7 Wh/kg"
+    },
+    {
+      "label": "OLT-280C",
+      "value": "1P36S · 115.2 V · 280 Ah · 32.256 kWh · 230 kg · 140.2 Wh/kg"
+    },
+    {
+      "label": "OLT-304C",
+      "value": "1P36S · 115.2 V · 304 Ah · 35.0208 kWh · 222 kg · 157.8 Wh/kg"
+    },
+    {
+      "label": "OLT-206H",
+      "value": "1P96S · 307.2 V · 206 Ah · 63.2832 kWh · 450 kg · 140.6 Wh/kg"
+    },
+    {
+      "label": "OLT-230H",
+      "value": "1P96S · 307.2 V · 230 Ah · 70.656 kWh · 460 kg · 153.6 Wh/kg"
+    },
+    {
+      "label": "OLT-280H",
+      "value": "1P72S · 230.4 V · 280 Ah · 64.512 kWh · 452 kg · 142.7 Wh/kg"
+    },
+    {
+      "label": "OLT-304H",
+      "value": "1P72S · 230.4 V · 304 Ah · 70.0416 kWh · 439 kg · 159.5 Wh/kg"
+    },
+    {
+      "label": "Thermal Options",
+      "value": "Liquid cooling/heating or air cooling; balanced system option"
+    },
+    {
+      "label": "Monitoring and Expansion",
+      "value": "Big-data backend, battery data FOTA, remote monitoring and dynamic capacity expansion"
+    },
+    {
+      "label": "Vehicle Integration",
+      "value": "BMS communicates with the vehicle VCU for whole-vehicle control and safety protection"
+    }
   ],
   "highlights": [
     "C-series and H-series enclosures with eight standard models",
@@ -39,7 +85,11 @@
     "Port, mining and industrial vehicles",
     "Fleet electrification projects"
   ],
-  "relatedProducts": ["e-motorcycle-battery", "prismatic-cell-3-2v-100ah", "containerized-bess-mw"],
+  "relatedProducts": [
+    "e-motorcycle-battery",
+    "prismatic-cell-3-2v-100ah",
+    "containerized-bess-mw"
+  ],
   "faq": [
     {
       "question": "Which series should I choose, C or H?",
@@ -48,13 +98,67 @@
     {
       "question": "What cooling and monitoring options are available?",
       "answer": "The standard pack range offers liquid-cooling/heating or air-cooling options, a balanced system option, big-data backend, battery data FOTA, remote monitoring and dynamic capacity expansion. The BMS communicates with the vehicle VCU. Confirm the exact option set for your duty cycle and vehicle platform with our engineers."
+    },
+    {
+      "question": "What is the difference between the C series and H series packs?",
+      "answer": "Enclosure format and voltage. C-series packs use a 1,060 × 630 × 240 mm enclosure with 36S or 48S configurations (115.2 V or 153.6 V), 31.6–35.3 kWh and 220–230 kg. H-series packs use a longer 2,120 × 636 × 240 mm enclosure with 72S or 96S configurations (230.4 V or 307.2 V), 63.3–70.7 kWh and 439–460 kg, suiting buses, heavy trucks and higher-voltage drivetrains."
     }
   ],
   "order": 13,
   "featured": false,
-  "seoTitle": "Standard EV Battery Pack | C & H Series | Oliter",
-  "metaDescription": "Oliter standard EV battery packs: C and H series, 115.2–307.2V, 206–304Ah, 31.64–70.66 kWh, with liquid or air cooling options. View all models.",
+  "seoTitle": "EV Battery Pack for Buses & Trucks | 31–70 kWh | Oliter",
+  "metaDescription": "Oliter C and H series EV battery packs for buses, trucks and machinery: 115.2–307.2 V, 206–304 Ah, 31.6–70.7 kWh, 140–160 Wh/kg, liquid or air cooling.",
   "noindex": false,
   "published": true,
-  "lastmod": "2026-12-19"
+  "lastmod": "2026-12-21",
+  "compare": {
+    "heading": "Oliter C series vs H series: enclosure, voltage and energy",
+    "columns": [
+      "C series — OLT-230C",
+      "H series — OLT-230H",
+      "H series — OLT-304H"
+    ],
+    "rows": [
+      {
+        "label": "Configuration",
+        "values": [
+          "1P48S · 153.6 V · 230 Ah",
+          "1P96S · 307.2 V · 230 Ah",
+          "1P72S · 230.4 V · 304 Ah"
+        ]
+      },
+      {
+        "label": "Energy",
+        "values": [
+          "35.3 kWh",
+          "70.7 kWh",
+          "70.0 kWh"
+        ]
+      },
+      {
+        "label": "Enclosure (L × W × H)",
+        "values": [
+          "1,060 × 630 × 240 mm",
+          "2,120 × 636 × 240 mm",
+          "2,120 × 636 × 240 mm"
+        ]
+      },
+      {
+        "label": "Weight / energy density",
+        "values": [
+          "224 kg · 157.7 Wh/kg",
+          "460 kg · 153.6 Wh/kg",
+          "439 kg · 159.5 Wh/kg"
+        ]
+      },
+      {
+        "label": "Typical use",
+        "values": [
+          "Light commercial vehicles, smaller machinery bays",
+          "City buses, coaches and heavy trucks",
+          "Heavy trucks and long-range fleets"
+        ]
+      }
+    ]
+  }
 }

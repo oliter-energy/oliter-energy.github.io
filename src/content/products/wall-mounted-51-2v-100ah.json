@@ -2,27 +2,73 @@
   "title": "Wall-Mounted LiFePO4 Battery — 51.2V 100Ah",
   "slug": "wall-mounted-51-2v-100ah",
   "category": "residential-energy-storage",
-  "summary": "The Oliter wall-mounted battery is a 51.2 V 100 Ah LiFePO4 unit storing 5.12 kWh in an IP55 enclosure for outdoor or utility-room installation. A 0.5C maximum charge rate and 1.0C maximum discharge rate suit daily solar self-consumption and backup loads. Square aluminium-cased 3.2 V cells and intelligent system control support long service life.",
+  "summary": "The Oliter wall-mounted LiFePO4 battery is a 51.2 V 100 Ah unit storing 5.12 kWh in an IP55 enclosure for outdoor or utility-room installation. A 0.5C maximum charge rate and 1.0C maximum discharge rate suit daily solar self-consumption and backup loads. Square aluminium-cased 3.2 V cells and intelligent system control support long service life.",
   "featuredImage": "/images/products/wall-mounted-51-2v-100ah.jpg",
   "gallery": [],
-  "certifications": ["CE / TUV certification per model", "IEC 62619 test documentation on request", "UN 38.3 transport documentation"],
+  "certifications": [
+    "CE / TUV certification per model",
+    "IEC 62619 test documentation on request",
+    "UN 38.3 transport documentation"
+  ],
   "attachments": [
-    { "label": "Datasheet (PDF)", "file": "/docs/oliter-wall-mounted-51-2v-100ah-datasheet.pdf" }
+    {
+      "label": "Datasheet (PDF)",
+      "file": "/docs/oliter-wall-mounted-51-2v-100ah-datasheet.pdf"
+    }
   ],
   "specs": [
-    { "label": "Battery Type", "value": "LiFePO4 (lithium-ion), 16S LiFePO4" },
-    { "label": "Model Reference", "value": "51.2V 100Ah" },
-    { "label": "Nominal Voltage", "value": "51.2 V" },
-    { "label": "Rated Capacity", "value": "100 Ah" },
-    { "label": "Rated Energy", "value": "5,120 Wh (5.12 kWh)" },
-    { "label": "Charge Cut-off Voltage", "value": "56.8 V" },
-    { "label": "Discharge Cut-off Voltage", "value": "44.8 V" },
-    { "label": "Max. Charge / Discharge Rate", "value": "0.5C (50 A) / 1.0C (100 A)" },
-    { "label": "Internal Resistance", "value": "30 ± 0.05 mΩ" },
-    { "label": "Enclosure Protection", "value": "IP55, suitable for outdoor placement" },
-    { "label": "Dimensions (W × D × H)", "value": "675 × 475 × 186 mm" },
-    { "label": "Weight", "value": "53 ± 0.20 kg" },
-    { "label": "Cell Construction", "value": "3.2 V 100 Ah square aluminium-cased cells" }
+    {
+      "label": "Battery Type",
+      "value": "LiFePO4 (lithium-ion), 16S LiFePO4"
+    },
+    {
+      "label": "Model Reference",
+      "value": "51.2V 100Ah"
+    },
+    {
+      "label": "Nominal Voltage",
+      "value": "51.2 V"
+    },
+    {
+      "label": "Rated Capacity",
+      "value": "100 Ah"
+    },
+    {
+      "label": "Rated Energy",
+      "value": "5,120 Wh (5.12 kWh)"
+    },
+    {
+      "label": "Charge Cut-off Voltage",
+      "value": "56.8 V"
+    },
+    {
+      "label": "Discharge Cut-off Voltage",
+      "value": "44.8 V"
+    },
+    {
+      "label": "Max. Charge / Discharge Rate",
+      "value": "0.5C (50 A) / 1.0C (100 A)"
+    },
+    {
+      "label": "Internal Resistance",
+      "value": "30 ± 0.05 mΩ"
+    },
+    {
+      "label": "Enclosure Protection",
+      "value": "IP55, suitable for outdoor placement"
+    },
+    {
+      "label": "Dimensions (W × D × H)",
+      "value": "675 × 475 × 186 mm"
+    },
+    {
+      "label": "Weight",
+      "value": "53 ± 0.20 kg"
+    },
+    {
+      "label": "Cell Construction",
+      "value": "3.2 V 100 Ah square aluminium-cased cells"
+    }
   ],
   "highlights": [
     "IP55 waterproof enclosure rated for outdoor placement",
@@ -38,7 +84,11 @@
     "CCTV, street lighting and monitoring stations",
     "Residential retrofits with limited floor space"
   ],
-  "relatedProducts": ["stackable-204-8v-100ah", "slim-stackable-153-6v-100ah", "drop-in-25-6v-120ah"],
+  "relatedProducts": [
+    "stackable-204-8v-100ah",
+    "slim-stackable-153-6v-100ah",
+    "drop-in-25-6v-120ah"
+  ],
   "faq": [
     {
       "question": "Can the wall-mounted battery be installed outdoors?",
@@ -47,13 +97,67 @@
     {
       "question": "What inverter voltage window does it need?",
       "answer": "The battery charges to a 56.8 V cut-off and discharges to 44.8 V, so the inverter or hybrid charger must be configurable for a 51.2 V LiFePO4 pack with those limits. Send your inverter model and we will confirm the compatible charge and discharge settings before order."
+    },
+    {
+      "question": "How many kWh does a 51.2 V 100 Ah battery store?",
+      "answer": "A 51.2 V 100 Ah battery stores 5.12 kWh, because 51.2 V × 100 Ah = 5,120 Wh. The Oliter wall-mounted model delivers that capacity from sixteen 3.2 V 100 Ah cells in series, with a 56.8 V charge cut-off and a 44.8 V discharge cut-off that match common 48 V inverters."
     }
   ],
   "order": 1,
   "featured": true,
   "seoTitle": "51.2V 100Ah Wall-Mounted LiFePO4 Battery | 5.12 kWh | Oliter",
-  "metaDescription": "Oliter 51.2V 100Ah wall-mounted LiFePO4 battery: 5.12 kWh, IP55 enclosure, 0.5C charge, 1.0C discharge, 56.8V charge and 44.8V cut-off. View specs.",
+  "metaDescription": "Oliter 51.2V 100Ah wall-mounted LiFePO4 battery: 5.12 kWh, IP55 outdoor enclosure, 0.5C charge and 1.0C discharge. Full specs, datasheet and RFQ.",
   "noindex": false,
   "published": true,
-  "lastmod": "2026-12-19"
+  "lastmod": "2026-12-21",
+  "compare": {
+    "heading": "Wall-mounted vs stackable vs slim stack: choosing a 5–20 kWh Oliter battery",
+    "columns": [
+      "Oliter wall-mounted 51.2 V",
+      "Oliter stackable 204.8 V",
+      "Oliter slim stack 153.6 V"
+    ],
+    "rows": [
+      {
+        "label": "Nominal voltage / energy",
+        "values": [
+          "51.2 V · 5.12 kWh",
+          "204.8 V · 20.48 kWh",
+          "153.6 V · 15.36 kWh"
+        ]
+      },
+      {
+        "label": "Form factor",
+        "values": [
+          "Wall-mounted, 53 kg",
+          "Floor-standing tower, 590 × 420 × 845 mm",
+          "Slim tower, 600 × 200 × 1620 mm"
+        ]
+      },
+      {
+        "label": "Enclosure",
+        "values": [
+          "IP55",
+          "IP55",
+          "IP55"
+        ]
+      },
+      {
+        "label": "Inverter class",
+        "values": [
+          "48 V low-voltage",
+          "High-voltage",
+          "High-voltage"
+        ]
+      },
+      {
+        "label": "Best for",
+        "values": [
+          "Single-wall home backup and small loads",
+          "Whole-home solar self-consumption",
+          "Narrow walls, garages and utility rooms"
+        ]
+      }
+    ]
+  }
 }

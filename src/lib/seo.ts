@@ -29,7 +29,32 @@ export function breadcrumbLd(items: { name: string; href: string }[]) {
   };
 }
 
+/** Normalised public profile URLs (empty / placeholder entries are dropped). */
+function sameAsList(): string[] {
+  const raw: unknown = (site as { sameAs?: unknown }).sameAs;
+  if (!Array.isArray(raw)) return [];
+  return raw.filter((u): u is string => typeof u === 'string' && /^https:\/\/[^\s]+$/.test(u));
+}
+
+/** "600+" -> 600; returns undefined when no number can be parsed. */
+function employeeCount(): number | undefined {
+  const n = parseInt(String((site as { employees?: unknown }).employees ?? '').replace(/[^\d]/g, ''), 10);
+  return Number.isFinite(n) && n > 0 ? n : undefined;
+}
+
+/** Names the brand is known by besides `site.brand` (wordmark, legal short forms). */
+function alternateNames(): string[] {
+  const extra: unknown = (site as { alternateName?: unknown }).alternateName;
+  const names = [site.wordmark, ...(Array.isArray(extra) ? extra : [])].filter(
+    (n): n is string => typeof n === 'string' && n.trim().length > 0,
+  );
+  return [...new Set(names)].filter((n) => n !== site.brand);
+}
+
 export function organizationLd() {
+  const sameAs = sameAsList();
+  const employees = employeeCount();
+  const alternateName = alternateNames();
   return {
     '@context': 'https://schema.org',
     '@type': 'Organization',
@@ -37,6 +62,9 @@ export function organizationLd() {
     name: site.brand,
     legalName: site.legalName,
     url: `${SITE_URL}/`,
+    ...(alternateName.length > 0 ? { alternateName } : {}),
+    ...(employees ? { numberOfEmployees: { '@type': 'QuantitativeValue', value: employees } } : {}),
+    ...(sameAs.length > 0 ? { sameAs } : {}),
     logo: {
       '@type': 'ImageObject',
       url: absUrl(site.logo.path),
@@ -102,6 +130,10 @@ export interface ProductLdInput {
   gallery?: string[];
   specs: { label: string; value: string }[];
   certifications?: string[];
+  /** Manufacturer model / part number when the datasheet provides a code (e.g. FH-241). */
+  sku?: string;
+  /** ISO date (YYYY-MM-DD) of the last content revision. */
+  dateModified?: string;
 }
 
 export function productLd(p: ProductLdInput) {
@@ -117,6 +149,8 @@ export function productLd(p: ProductLdInput) {
     category: p.categoryName,
     brand: { '@type': 'Brand', name: site.brand },
     manufacturer: { '@id': `${SITE_URL}/#organization` },
+    ...(p.sku ? { sku: p.sku, mpn: p.sku } : {}),
+    ...(p.dateModified ? { dateModified: p.dateModified } : {}),
     additionalProperty: p.specs.map((s) => ({
       '@type': 'PropertyValue',
       name: s.label,

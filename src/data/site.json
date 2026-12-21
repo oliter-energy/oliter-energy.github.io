@@ -179,5 +179,7 @@
   "deploy": {
     "target": "static",
     "host": "github-pages"
-  }
+  },
+  "sameAs": [],
+  "alternateName": []
 }

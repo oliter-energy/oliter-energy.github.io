@@ -2,48 +2,157 @@
   "title": "FH-241 Liquid-Cooled Energy Storage Cabinet — 100 kW / 241 kWh",
   "slug": "fh-241-liquid-cooled-cabinet",
   "category": "commercial-utility-storage",
-  "summary": "The Oliter FH-241 is a liquid-cooled outdoor energy storage cabinet rated 100 kW / 241 kWh. Built-in EMS, PCS and BMS manage a 672–864 V LFP battery built from 3.2 V 314 Ah cells and 51.2 V / 16.1 kWh modules, with 152 A rated output and up to eight cabinets in parallel. Liquid cooling with low-temperature heating, IP55, C4 corrosion protection and aerosol fire suppression suit ground-mounted industrial and commercial sites.",
+  "summary": "The Oliter FH-241 is a 100 kW / 241 kWh liquid-cooled energy storage cabinet with built-in EMS, PCS and BMS. Its 672–864 V LFP battery uses 3.2 V 314 Ah cells and 51.2 V / 16.1 kWh modules, delivers 152 A rated output and supports up to eight cabinets in parallel. Liquid cooling with low-temperature heating, IP55, C4 corrosion protection and aerosol fire suppression suit ground-mounted industrial and commercial sites.",
   "featuredImage": "/images/products/fh-241-liquid-cooled-cabinet.jpg",
   "gallery": [],
-  "certifications": ["CE / TUV certification per model", "IEC 62619 test documentation on request", "UN 38.3 transport documentation"],
+  "certifications": [
+    "CE / TUV certification per model",
+    "IEC 62619 test documentation on request",
+    "UN 38.3 transport documentation"
+  ],
   "attachments": [
-    { "label": "Datasheet (PDF)", "file": "/docs/oliter-fh-241-liquid-cooled-cabinet-datasheet.pdf" }
+    {
+      "label": "Datasheet (PDF)",
+      "file": "/docs/oliter-fh-241-liquid-cooled-cabinet-datasheet.pdf"
+    }
   ],
   "specs": [
-    { "label": "Model", "value": "FH-241" },
-    { "label": "Rated Output Power", "value": "100 kW" },
-    { "label": "Rated Energy Capacity", "value": "241 kWh" },
-    { "label": "AC Output Frequency / Voltage", "value": "50/60 Hz; 380/400 Vac" },
-    { "label": "Grid Type", "value": "Three-phase four-wire" },
-    { "label": "Battery Operating Voltage", "value": "672 V to 864 V" },
-    { "label": "Cooling Method", "value": "Liquid cooling with low-temperature heating" },
-    { "label": "Maximum Cycle Efficiency", "value": "92%" },
-    { "label": "System Communication", "value": "ETH / 4G" },
-    { "label": "Ambient Temperature", "value": "-20 °C to +55 °C" },
-    { "label": "Operating Altitude", "value": "≤ 2,000 m" },
-    { "label": "IP Rating", "value": "IP55" },
-    { "label": "Corrosion Protection Level", "value": "C4" },
-    { "label": "Installation", "value": "Ground mounted" },
-    { "label": "Dimensions (W × D × H)", "value": "1554 × 1315 × 2394 mm" },
-    { "label": "Weight", "value": "≤ 2,600 kg" },
-    { "label": "PCS Rated Output Current", "value": "152 A" },
-    { "label": "PCS Maximum Output Current", "value": "167 A" },
-    { "label": "PCS Maximum Parallel Units", "value": "8" },
-    { "label": "PCS Peak Power", "value": "1.1× rated power (110 kW)" },
-    { "label": "PCS Power Factor", "value": "-1 to +1" },
-    { "label": "PCS Current Harmonics", "value": "≤ 3%" },
-    { "label": "PCS Operating Temperature", "value": "-20 °C to +65 °C (derating above 45 °C)" },
-    { "label": "PCS Operating Humidity", "value": "15% to 85%, non-condensing" },
-    { "label": "PCS Communication", "value": "CAN, RS485, LAN" },
-    { "label": "PCS Maximum Efficiency", "value": "≥ 98.5%" },
-    { "label": "Cell Type", "value": "LFP 3.2 V 314 Ah" },
-    { "label": "Module Nominal Voltage", "value": "51.2 V" },
-    { "label": "Module Capacity", "value": "16.1 kWh" },
-    { "label": "Module Communication", "value": "CAN" },
-    { "label": "Module Dimensions (W × D × H)", "value": "483 × 800 × 234 mm" },
-    { "label": "Module Weight", "value": "122 kg" },
-    { "label": "Battery Operating Temperature", "value": "Charge 0 °C to +55 °C; discharge -20 °C to +55 °C" },
-    { "label": "Cycle Life", "value": "≥ 6,000 cycles at 25 ± 2 °C, 0.5C/0.5C, 70% EOL" }
+    {
+      "label": "Model",
+      "value": "FH-241"
+    },
+    {
+      "label": "Rated Output Power",
+      "value": "100 kW"
+    },
+    {
+      "label": "Rated Energy Capacity",
+      "value": "241 kWh"
+    },
+    {
+      "label": "AC Output Frequency / Voltage",
+      "value": "50/60 Hz; 380/400 Vac"
+    },
+    {
+      "label": "Grid Type",
+      "value": "Three-phase four-wire"
+    },
+    {
+      "label": "Battery Operating Voltage",
+      "value": "672 V to 864 V"
+    },
+    {
+      "label": "Cooling Method",
+      "value": "Liquid cooling with low-temperature heating"
+    },
+    {
+      "label": "Maximum Cycle Efficiency",
+      "value": "92%"
+    },
+    {
+      "label": "System Communication",
+      "value": "ETH / 4G"
+    },
+    {
+      "label": "Ambient Temperature",
+      "value": "-20 °C to +55 °C"
+    },
+    {
+      "label": "Operating Altitude",
+      "value": "≤ 2,000 m"
+    },
+    {
+      "label": "IP Rating",
+      "value": "IP55"
+    },
+    {
+      "label": "Corrosion Protection Level",
+      "value": "C4"
+    },
+    {
+      "label": "Installation",
+      "value": "Ground mounted"
+    },
+    {
+      "label": "Dimensions (W × D × H)",
+      "value": "1554 × 1315 × 2394 mm"
+    },
+    {
+      "label": "Weight",
+      "value": "≤ 2,600 kg"
+    },
+    {
+      "label": "PCS Rated Output Current",
+      "value": "152 A"
+    },
+    {
+      "label": "PCS Maximum Output Current",
+      "value": "167 A"
+    },
+    {
+      "label": "PCS Maximum Parallel Units",
+      "value": "8"
+    },
+    {
+      "label": "PCS Peak Power",
+      "value": "1.1× rated power (110 kW)"
+    },
+    {
+      "label": "PCS Power Factor",
+      "value": "-1 to +1"
+    },
+    {
+      "label": "PCS Current Harmonics",
+      "value": "≤ 3%"
+    },
+    {
+      "label": "PCS Operating Temperature",
+      "value": "-20 °C to +65 °C (derating above 45 °C)"
+    },
+    {
+      "label": "PCS Operating Humidity",
+      "value": "15% to 85%, non-condensing"
+    },
+    {
+      "label": "PCS Communication",
+      "value": "CAN, RS485, LAN"
+    },
+    {
+      "label": "PCS Maximum Efficiency",
+      "value": "≥ 98.5%"
+    },
+    {
+      "label": "Cell Type",
+      "value": "LFP 3.2 V 314 Ah"
+    },
+    {
+      "label": "Module Nominal Voltage",
+      "value": "51.2 V"
+    },
+    {
+      "label": "Module Capacity",
+      "value": "16.1 kWh"
+    },
+    {
+      "label": "Module Communication",
+      "value": "CAN"
+    },
+    {
+      "label": "Module Dimensions (W × D × H)",
+      "value": "483 × 800 × 234 mm"
+    },
+    {
+      "label": "Module Weight",
+      "value": "122 kg"
+    },
+    {
+      "label": "Battery Operating Temperature",
+      "value": "Charge 0 °C to +55 °C; discharge -20 °C to +55 °C"
+    },
+    {
+      "label": "Cycle Life",
+      "value": "≥ 6,000 cycles at 25 ± 2 °C, 0.5C/0.5C, 70% EOL"
+    }
   ],
   "highlights": [
     "Built-in EMS, PCS and BMS with auxiliary power redundancy",
@@ -64,7 +173,11 @@
     "Standby power through outages and rationing",
     "Industrial parks and commercial complexes"
   ],
-  "relatedProducts": ["containerized-bess-mw", "hv-rack-204-8v-100ah", "rack-51-2v-100ah"],
+  "relatedProducts": [
+    "containerized-bess-mw",
+    "hv-rack-204-8v-100ah",
+    "rack-51-2v-100ah"
+  ],
   "faq": [
     {
       "question": "What is inside the FH-241 cabinet?",
@@ -73,13 +186,67 @@
     {
       "question": "How does liquid cooling work and can cabinets be paralleled?",
       "answer": "The liquid-cooled temperature control system supports low-temperature heating and keeps the battery below 38 °C at full power with a temperature difference under 3 °C. Up to eight FH-241 cabinets can run in parallel, and the built-in EMS supports one-cluster management with cloud-edge collaboration, real-time monitoring and fault warning. IP55, C4 corrosion protection and ground-mounted installation suit outdoor industrial and commercial sites."
+    },
+    {
+      "question": "What can a 100 kW / 241 kWh cabinet power?",
+      "answer": "One FH-241 cabinet carries about 100 kW of load for roughly two hours, allowing for conversion losses and reserve. For example, a 100 kW factory load can ride through a two-hour tariff peak, or a 60–80 kW evening load can run for 2.5 to 3 hours. Up to eight cabinets in parallel reach about 800 kW and 1.9 MWh."
     }
   ],
   "order": 6,
   "featured": true,
-  "seoTitle": "FH-241 Liquid-Cooled Energy Storage Cabinet — 100 kW / 241 kWh | Oliter",
-  "metaDescription": "Oliter FH-241 liquid-cooled energy storage cabinet: 100 kW / 241 kWh, 672–864 V LFP battery, IP55 and C4 protection, 6,000-cycle life and 8-unit parallel capability.",
+  "seoTitle": "100kW 241kWh Liquid-Cooled BESS Cabinet | FH-241 | Oliter",
+  "metaDescription": "Oliter FH-241 liquid-cooled energy storage cabinet: 100 kW / 241 kWh, 672–864 V LFP (314 Ah), IP55 and C4, 8 cabinets in parallel, 6,000 cycles. Get full specs.",
   "noindex": false,
   "published": true,
-  "lastmod": "2026-12-21"
+  "lastmod": "2026-12-21",
+  "compare": {
+    "heading": "FH-241 cabinet vs containerized BESS vs HV rack: matching the format to the site",
+    "columns": [
+      "Oliter FH-241 cabinet",
+      "Oliter containerized BESS",
+      "Oliter HV rack 204.8 V"
+    ],
+    "rows": [
+      {
+        "label": "Energy / power",
+        "values": [
+          "241 kWh · 100 kW (PCS included)",
+          "500 kWh–2 MWh energy-type; 250 kWh–1 MWh power-type",
+          "20.48 kWh per cabinet with external PCS or UPS"
+        ]
+      },
+      {
+        "label": "Form",
+        "values": [
+          "Ground-mounted cabinet, 1554 × 1315 × 2394 mm, ≤2,600 kg",
+          "Outdoor 20–40 ft container",
+          "19-inch cabinet, 600 × 600 × 1100 mm"
+        ]
+      },
+      {
+        "label": "Cooling",
+        "values": [
+          "Liquid cooling with low-temperature heating",
+          "Forced air",
+          "Passive / room cooling"
+        ]
+      },
+      {
+        "label": "Protection",
+        "values": [
+          "IP55, C4 corrosion",
+          "Container enclosure, project-specific",
+          "IP20"
+        ]
+      },
+      {
+        "label": "Typical site",
+        "values": [
+          "Commercial and industrial sites, microgrids",
+          "Utility-scale solar, wind and microgrids",
+          "Data centres and equipment rooms"
+        ]
+      }
+    ]
+  }
 }

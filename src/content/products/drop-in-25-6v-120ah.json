@@ -2,31 +2,89 @@
   "title": "25.6V 120Ah Lead-Acid Replacement LiFePO4 Battery",
   "slug": "drop-in-25-6v-120ah",
   "category": "lifepo4-batteries",
-  "summary": "The Oliter 25.6 V 120 Ah battery delivers 3,072 Wh in an IP65 ABS case for 24 V lead-acid replacement. It is rated for 100 A continuous discharge and a 200 A pulse for under five seconds, with more than 4,500 cycles at 0.5C and 80% depth of discharge. Wheelchairs, solar storage, small UPS systems and golf trolleys are typical applications.",
+  "summary": "The Oliter 25.6 V 120 Ah LiFePO4 battery delivers 3,072 Wh in an IP65 ABS case as a 24 V lead-acid replacement. It is rated for 100 A continuous discharge and a 200 A pulse for under five seconds, with more than 4,500 cycles at 0.5C and 80% depth of discharge. Wheelchairs, mobility scooters, solar storage, small UPS systems and golf trolleys are typical applications.",
   "featuredImage": "/images/products/drop-in-25-6v-120ah.jpg",
   "gallery": [],
-  "certifications": ["CE / TUV certification per model", "IEC 62619 test documentation on request", "UN 38.3 transport documentation"],
+  "certifications": [
+    "CE / TUV certification per model",
+    "IEC 62619 test documentation on request",
+    "UN 38.3 transport documentation"
+  ],
   "attachments": [
-    { "label": "Datasheet (PDF)", "file": "/docs/oliter-drop-in-25-6v-120ah-datasheet.pdf" }
+    {
+      "label": "Datasheet (PDF)",
+      "file": "/docs/oliter-drop-in-25-6v-120ah-datasheet.pdf"
+    }
   ],
   "specs": [
-    { "label": "Model Reference", "value": "OLT-25.6V 120Ah" },
-    { "label": "Nominal Voltage", "value": "25.6 V" },
-    { "label": "Nominal Capacity", "value": "120 Ah" },
-    { "label": "Energy", "value": "3,072 Wh (3.07 kWh)" },
-    { "label": "Internal Resistance (AC)", "value": "≤ 20 mΩ" },
-    { "label": "Cycle Life", "value": "> 4,500 cycles at 0.5C and 80% DOD" },
-    { "label": "Self-discharge", "value": "< 3% per month" },
-    { "label": "Charge Voltage", "value": "28.8 ± 0.2 V" },
-    { "label": "Charge Mode", "value": "0.5C to 28.8 V, then 28.8 V at decreasing current to 0.02C (CC/CV)" },
-    { "label": "Charge Current", "value": "100 A maximum" },
-    { "label": "Continuous Discharge Current", "value": "100 A" },
-    { "label": "Max. Pulse Current", "value": "200 A for less than 5 seconds" },
-    { "label": "Discharge Cut-off Voltage", "value": "20 V" },
-    { "label": "Temperature Range", "value": "Charge 0 to +55 °C; discharge -20 to +60 °C; storage -20 to +45 °C" },
-    { "label": "IP Class / Case", "value": "IP65, ABS plastic case" },
-    { "label": "Dimensions", "value": "522 × 242 × 218 mm" },
-    { "label": "Weight / Terminal", "value": "25 kg, M8 terminal" }
+    {
+      "label": "Model Reference",
+      "value": "OLT-25.6V 120Ah"
+    },
+    {
+      "label": "Nominal Voltage",
+      "value": "25.6 V"
+    },
+    {
+      "label": "Nominal Capacity",
+      "value": "120 Ah"
+    },
+    {
+      "label": "Energy",
+      "value": "3,072 Wh (3.07 kWh)"
+    },
+    {
+      "label": "Internal Resistance (AC)",
+      "value": "≤ 20 mΩ"
+    },
+    {
+      "label": "Cycle Life",
+      "value": "> 4,500 cycles at 0.5C and 80% DOD"
+    },
+    {
+      "label": "Self-discharge",
+      "value": "< 3% per month"
+    },
+    {
+      "label": "Charge Voltage",
+      "value": "28.8 ± 0.2 V"
+    },
+    {
+      "label": "Charge Mode",
+      "value": "0.5C to 28.8 V, then 28.8 V at decreasing current to 0.02C (CC/CV)"
+    },
+    {
+      "label": "Charge Current",
+      "value": "100 A maximum"
+    },
+    {
+      "label": "Continuous Discharge Current",
+      "value": "100 A"
+    },
+    {
+      "label": "Max. Pulse Current",
+      "value": "200 A for less than 5 seconds"
+    },
+    {
+      "label": "Discharge Cut-off Voltage",
+      "value": "20 V"
+    },
+    {
+      "label": "Temperature Range",
+      "value": "Charge 0 to +55 °C; discharge -20 to +60 °C; storage -20 to +45 °C"
+    },
+    {
+      "label": "IP Class / Case",
+      "value": "IP65, ABS plastic case"
+    },
+    {
+      "label": "Dimensions",
+      "value": "522 × 242 × 218 mm"
+    },
+    {
+      "label": "Weight / Terminal",
+      "value": "25 kg, M8 terminal"
+    }
   ],
   "highlights": [
     "3.07 kWh in a 24 V lead-acid replacement footprint",
@@ -42,7 +100,11 @@
     "Golf trolleys and buggies",
     "RV and marine house batteries"
   ],
-  "relatedProducts": ["drop-in-12-8v-100ah", "drop-in-25-6v-100ah", "prismatic-cell-3-2v-100ah"],
+  "relatedProducts": [
+    "drop-in-12-8v-100ah",
+    "drop-in-25-6v-100ah",
+    "prismatic-cell-3-2v-100ah"
+  ],
   "faq": [
     {
       "question": "What makes the 25.6 V 120 Ah model different from the 100 Ah version?",
@@ -51,13 +113,59 @@
     {
       "question": "Can the battery be charged with a standard 24 V lead-acid charger?",
       "answer": "The charger must follow a LiFePO4 profile: constant current up to 28.8 V, then constant voltage at 28.8 V until the current tapers. Many lead-acid chargers use different float or equalise voltages, so verify the settings or use a charger approved for 8S LiFePO4 batteries. The maximum charge current is 100 A."
+    },
+    {
+      "question": "What battery size does an electric wheelchair or mobility scooter need?",
+      "answer": "Most 24 V mobility scooters and many powered wheelchairs use one 24 V pack or two 12 V blocks of 50–120 Ah, and hill starts draw a short surge well above the continuous rating. Look for at least 100 A continuous discharge with a 200 A pulse rating, BMS protection and a damp-resistant case. The Oliter 25.6 V 120 Ah offers 100 A continuous, a 200 A (≤5 s) pulse and an IP65 ABS case at 25 kg."
     }
   ],
   "order": 9,
   "featured": false,
   "seoTitle": "25.6V 120Ah LiFePO4 Battery | 3.07 kWh, 200A Pulse | Oliter",
-  "metaDescription": "Oliter 25.6V 120Ah LiFePO4 battery: 3,072 Wh, 100A continuous and 200A pulse discharge, over 4,500 cycles, IP65 ABS case and 25 kg. View full specs.",
+  "metaDescription": "Oliter 25.6V 120Ah LiFePO4 battery for wheelchairs and mobility scooters: 3,072 Wh, 100 A continuous and 200 A pulse discharge, 4,500+ cycles, IP65 ABS case.",
   "noindex": false,
   "published": true,
-  "lastmod": "2026-12-19"
+  "lastmod": "2026-12-21",
+  "compare": {
+    "heading": "25.6 V 120 Ah vs 25.6 V 100 Ah vs 12.8 V 100 Ah: matching the battery to the load",
+    "columns": [
+      "Oliter 25.6 V 120 Ah",
+      "Oliter 25.6 V 100 Ah",
+      "Oliter 12.8 V 100 Ah"
+    ],
+    "rows": [
+      {
+        "label": "Energy",
+        "values": [
+          "3,072 Wh",
+          "2,560 Wh",
+          "1,280 Wh"
+        ]
+      },
+      {
+        "label": "Discharge rating",
+        "values": [
+          "100 A continuous, 200 A (≤5 s) pulse",
+          "1.0C (100 A) continuous",
+          "1.0C (100 A) continuous"
+        ]
+      },
+      {
+        "label": "Case and weight",
+        "values": [
+          "IP65 ABS, 25 kg",
+          "24 kg",
+          "12 kg"
+        ]
+      },
+      {
+        "label": "Typical use",
+        "values": [
+          "Wheelchairs, mobility scooters, golf trolleys",
+          "RV and solar 24 V banks",
+          "RV, golf carts, small UPS"
+        ]
+      }
+    ]
+  }
 }

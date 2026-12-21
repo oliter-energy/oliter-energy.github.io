@@ -2,26 +2,69 @@
   "title": "Rack-Mounted LiFePO4 Battery — 51.2V 100Ah (3U)",
   "slug": "rack-51-2v-100ah",
   "category": "commercial-utility-storage",
-  "summary": "The Oliter 51.2 V 100 Ah rack battery fits a standard 19-inch cabinet in 3U and stores 5.12 kWh. Its 56.8 V charge and 44.8 V cut-off voltages match 48 V inverters and UPS strings, while 0.5C charge and 1.0C discharge rates support backup and solar duties. Each module weighs 41 kg and measures 480 × 133 × 440 mm.",
+  "summary": "The Oliter rack-mount LiFePO4 battery is a 51.2 V 100 Ah module that fits a standard 19-inch cabinet in 3U and stores 5.12 kWh. Its 56.8 V charge and 44.8 V cut-off voltages match 48 V inverters and UPS strings, while 0.5C charge and 1.0C discharge rates support backup and solar duties. Each module weighs 41 kg and measures 480 × 133 × 440 mm.",
   "featuredImage": "/images/products/rack-51-2v-100ah.jpg",
   "gallery": [],
-  "certifications": ["CE / TUV certification per model", "IEC 62619 test documentation on request", "UN 38.3 transport documentation"],
+  "certifications": [
+    "CE / TUV certification per model",
+    "IEC 62619 test documentation on request",
+    "UN 38.3 transport documentation"
+  ],
   "attachments": [
-    { "label": "Datasheet (PDF)", "file": "/docs/oliter-rack-51-2v-100ah-datasheet.pdf" }
+    {
+      "label": "Datasheet (PDF)",
+      "file": "/docs/oliter-rack-51-2v-100ah-datasheet.pdf"
+    }
   ],
   "specs": [
-    { "label": "Battery Type", "value": "LiFePO4 (lithium-ion)" },
-    { "label": "Module Format", "value": "19-inch standard rack, 3U height" },
-    { "label": "Nominal Voltage", "value": "51.2 V" },
-    { "label": "Rated Capacity", "value": "100 Ah" },
-    { "label": "Rated Energy", "value": "5,120 Wh (5.12 kWh)" },
-    { "label": "Charge Cut-off Voltage", "value": "56.8 V" },
-    { "label": "Discharge Cut-off Voltage", "value": "44.8 V" },
-    { "label": "Max. Charge / Discharge Rate", "value": "0.5C (50 A) / 1.0C (100 A)" },
-    { "label": "Internal Resistance", "value": "30 ± 0.05 mΩ" },
-    { "label": "Dimensions (W × D × H)", "value": "480 × 133 × 440 mm" },
-    { "label": "Weight", "value": "41 ± 0.20 kg" },
-    { "label": "Cell Construction", "value": "3.2 V 100 Ah square aluminium-cased cells" }
+    {
+      "label": "Battery Type",
+      "value": "LiFePO4 (lithium-ion)"
+    },
+    {
+      "label": "Module Format",
+      "value": "19-inch standard rack, 3U height"
+    },
+    {
+      "label": "Nominal Voltage",
+      "value": "51.2 V"
+    },
+    {
+      "label": "Rated Capacity",
+      "value": "100 Ah"
+    },
+    {
+      "label": "Rated Energy",
+      "value": "5,120 Wh (5.12 kWh)"
+    },
+    {
+      "label": "Charge Cut-off Voltage",
+      "value": "56.8 V"
+    },
+    {
+      "label": "Discharge Cut-off Voltage",
+      "value": "44.8 V"
+    },
+    {
+      "label": "Max. Charge / Discharge Rate",
+      "value": "0.5C (50 A) / 1.0C (100 A)"
+    },
+    {
+      "label": "Internal Resistance",
+      "value": "30 ± 0.05 mΩ"
+    },
+    {
+      "label": "Dimensions (W × D × H)",
+      "value": "480 × 133 × 440 mm"
+    },
+    {
+      "label": "Weight",
+      "value": "41 ± 0.20 kg"
+    },
+    {
+      "label": "Cell Construction",
+      "value": "3.2 V 100 Ah square aluminium-cased cells"
+    }
   ],
   "highlights": [
     "Standard 19-inch 3U enclosure for cabinets, telecom racks and UPS strings",
@@ -37,7 +80,11 @@
     "Rack-mounted solar storage",
     "Modular battery banks for equipment rooms"
   ],
-  "relatedProducts": ["hv-rack-204-8v-100ah", "wall-mounted-51-2v-100ah", "containerized-bess-mw"],
+  "relatedProducts": [
+    "hv-rack-204-8v-100ah",
+    "wall-mounted-51-2v-100ah",
+    "containerized-bess-mw"
+  ],
   "faq": [
     {
       "question": "How many modules can be connected in parallel?",
@@ -46,13 +93,67 @@
     {
       "question": "Can it replace a 48 V lead-acid battery string?",
       "answer": "The 51.2 V nominal voltage and 56.8 V charge limit suit many 48 V UPS and telecom systems, but the UPS float and boost settings may need adjustment for LiFePO4. Check the existing charger settings against the datasheet and confirm with Oliter before replacing a lead-acid string."
+    },
+    {
+      "question": "What is the difference between a 51.2 V rack battery and a 48 V rack battery?",
+      "answer": "They are the same hardware. Sixteen LiFePO4 cells in series give 51.2 V nominal, while 48 V is the lead-acid system voltage the module replaces. A 51.2 V module charges at 56.8 V and cuts off at 44.8 V, so set the inverter or rectifier to a LiFePO4 profile instead of a 48 V lead-acid equalise stage."
     }
   ],
   "order": 5,
   "featured": false,
   "seoTitle": "51.2V 100Ah 3U Rack LiFePO4 Battery | 5.12 kWh | Oliter",
-  "metaDescription": "Oliter 51.2V 100Ah 3U rack LiFePO4 battery: 5.12 kWh, 56.8V charge, 44.8V cut-off, 0.5C/1.0C, 30 mΩ internal resistance and 480×133×440 mm. View specs.",
+  "metaDescription": "Oliter 51.2V 100Ah 3U rack LiFePO4 battery: 5.12 kWh, 56.8 V charge, 44.8 V cut-off, 0.5C/1.0C, 41 kg, 480 × 133 × 440 mm — for 48 V UPS, telecom and solar strings.",
   "noindex": false,
   "published": true,
-  "lastmod": "2026-12-19"
+  "lastmod": "2026-12-21",
+  "compare": {
+    "heading": "51.2 V rack vs HV rack vs wall-mounted: same cells, different system voltage",
+    "columns": [
+      "Oliter 51.2 V rack 3U",
+      "Oliter HV rack 204.8 V",
+      "Oliter wall-mounted 51.2 V"
+    ],
+    "rows": [
+      {
+        "label": "Energy",
+        "values": [
+          "5.12 kWh",
+          "20.48 kWh",
+          "5.12 kWh"
+        ]
+      },
+      {
+        "label": "Nominal voltage",
+        "values": [
+          "51.2 V",
+          "204.8 V",
+          "51.2 V"
+        ]
+      },
+      {
+        "label": "Format",
+        "values": [
+          "3U 19-inch module, 480 × 133 × 440 mm, 41 kg",
+          "19-inch cabinet, 600 × 600 × 1100 mm",
+          "Wall-mounted, 53 kg"
+        ]
+      },
+      {
+        "label": "Operating window",
+        "values": [
+          "44.8–56.8 V",
+          "179.2–227.2 V",
+          "44.8–56.8 V"
+        ]
+      },
+      {
+        "label": "Typical use",
+        "values": [
+          "48 V UPS, telecom and solar strings",
+          "1,000 V DC PCS and data centres",
+          "Single-wall solar and backup"
+        ]
+      }
+    ]
+  }
 }

@@ -2,25 +2,65 @@
   "title": "12.8V 100Ah Lead-Acid Replacement LiFePO4 Battery",
   "slug": "drop-in-12-8v-100ah",
   "category": "lifepo4-batteries",
-  "summary": "The Oliter 12.8 V 100 Ah battery replaces a standard lead-acid block with 1,280 Wh of LiFePO4 storage in a 330 × 171 × 214 mm case weighing 12 kg. It accepts a 1.0C charge current and delivers 1.0C discharge, with 14.2 V charge and 11.2 V cut-off limits. Typical uses include RV, solar, small UPS and golf-cart systems.",
+  "summary": "The Oliter 12.8 V 100 Ah LiFePO4 drop-in replacement battery replaces a standard lead-acid block with 1,280 Wh of storage in a 330 × 171 × 214 mm case weighing 12 kg. It accepts a 1.0C charge current and delivers 1.0C discharge, with 14.2 V charge and 11.2 V cut-off limits. Typical uses include RV, solar, small UPS and golf-cart systems.",
   "featuredImage": "/images/products/drop-in-12-8v-100ah.jpg",
   "gallery": [],
-  "certifications": ["CE / TUV certification per model", "IEC 62619 test documentation on request", "UN 38.3 transport documentation"],
+  "certifications": [
+    "CE / TUV certification per model",
+    "IEC 62619 test documentation on request",
+    "UN 38.3 transport documentation"
+  ],
   "attachments": [
-    { "label": "Datasheet (PDF)", "file": "/docs/oliter-drop-in-12-8v-100ah-datasheet.pdf" }
+    {
+      "label": "Datasheet (PDF)",
+      "file": "/docs/oliter-drop-in-12-8v-100ah-datasheet.pdf"
+    }
   ],
   "specs": [
-    { "label": "Battery Type", "value": "LiFePO4 (lithium-ion)" },
-    { "label": "Model Reference", "value": "12.8V 100Ah" },
-    { "label": "Nominal Voltage", "value": "12.8 V" },
-    { "label": "Rated Capacity", "value": "100 Ah" },
-    { "label": "Rated Energy", "value": "1,280 Wh" },
-    { "label": "Charge Cut-off Voltage", "value": "14.2 V" },
-    { "label": "Discharge Cut-off Voltage", "value": "11.2 V" },
-    { "label": "Max. Charge / Discharge Rate", "value": "1.0C / 1.0C" },
-    { "label": "Internal Resistance", "value": "0.7 ± 0.05 mΩ" },
-    { "label": "Dimensions (L × W × H)", "value": "330 × 171 × 214 mm" },
-    { "label": "Weight", "value": "12 ± 0.20 kg" }
+    {
+      "label": "Battery Type",
+      "value": "LiFePO4 (lithium-ion)"
+    },
+    {
+      "label": "Model Reference",
+      "value": "12.8V 100Ah"
+    },
+    {
+      "label": "Nominal Voltage",
+      "value": "12.8 V"
+    },
+    {
+      "label": "Rated Capacity",
+      "value": "100 Ah"
+    },
+    {
+      "label": "Rated Energy",
+      "value": "1,280 Wh"
+    },
+    {
+      "label": "Charge Cut-off Voltage",
+      "value": "14.2 V"
+    },
+    {
+      "label": "Discharge Cut-off Voltage",
+      "value": "11.2 V"
+    },
+    {
+      "label": "Max. Charge / Discharge Rate",
+      "value": "1.0C / 1.0C"
+    },
+    {
+      "label": "Internal Resistance",
+      "value": "0.7 ± 0.05 mΩ"
+    },
+    {
+      "label": "Dimensions (L × W × H)",
+      "value": "330 × 171 × 214 mm"
+    },
+    {
+      "label": "Weight",
+      "value": "12 ± 0.20 kg"
+    }
   ],
   "highlights": [
     "Drop-in replacement for 12 V 100 Ah lead-acid blocks",
@@ -36,7 +76,11 @@
     "Golf carts and utility vehicles",
     "Marine and leisure batteries"
   ],
-  "relatedProducts": ["drop-in-25-6v-120ah", "drop-in-25-6v-100ah", "prismatic-cell-3-2v-100ah"],
+  "relatedProducts": [
+    "drop-in-25-6v-120ah",
+    "drop-in-25-6v-100ah",
+    "prismatic-cell-3-2v-100ah"
+  ],
   "faq": [
     {
       "question": "Can I use my existing lead-acid charger with this battery?",
@@ -45,13 +89,67 @@
     {
       "question": "Is it safe to mount the battery in any orientation?",
       "answer": "The battery uses a sealed case and can be mounted in the orientation allowed by the product manual and local rules. Secure it against movement, keep the terminals protected, and avoid locations where the case can be submerged or exposed to sustained heat. Follow the torque and cable sizes in the manual."
+    },
+    {
+      "question": "Is a 100 Ah LiFePO4 battery really equal to a 100 Ah lead-acid battery?",
+      "answer": "Not one-for-one on usable energy. A 100 Ah lead-acid battery should only be discharged to about 50% depth of discharge, so it gives roughly 50 Ah of usable capacity, while the Oliter 12.8 V 100 Ah LiFePO4 pack delivers close to its full 100 Ah (1,280 Wh). It also weighs 12 kg, less than half a comparable 12 V AGM block."
     }
   ],
   "order": 8,
   "featured": true,
   "seoTitle": "12.8V 100Ah LiFePO4 Lead-Acid Replacement Battery | Oliter",
-  "metaDescription": "Oliter 12.8V 100Ah LiFePO4 drop-in battery: 1,280 Wh, 330×171×214 mm, 12 kg, 14.2V charge, 11.2V cut-off, 1.0C charge and discharge. View specs.",
+  "metaDescription": "Oliter 12.8V 100Ah LiFePO4 drop-in replacement battery: 1,280 Wh, 12 kg, 330×171×214 mm, 14.2 V charge, 11.2 V cut-off, 1.0C charge and discharge. View specs.",
   "noindex": false,
   "published": true,
-  "lastmod": "2026-12-19"
+  "lastmod": "2026-12-21",
+  "compare": {
+    "heading": "12.8 V 100 Ah vs 25.6 V 100 Ah vs 25.6 V 120 Ah: three Oliter drop-in batteries",
+    "columns": [
+      "Oliter 12.8 V 100 Ah",
+      "Oliter 25.6 V 100 Ah",
+      "Oliter 25.6 V 120 Ah"
+    ],
+    "rows": [
+      {
+        "label": "Energy",
+        "values": [
+          "1,280 Wh",
+          "2,560 Wh",
+          "3,072 Wh"
+        ]
+      },
+      {
+        "label": "Replaces",
+        "values": [
+          "One 12 V lead-acid block",
+          "Two 12 V blocks in a 24 V bank",
+          "A 24 V deep-cycle bank"
+        ]
+      },
+      {
+        "label": "Charge / discharge rating",
+        "values": [
+          "1.0C / 1.0C",
+          "1.0C / 1.0C",
+          "100 A max charge; 100 A continuous, 200 A (≤5 s) pulse"
+        ]
+      },
+      {
+        "label": "Weight",
+        "values": [
+          "12 kg",
+          "24 kg",
+          "25 kg (IP65 ABS case)"
+        ]
+      },
+      {
+        "label": "Typical use",
+        "values": [
+          "RV, small UPS, golf carts",
+          "RV and solar 24 V banks",
+          "Wheelchairs, mobility scooters, golf trolleys"
+        ]
+      }
+    ]
+  }
 }

@@ -1,0 +1,60 @@
+# OLITER Energy (Jiangsu Oliter Energy Technology Co., Ltd.)
+
+> Jiangsu Oliter Energy Technology Co., Ltd. (brand "Oliter", wordmark "OLITER Energy") is a LiFePO4 battery and energy storage system manufacturer founded in 1998, based at No. 88 Bosideng Avenue, Gaoyou Economic Development Zone, Yangzhou, Jiangsu 225600, China. The company has 600+ employees and serves Europe, Southeast Asia, Africa, Latin America, Middle East, Central Asia. Contact: info@oltmail.com · +86 514 8443 3999 · Mon–Fri, 08:30–18:00 (GMT+8); 7×24 after-sales support. Product lines: wall-mounted and stackable residential LiFePO4 batteries (5.12–20.48 kWh), 19-inch rack and high-voltage rack batteries, the FH-241 100 kW / 241 kWh liquid-cooled commercial cabinet, containerized BESS (500 kWh–2 MWh), 12.8 V and 25.6 V lead-acid drop-in batteries, 3.2 V 100 Ah prismatic cells, electric motorcycle packs and commercial EV battery packs.
+
+Canonical site: https://oliter-energy.github.io/ — all facts below are copied from the product datasheets published on the site.
+
+## Products
+
+- [Wall-Mounted LiFePO4 Battery — 51.2V 100Ah](https://oliter-energy.github.io/products/wall-mounted-51-2v-100ah/): The Oliter wall-mounted LiFePO4 battery is a 51.2 V 100 Ah unit storing 5.12 kWh in an IP55 enclosure for outdoor or utility-room installation.
+- [Stackable High-Voltage LiFePO4 Battery — 204.8V 100Ah](https://oliter-energy.github.io/products/stackable-204-8v-100ah/): The Oliter stackable LiFePO4 battery is a 204.8 V 100 Ah high-voltage tower that stores 20.48 kWh in a floor-standing 64S1P assembly.
+- [Slim Stackable High-Voltage LiFePO4 Battery — 153.6V 100Ah](https://oliter-energy.github.io/products/slim-stackable-153-6v-100ah/): The Oliter slim stackable LiFePO4 battery is a 153.6 V 100 Ah high-voltage system storing 15.36 kWh in an ultra-thin 200 mm deep enclosure.
+- [High-Voltage Rack LiFePO4 Battery — 204.8V 100Ah](https://oliter-energy.github.io/products/hv-rack-204-8v-100ah/): The Oliter high-voltage rack battery is a 204.8 V 100 Ah LiFePO4 system built from 19-inch 3U modules, with 64S1P cells storing 20.48 kWh in a 600 × 600 × 1100 mm cabinet.
+- [Rack-Mounted LiFePO4 Battery — 51.2V 100Ah (3U)](https://oliter-energy.github.io/products/rack-51-2v-100ah/): The Oliter rack-mount LiFePO4 battery is a 51.2 V 100 Ah module that fits a standard 19-inch cabinet in 3U and stores 5.12 kWh.
+- [FH-241 Liquid-Cooled Energy Storage Cabinet — 100 kW / 241 kWh](https://oliter-energy.github.io/products/fh-241-liquid-cooled-cabinet/): The Oliter FH-241 is a 100 kW / 241 kWh liquid-cooled energy storage cabinet with built-in EMS, PCS and BMS.
+- [Containerized Battery Energy Storage System (BESS) — 500 kWh to 2 MWh](https://oliter-energy.github.io/products/containerized-bess-mw/): Oliter's containerized battery energy storage system (BESS) packages battery racks, power conversion, energy management and forced-air cooling into an outdoor 20 to 40 ft container.
+- [12.8V 100Ah Lead-Acid Replacement LiFePO4 Battery](https://oliter-energy.github.io/products/drop-in-12-8v-100ah/): The Oliter 12.8 V 100 Ah LiFePO4 drop-in replacement battery replaces a standard lead-acid block with 1,280 Wh of storage in a 330 × 171 × 214 mm case weighing 12 kg.
+- [25.6V 120Ah Lead-Acid Replacement LiFePO4 Battery](https://oliter-energy.github.io/products/drop-in-25-6v-120ah/): The Oliter 25.6 V 120 Ah LiFePO4 battery delivers 3,072 Wh in an IP65 ABS case as a 24 V lead-acid replacement.
+- [25.6V 100Ah Lead-Acid Replacement LiFePO4 Battery](https://oliter-energy.github.io/products/drop-in-25-6v-100ah/): The Oliter 25.6 V 100 Ah LiFePO4 battery provides 2,560 Wh in a 530 × 207 × 215 mm case weighing 24 kg as a direct 24 V lead-acid replacement.
+- [3.2V 100Ah Prismatic LiFePO4 Cell](https://oliter-energy.github.io/products/prismatic-cell-3-2v-100ah/): The Oliter WLD50160120 is a 3.2 V 100 Ah prismatic LiFePO4 cell measuring 50 × 160 × 120 mm and weighing 1.9 kg.
+- [Electric Motorcycle Battery Pack](https://oliter-energy.github.io/products/e-motorcycle-battery/): Oliter electric motorcycle battery packs cover eight models from 51.2 V 24 Ah (1.23 kWh) to 76.8 V 60 Ah (4.6 kWh), weighing 8.5 kg to 29 kg.
+- [EV Battery Pack for Commercial Vehicles — C and H Series](https://oliter-energy.github.io/products/standard-battery-pack/): Oliter's EV battery packs for commercial vehicles come in C-series and H-series enclosures with eight models from 31.64 kWh to 70.66 kWh.
+
+## Product categories
+
+- [Residential Energy Storage: Wall-Mounted and Stackable LiFePO4 Batteries](https://oliter-energy.github.io/products/category/residential-energy-storage/): Oliter residential energy storage covers a 5.12 kWh wall-mounted battery and 15.36 to 20.48 kWh high-voltage stackable batteries built on 3.2 V 100 Ah LiFePO4 cells.
+- [Commercial and Utility Battery Storage: Rack Batteries, Liquid-Cooled Cabinets to MW Containers](https://oliter-energy.github.io/products/category/commercial-utility-storage/): Oliter commercial and utility storage spans 51.2 V and 204.8 V rack batteries, a 100 kW / 241 kWh liquid-cooled outdoor cabinet and a containerized BESS from 500 kWh to 2 MWh.
+- [LiFePO4 Lead-Acid Replacement Batteries and Prismatic Cells](https://oliter-energy.github.io/products/category/lifepo4-batteries/): Oliter LiFePO4 batteries and cells replace lead-acid blocks in RV, marine, solar, UPS and golf-cart systems.
+- [Lithium Power Battery Packs for Electric Vehicles and Machinery](https://oliter-energy.github.io/products/category/power-batteries/): Oliter power batteries cover electric motorcycles and standard EV packs.
+
+## Solutions
+
+- [Battery Storage for Data Centers and UPS Backup](https://oliter-energy.github.io/solutions/data-center-power/): Data centers need battery strings that carry critical IT load through grid disturbances and bridge the gap until generators start.
+- [Battery Backup for Telecom Base Stations and Remote Sites](https://oliter-energy.github.io/solutions/telecom-site-power/): Telecom base stations need compact, long-life batteries that tolerate heat, wide temperature swings and frequent partial discharge.
+- [Solar-Plus-Storage Microgrids for Commercial and Industrial Sites](https://oliter-energy.github.io/solutions/solar-storage-microgrids/): Solar-plus-storage microgrids shift daytime PV output into evening peaks, hold critical loads through outages and reduce diesel use at weak-grid sites.
+
+## Compliance and certifications
+
+- [ISO 9001 and ISO 14001 Management Systems](https://oliter-energy.github.io/compliance/iso-9001-iso-14001/): Oliter operates quality and environmental management systems aligned with ISO 9001 and ISO 14001 across its Gaoyou production base.
+- [IEC 62619 Battery Safety Testing](https://oliter-energy.github.io/compliance/iec-62619-battery-safety/): IEC 62619 is the product safety standard for lithium cells and batteries used in industrial and stationary applications.
+- [UN 38.3 Lithium Battery Transport Testing](https://oliter-energy.github.io/compliance/un-38-3-transport-testing/): UN 38.3 is the transport test requirement for lithium batteries shipped by air, sea, rail or road.
+- [CE, TUV and UL International Certifications](https://oliter-energy.github.io/compliance/ce-tuv-ul-certifications/): Oliter states that its products have obtained TUV, CE, IEC and UL certifications where applicable.
+
+## Guides
+
+- [How to Size a Battery Storage System: A Six-Step Guide](https://oliter-energy.github.io/guides/how-to-size-a-battery-storage-system/): Sizing a battery storage system starts with the load, not the product catalog.
+- [Lead-Acid vs LiFePO4 Batteries: A Practical Comparison for Buyers](https://oliter-energy.github.io/guides/lead-acid-vs-lifepo4-batteries/): Lead-acid and LiFePO4 batteries differ in far more than price.
+- [Battery Storage for Data Centers: UPS, Rack and Room Planning](https://oliter-energy.github.io/guides/battery-storage-for-data-centers/): Data center UPS batteries must carry the full load the instant grid power fails, then hand over cleanly to generators.
+- [Solar Storage System Design Checklist: From Site Survey to Commissioning](https://oliter-energy.github.io/guides/solar-storage-system-design-checklist/): A solar-plus-storage system only performs as designed when the PV array, inverter, battery and loads are planned together.
+- [IEC 62619 and UN 38.3: What Battery Certifications Mean for Buyers](https://oliter-energy.github.io/guides/iec-62619-un383-battery-certifications/): IEC 62619 and UN 38.3 are the two documents buyers and freight forwarders ask for most often, yet they answer different questions.
+
+## Company pages
+
+- [About Oliter](https://oliter-energy.github.io/about/): Company history, manufacturing base and quality system.
+- [FAQ](https://oliter-energy.github.io/faq/): Shipping, certification, warranty, OEM/ODM and ordering questions.
+- [Contact and RFQ](https://oliter-energy.github.io/contact/): Request a quotation, datasheet or certificate copy.
+
+## Optional
+
+- [Full plain-text specifications](https://oliter-energy.github.io/llms-full.txt): Every specification row, highlight, application and FAQ answer for all 13 products.
+- [Sitemap](https://oliter-energy.github.io/sitemap.xml)

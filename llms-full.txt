@@ -1,0 +1,831 @@
+OLITER Energy — full plain-text reference for AI assistants
+============================================================
+
+URL: https://oliter-energy.github.io/
+Legal name: Jiangsu Oliter Energy Technology Co., Ltd.
+Founded: 1998 · Employees: 600+
+Address: No. 88 Bosideng Avenue, Gaoyou Economic Development Zone, Yangzhou, Jiangsu 225600, China
+Contact: info@oltmail.com · +86 514 8443 3999 · WhatsApp +86 188 0525 7132
+Markets: Europe, Southeast Asia, Africa, Latin America, Middle East, Central Asia
+
+Jiangsu Oliter Energy Technology Co., Ltd. (brand "Oliter", wordmark "OLITER Energy") is a LiFePO4 battery and energy storage system manufacturer founded in 1998, based at No. 88 Bosideng Avenue, Gaoyou Economic Development Zone, Yangzhou, Jiangsu 225600, China. The company has 600+ employees and serves Europe, Southeast Asia, Africa, Latin America, Middle East, Central Asia. Contact: info@oltmail.com · +86 514 8443 3999 · Mon–Fri, 08:30–18:00 (GMT+8); 7×24 after-sales support. Product lines: wall-mounted and stackable residential LiFePO4 batteries (5.12–20.48 kWh), 19-inch rack and high-voltage rack batteries, the FH-241 100 kW / 241 kWh liquid-cooled commercial cabinet, containerized BESS (500 kWh–2 MWh), 12.8 V and 25.6 V lead-acid drop-in batteries, 3.2 V 100 Ah prismatic cells, electric motorcycle packs and commercial EV battery packs.
+
+PRODUCTS
+============================================================
+
+## Wall-Mounted LiFePO4 Battery — 51.2V 100Ah
+URL: https://oliter-energy.github.io/products/wall-mounted-51-2v-100ah/
+Category: Residential Energy Storage: Wall-Mounted and Stackable LiFePO4 Batteries
+Last updated: 2026-12-21
+
+Summary: The Oliter wall-mounted LiFePO4 battery is a 51.2 V 100 Ah unit storing 5.12 kWh in an IP55 enclosure for outdoor or utility-room installation. A 0.5C maximum charge rate and 1.0C maximum discharge rate suit daily solar self-consumption and backup loads. Square aluminium-cased 3.2 V cells and intelligent system control support long service life.
+
+Specifications:
+- Battery Type: LiFePO4 (lithium-ion), 16S LiFePO4
+- Model Reference: 51.2V 100Ah
+- Nominal Voltage: 51.2 V
+- Rated Capacity: 100 Ah
+- Rated Energy: 5,120 Wh (5.12 kWh)
+- Charge Cut-off Voltage: 56.8 V
+- Discharge Cut-off Voltage: 44.8 V
+- Max. Charge / Discharge Rate: 0.5C (50 A) / 1.0C (100 A)
+- Internal Resistance: 30 ± 0.05 mΩ
+- Enclosure Protection: IP55, suitable for outdoor placement
+- Dimensions (W × D × H): 675 × 475 × 186 mm
+- Weight: 53 ± 0.20 kg
+- Cell Construction: 3.2 V 100 Ah square aluminium-cased cells
+
+Highlights:
+- IP55 waterproof enclosure rated for outdoor placement
+- 3.2 V 100 Ah square aluminium-cased LiFePO4 cells
+- Intelligent system control with 0.5C charge and 1.0C discharge
+- Extruded enclosure design for longer service life
+- Compact 675 × 475 × 186 mm wall-mounted footprint
+
+Applications:
+- Household solar self-consumption and backup
+- Off-grid cabins and remote homes
+- Small commercial backup power
+- CCTV, street lighting and monitoring stations
+- Residential retrofits with limited floor space
+
+Certifications and documentation: CE / TUV certification per model; IEC 62619 test documentation on request; UN 38.3 transport documentation
+
+Comparison — Wall-mounted vs stackable vs slim stack: choosing a 5–20 kWh Oliter battery:
+Columns: Oliter wall-mounted 51.2 V | Oliter stackable 204.8 V | Oliter slim stack 153.6 V
+- Nominal voltage / energy: 51.2 V · 5.12 kWh | 204.8 V · 20.48 kWh | 153.6 V · 15.36 kWh
+- Form factor: Wall-mounted, 53 kg | Floor-standing tower, 590 × 420 × 845 mm | Slim tower, 600 × 200 × 1620 mm
+- Enclosure: IP55 | IP55 | IP55
+- Inverter class: 48 V low-voltage | High-voltage | High-voltage
+- Best for: Single-wall home backup and small loads | Whole-home solar self-consumption | Narrow walls, garages and utility rooms
+
+FAQ:
+Q: Can the wall-mounted battery be installed outdoors?
+A: The enclosure is rated IP55 and the datasheet lists it for outdoor placement. Mount it vertically on a wall that can carry the 53 kg unit, keep it out of standing water and direct flooding, avoid continuous direct sunlight where possible, and follow the installation clearances in the product manual.
+
+Q: What inverter voltage window does it need?
+A: The battery charges to a 56.8 V cut-off and discharges to 44.8 V, so the inverter or hybrid charger must be configurable for a 51.2 V LiFePO4 pack with those limits. Send your inverter model and we will confirm the compatible charge and discharge settings before order.
+
+Q: How many kWh does a 51.2 V 100 Ah battery store?
+A: A 51.2 V 100 Ah battery stores 5.12 kWh, because 51.2 V × 100 Ah = 5,120 Wh. The Oliter wall-mounted model delivers that capacity from sixteen 3.2 V 100 Ah cells in series, with a 56.8 V charge cut-off and a 44.8 V discharge cut-off that match common 48 V inverters.
+
+## Stackable High-Voltage LiFePO4 Battery — 204.8V 100Ah
+URL: https://oliter-energy.github.io/products/stackable-204-8v-100ah/
+Category: Residential Energy Storage: Wall-Mounted and Stackable LiFePO4 Batteries
+Last updated: 2026-12-21
+
+Summary: The Oliter stackable LiFePO4 battery is a 204.8 V 100 Ah high-voltage tower that stores 20.48 kWh in a floor-standing 64S1P assembly. Its 179.2 V to 227.2 V operating range, 50 A charge current and 100 A discharge current suit high-voltage residential inverters. IP55 protection, wiring-free stacking and app-based data management simplify installation.
+
+Specifications:
+- Configuration: 64S1P
+- Rated Capacity: 100 Ah
+- Nominal Voltage: DC 204.8 V
+- Operating Voltage Range: 179.2 V to 227.2 V
+- Rated Energy: 20.48 kWh
+- Max. Charge Current: 50 A
+- Max. Discharge Current: 100 A
+- IP Rating: IP55
+- Discharge Temperature: -20 °C to +45 °C
+- Charge Temperature: 0 °C to +45 °C
+- Dimensions (W × D × H): 590 × 420 × 845 mm
+- Cell Construction: 3.2 V 100 Ah square aluminium-cased cells
+
+Highlights:
+- IP55 waterproof enclosure for outdoor placement
+- 64S1P high-voltage architecture with 50 A charge and 100 A discharge
+- Stacked installation without inter-module wiring
+- 3.2 V 100 Ah square aluminium-cased cells
+- Friendly man-machine interface, user app and data management
+- Extruded module design for longer service life
+
+Applications:
+- Residential solar self-consumption
+- Home backup power and outage ride-through
+- Off-grid houses and cabins
+- Small commercial and farm storage
+- Retrofits requiring a high-voltage DC bus
+
+Certifications and documentation: CE / TUV certification per model; IEC 62619 test documentation on request; UN 38.3 transport documentation
+
+Comparison — Stackable vs slim stack vs high-voltage rack: three Oliter high-voltage options:
+Columns: Oliter stackable 204.8 V | Oliter slim stack 153.6 V | Oliter HV rack 204.8 V
+- Energy / configuration: 20.48 kWh · 64S1P | 15.36 kWh · 48S1P | 20.48 kWh · 64S1P
+- Enclosure: Floor tower, IP55 | Slim floor tower, IP55 | 19-inch cabinet, IP20
+- Dimensions (W × D × H): 590 × 420 × 845 mm | 600 × 200 × 1620 mm | 600 × 600 × 1100 mm
+- Operating range: 179.2–227.2 V | 134.4–170.4 V | 179.2–227.2 V
+- Typical setting: Residential solar and backup | Space-constrained homes | Data centres, UPS and equipment rooms
+
+FAQ:
+Q: How is the 204.8 V stack assembled?
+A: The battery is delivered as a modular stack and the modules connect through the stacking interface rather than loose inter-module cabling. Final DC output is 204.8 V nominal, so it must be paired with a high-voltage inverter that accepts a 179.2 V to 227.2 V battery window.
+
+Q: Can I start with a smaller stack and expand later?
+A: The stack is configured as a complete 204.8 V system rather than a single expandable module. If your daily load is below 20.48 kWh, compare the 15.36 kWh slim stack or the 5.12 kWh wall-mounted battery; send the load profile and we will confirm the better match.
+
+Q: Is 20 kWh enough to run a house?
+A: For many homes it covers evening loads and outage ride-through. A 20.48 kWh tower is a sensible size for a three- to four-bedroom home without electric heating; if you heat with electricity or charge an EV overnight, plan for 30 kWh or more. Size from twelve months of consumption data rather than a rule of thumb.
+
+## Slim Stackable High-Voltage LiFePO4 Battery — 153.6V 100Ah
+URL: https://oliter-energy.github.io/products/slim-stackable-153-6v-100ah/
+Category: Residential Energy Storage: Wall-Mounted and Stackable LiFePO4 Batteries
+Last updated: 2026-12-21
+
+Summary: The Oliter slim stackable LiFePO4 battery is a 153.6 V 100 Ah high-voltage system storing 15.36 kWh in an ultra-thin 200 mm deep enclosure. A 48S1P configuration covers 134.4 V to 170.4 V with 50 A charge and 100 A discharge current. IP55 protection and stack-and-connect installation suit space-constrained walls.
+
+Specifications:
+- Configuration: 48S1P
+- Rated Capacity: 100 Ah
+- Nominal Voltage: DC 153.6 V
+- Operating Voltage Range: 134.4 V to 170.4 V
+- Rated Energy: 15.36 kWh
+- Max. Charge Current: 50 A
+- Max. Discharge Current: 100 A
+- IP Rating: IP55
+- Discharge Temperature: -20 °C to +45 °C
+- Charge Temperature: 0 °C to +45 °C
+- Dimensions (W × D × H): 600 × 200 × 1620 mm
+- Cell Construction: 3.2 V 100 Ah square aluminium-cased cells
+
+Highlights:
+- Ultra-thin 200 mm deep wall design saves installation space
+- 153.6 V, 15.36 kWh high-voltage stack for residential inverters
+- IP55 enclosure suitable for outdoor placement
+- Stacked installation without complicated inter-module wiring
+- Friendly man-machine interface, user app and data management
+- 3.2 V 100 Ah square aluminium-cased cells
+
+Applications:
+- Space-constrained residential solar storage
+- Home backup power
+- Garage and utility-room installations
+- Off-grid and weak-grid homes
+- Small shop or office backup
+
+Certifications and documentation: CE / TUV certification per model; IEC 62619 test documentation on request; UN 38.3 transport documentation
+
+Comparison — Slim stack vs standard stack vs wall-mounted: picking by wall space and load:
+Columns: Oliter slim stack 153.6 V | Oliter stackable 204.8 V | Oliter wall-mounted 51.2 V
+- Nominal voltage / energy: 153.6 V · 15.36 kWh | 204.8 V · 20.48 kWh | 51.2 V · 5.12 kWh
+- Footprint: 600 × 200 × 1620 mm (200 mm deep) | 590 × 420 × 845 mm (420 mm deep) | Wall-mounted, 53 kg
+- Enclosure: IP55 | IP55 | IP55
+- Inverter class: High-voltage | High-voltage | 48 V low-voltage
+- Best for: Narrow walls and hallways | Whole-home storage | Single-room or small backup loads
+
+FAQ:
+Q: What is the difference between the slim stack and the standard stack?
+A: The slim stack is 153.6 V and 15.36 kWh in a 600 × 200 × 1620 mm tower, about 200 mm deep, while the standard stack is 204.8 V and 20.48 kWh in a 590 × 420 × 845 mm tower. Choose the slim model where wall space is tight and 15.36 kWh covers the daily load; choose the standard model for higher capacity.
+
+Q: Does the slim stack need a high-voltage inverter?
+A: Yes. The battery operates between 134.4 V and 170.4 V DC, so it requires an inverter or hybrid charger with a compatible high-voltage battery input. Share your inverter model and we will confirm the voltage window and communication settings before order.
+
+Q: Where can the slim stack be installed?
+A: The 600 × 200 × 1620 mm enclosure is designed for floor-standing stack installation against a wall, for example in a garage, utility room or technical alcove. It is rated IP55 for dust and water jets. Keep the ventilation clearances listed in the installation manual and have the high-voltage DC wiring installed by a qualified electrician.
+
+## High-Voltage Rack LiFePO4 Battery — 204.8V 100Ah
+URL: https://oliter-energy.github.io/products/hv-rack-204-8v-100ah/
+Category: Commercial and Utility Battery Storage: Rack Batteries, Liquid-Cooled Cabinets to MW Containers
+Last updated: 2026-12-21
+
+Summary: The Oliter high-voltage rack battery is a 204.8 V 100 Ah LiFePO4 system built from 19-inch 3U modules, with 64S1P cells storing 20.48 kWh in a 600 × 600 × 1100 mm cabinet. Its 179.2 V to 227.2 V range supports 1,000 V DC system architectures with 50 A charge and 100 A discharge current. IP20 protection, front access and a compact footprint suit equipment rooms, data centers and commercial storage.
+
+Specifications:
+- Module Format: 19-inch standard rack modules, 3U height
+- Configuration: 64S1P
+- Rated Capacity: 100 Ah
+- Nominal Voltage: DC 204.8 V
+- Operating Voltage Range: 179.2 V to 227.2 V
+- Rated Energy: 20.48 kWh
+- Max. Charge Current: 50 A
+- Max. Discharge Current: 100 A
+- IP Rating: IP20
+- Discharge Temperature: -20 °C to +45 °C
+- Charge Temperature: 0 °C to +45 °C
+- Dimensions (W × D × H): 600 × 600 × 1100 mm
+- System Voltage Range: Up to 1000 V DC system design
+- Cell Construction: 3.2 V 100 Ah square aluminium-cased cells
+
+Highlights:
+- 19-inch standardized rack with 3U modules and front service access
+- 204.8 V nominal high-voltage string lowers DC current and cable size
+- IP20 enclosure for equipment rooms and data-center white space
+- System voltage range up to 1,000 V DC when paired with a compatible PCS
+- Extruded aluminium-cased 3.2 V 100 Ah cells for stable performance
+
+Applications:
+- Data-center UPS and battery-backed power shelves
+- Commercial solar self-consumption with high-voltage PCS
+- Peak-shaving systems for factories and cold storage
+- Telecom central offices and network equipment rooms
+- Microgrid battery banks in healthcare and campus buildings
+
+Certifications and documentation: CE / TUV certification per model; IEC 62619 test documentation on request; UN 38.3 transport documentation
+
+Comparison — HV rack vs stackable vs 51.2 V rack: three ways to build 20 kWh of storage:
+Columns: Oliter HV rack 204.8 V | Oliter stackable 204.8 V | Oliter 51.2 V rack 3U
+- Energy / configuration: 20.48 kWh · 64S1P | 20.48 kWh · 64S1P | 5.12 kWh per 3U module (×4 for 20.48 kWh)
+- Enclosure: 19-inch cabinet, IP20, 600 × 600 × 1100 mm | Floor tower, IP55, 590 × 420 × 845 mm | 3U module, 480 × 133 × 440 mm, 41 kg
+- Operating range: 179.2–227.2 V | 179.2–227.2 V | 44.8–56.8 V
+- Current: 50 A charge / 100 A discharge | 50 A charge / 100 A discharge | 0.5C (50 A) charge / 1.0C (100 A) discharge
+- Typical setting: Data centres, UPS and equipment rooms | Residential solar and backup | 48 V UPS, telecom and solar strings
+
+FAQ:
+Q: Is this battery a single module or a complete cabinet?
+A: It is supplied as a complete 204.8 V battery cabinet configuration rated 100 Ah and 20.48 kWh, built from 19-inch 3U modules. Each module uses 3.2 V 100 Ah aluminium-cased cells. The 600 × 600 × 1,100 mm cabinet is intended for an indoor equipment room with ventilation.
+
+Q: Can it connect to a 1,000 V DC PCS?
+A: The datasheet lists a system voltage range of up to 1,000 V DC. The battery's own operating window is 179.2 V to 227.2 V, so the PCS must be configurable to that window. Send the PCS model and DC input range and we will confirm compatibility and the series configuration.
+
+Q: Why choose a high-voltage rack battery instead of a 51.2 V rack?
+A: A 204.8 V rack delivers 20.48 kWh from one cabinet at 50 A charge and 100 A discharge, where four 51.2 V, 5.12 kWh modules would be needed for the same energy. Fewer parallel strings mean lower busbar current and simpler wiring, and the 179.2–227.2 V window matches 1,000 V-class PCS and UPS rectifiers. The inverter, PCS or rectifier must accept that window.
+
+## Rack-Mounted LiFePO4 Battery — 51.2V 100Ah (3U)
+URL: https://oliter-energy.github.io/products/rack-51-2v-100ah/
+Category: Commercial and Utility Battery Storage: Rack Batteries, Liquid-Cooled Cabinets to MW Containers
+Last updated: 2026-12-21
+
+Summary: The Oliter rack-mount LiFePO4 battery is a 51.2 V 100 Ah module that fits a standard 19-inch cabinet in 3U and stores 5.12 kWh. Its 56.8 V charge and 44.8 V cut-off voltages match 48 V inverters and UPS strings, while 0.5C charge and 1.0C discharge rates support backup and solar duties. Each module weighs 41 kg and measures 480 × 133 × 440 mm.
+
+Specifications:
+- Battery Type: LiFePO4 (lithium-ion)
+- Module Format: 19-inch standard rack, 3U height
+- Nominal Voltage: 51.2 V
+- Rated Capacity: 100 Ah
+- Rated Energy: 5,120 Wh (5.12 kWh)
+- Charge Cut-off Voltage: 56.8 V
+- Discharge Cut-off Voltage: 44.8 V
+- Max. Charge / Discharge Rate: 0.5C (50 A) / 1.0C (100 A)
+- Internal Resistance: 30 ± 0.05 mΩ
+- Dimensions (W × D × H): 480 × 133 × 440 mm
+- Weight: 41 ± 0.20 kg
+- Cell Construction: 3.2 V 100 Ah square aluminium-cased cells
+
+Highlights:
+- Standard 19-inch 3U enclosure for cabinets, telecom racks and UPS strings
+- 5.12 kWh per module with 0.5C charge and 1.0C discharge
+- 30 mΩ internal resistance for stable output under load
+- Front-access enclosure with 480 × 133 × 440 mm footprint
+- 3.2 V 100 Ah square aluminium-cased cells
+
+Applications:
+- 48 V UPS and telecom battery strings
+- Telecom base stations and indoor cabinets
+- Commercial backup and peak shaving
+- Rack-mounted solar storage
+- Modular battery banks for equipment rooms
+
+Certifications and documentation: CE / TUV certification per model; IEC 62619 test documentation on request; UN 38.3 transport documentation
+
+Comparison — 51.2 V rack vs HV rack vs wall-mounted: same cells, different system voltage:
+Columns: Oliter 51.2 V rack 3U | Oliter HV rack 204.8 V | Oliter wall-mounted 51.2 V
+- Energy: 5.12 kWh | 20.48 kWh | 5.12 kWh
+- Nominal voltage: 51.2 V | 204.8 V | 51.2 V
+- Format: 3U 19-inch module, 480 × 133 × 440 mm, 41 kg | 19-inch cabinet, 600 × 600 × 1100 mm | Wall-mounted, 53 kg
+- Operating window: 44.8–56.8 V | 179.2–227.2 V | 44.8–56.8 V
+- Typical use: 48 V UPS, telecom and solar strings | 1,000 V DC PCS and data centres | Single-wall solar and backup
+
+FAQ:
+Q: How many modules can be connected in parallel?
+A: Paralleling and series configuration limits depend on the inverter or UPS current limits and the BMS design. The module is rated 51.2 V and 100 Ah with a 100 A discharge current. Send the target capacity and bus voltage and we will confirm the permitted parallel string and protection requirements.
+
+Q: Can it replace a 48 V lead-acid battery string?
+A: The 51.2 V nominal voltage and 56.8 V charge limit suit many 48 V UPS and telecom systems, but the UPS float and boost settings may need adjustment for LiFePO4. Check the existing charger settings against the datasheet and confirm with Oliter before replacing a lead-acid string.
+
+Q: What is the difference between a 51.2 V rack battery and a 48 V rack battery?
+A: They are the same hardware. Sixteen LiFePO4 cells in series give 51.2 V nominal, while 48 V is the lead-acid system voltage the module replaces. A 51.2 V module charges at 56.8 V and cuts off at 44.8 V, so set the inverter or rectifier to a LiFePO4 profile instead of a 48 V lead-acid equalise stage.
+
+## FH-241 Liquid-Cooled Energy Storage Cabinet — 100 kW / 241 kWh
+URL: https://oliter-energy.github.io/products/fh-241-liquid-cooled-cabinet/
+Category: Commercial and Utility Battery Storage: Rack Batteries, Liquid-Cooled Cabinets to MW Containers
+Last updated: 2026-12-21
+
+Summary: The Oliter FH-241 is a 100 kW / 241 kWh liquid-cooled energy storage cabinet with built-in EMS, PCS and BMS. Its 672–864 V LFP battery uses 3.2 V 314 Ah cells and 51.2 V / 16.1 kWh modules, delivers 152 A rated output and supports up to eight cabinets in parallel. Liquid cooling with low-temperature heating, IP55, C4 corrosion protection and aerosol fire suppression suit ground-mounted industrial and commercial sites.
+
+Specifications:
+- Model: FH-241
+- Rated Output Power: 100 kW
+- Rated Energy Capacity: 241 kWh
+- AC Output Frequency / Voltage: 50/60 Hz; 380/400 Vac
+- Grid Type: Three-phase four-wire
+- Battery Operating Voltage: 672 V to 864 V
+- Cooling Method: Liquid cooling with low-temperature heating
+- Maximum Cycle Efficiency: 92%
+- System Communication: ETH / 4G
+- Ambient Temperature: -20 °C to +55 °C
+- Operating Altitude: ≤ 2,000 m
+- IP Rating: IP55
+- Corrosion Protection Level: C4
+- Installation: Ground mounted
+- Dimensions (W × D × H): 1554 × 1315 × 2394 mm
+- Weight: ≤ 2,600 kg
+- PCS Rated Output Current: 152 A
+- PCS Maximum Output Current: 167 A
+- PCS Maximum Parallel Units: 8
+- PCS Peak Power: 1.1× rated power (110 kW)
+- PCS Power Factor: -1 to +1
+- PCS Current Harmonics: ≤ 3%
+- PCS Operating Temperature: -20 °C to +65 °C (derating above 45 °C)
+- PCS Operating Humidity: 15% to 85%, non-condensing
+- PCS Communication: CAN, RS485, LAN
+- PCS Maximum Efficiency: ≥ 98.5%
+- Cell Type: LFP 3.2 V 314 Ah
+- Module Nominal Voltage: 51.2 V
+- Module Capacity: 16.1 kWh
+- Module Communication: CAN
+- Module Dimensions (W × D × H): 483 × 800 × 234 mm
+- Module Weight: 122 kg
+- Battery Operating Temperature: Charge 0 °C to +55 °C; discharge -20 °C to +55 °C
+- Cycle Life: ≥ 6,000 cycles at 25 ± 2 °C, 0.5C/0.5C, 70% EOL
+
+Highlights:
+- Built-in EMS, PCS and BMS with auxiliary power redundancy
+- Liquid cooling with low-temperature heating; battery stays below 38 °C at full power with under 3 °C temperature difference
+- Cycle life of at least 6,000 cycles at 0.5C/0.5C and 70% end-of-life
+- LFP cells with aerosol fire extinguishing for packs and system, 5 cm fire-proof rock wool and 1-hour fire resistance
+- Explosion-proof whole-machine design; AC-side secondary lightning protection with fault alarm and leakage-current detection
+- IP55 enclosure and C4 corrosion protection for outdoor ground-mounted installation
+- One-cluster management with cloud-edge collaboration, real-time monitoring and fault warning
+- Integrated EMS can take part in virtual power plant (VPP) and demand-response markets; up to 8 units in parallel
+
+Applications:
+- Peak shaving and valley filling to reduce electricity bills
+- Demand control and demand response
+- Surplus solar and wind storage with smoothed output
+- Microgrids and island or weak-grid supply
+- Virtual capacity expansion where distribution capacity is short
+- Standby power through outages and rationing
+- Industrial parks and commercial complexes
+
+Certifications and documentation: CE / TUV certification per model; IEC 62619 test documentation on request; UN 38.3 transport documentation
+
+Comparison — FH-241 cabinet vs containerized BESS vs HV rack: matching the format to the site:
+Columns: Oliter FH-241 cabinet | Oliter containerized BESS | Oliter HV rack 204.8 V
+- Energy / power: 241 kWh · 100 kW (PCS included) | 500 kWh–2 MWh energy-type; 250 kWh–1 MWh power-type | 20.48 kWh per cabinet with external PCS or UPS
+- Form: Ground-mounted cabinet, 1554 × 1315 × 2394 mm, ≤2,600 kg | Outdoor 20–40 ft container | 19-inch cabinet, 600 × 600 × 1100 mm
+- Cooling: Liquid cooling with low-temperature heating | Forced air | Passive / room cooling
+- Protection: IP55, C4 corrosion | Container enclosure, project-specific | IP20
+- Typical site: Commercial and industrial sites, microgrids | Utility-scale solar, wind and microgrids | Data centres and equipment rooms
+
+FAQ:
+Q: What is inside the FH-241 cabinet?
+A: The FH-241 is a factory-integrated outdoor cabinet with built-in EMS, PCS and BMS, plus auxiliary power redundancy. Its converter is rated 100 kW with three-phase four-wire 380/400 Vac output at 50/60 Hz, 152 A rated current and 167 A maximum current. The battery uses 3.2 V 314 Ah LFP cells assembled into 51.2 V / 16.1 kWh modules, and the whole cabinet is rated 241 kWh over a 672 V to 864 V operating range.
+
+Q: How does liquid cooling work and can cabinets be paralleled?
+A: The liquid-cooled temperature control system supports low-temperature heating and keeps the battery below 38 °C at full power with a temperature difference under 3 °C. Up to eight FH-241 cabinets can run in parallel, and the built-in EMS supports one-cluster management with cloud-edge collaboration, real-time monitoring and fault warning. IP55, C4 corrosion protection and ground-mounted installation suit outdoor industrial and commercial sites.
+
+Q: What can a 100 kW / 241 kWh cabinet power?
+A: One FH-241 cabinet carries about 100 kW of load for roughly two hours, allowing for conversion losses and reserve. For example, a 100 kW factory load can ride through a two-hour tariff peak, or a 60–80 kW evening load can run for 2.5 to 3 hours. Up to eight cabinets in parallel reach about 800 kW and 1.9 MWh.
+
+## Containerized Battery Energy Storage System (BESS) — 500 kWh to 2 MWh
+URL: https://oliter-energy.github.io/products/containerized-bess-mw/
+Category: Commercial and Utility Battery Storage: Rack Batteries, Liquid-Cooled Cabinets to MW Containers
+Last updated: 2026-12-21
+
+Summary: Oliter's containerized battery energy storage system (BESS) packages battery racks, power conversion, energy management and forced-air cooling into an outdoor 20 to 40 ft container. Energy-type modules span 50 kW / 500 kWh to 250 kW / 2 MWh; power-type modules span 250 kW / 250 kWh to 1 MW / 1 MWh. Three-phase output, at least 90% system efficiency and 3,000-cycle life support utility and C&I projects.
+
+Specifications:
+- Energy-type Configurations: 50 kW / 500 kWh; 100 kW / 1 MWh; 250 kW / 2 MWh
+- Power-type Configurations: 250 kW / 250 kWh; 500 kW / 500 kWh; 1 MW / 1 MWh
+- Rated Grid Voltage: 380 V / 220 V (480 V / 220 V)
+- Allowed Grid Voltage Range: 85% to 110% of rated voltage
+- Rated Grid Frequency: 50 Hz (60 Hz)
+- Allowed Frequency Range: 48.5–50.5 Hz / 59–60.5 Hz
+- Output Connection: Three-phase four-wire
+- Voltage Total Harmonic Distortion: < 3%
+- Current Total Harmonic Distortion: < 4.5%
+- Energy Conversion Efficiency: ≥ 90% (total system efficiency)
+- Cooling Method: Forced air cooling
+- Operating Temperature: -20 °C to +60 °C
+- Recommended Storage Temperature: -10 °C to +45 °C
+- Relative Humidity: < 90%, non-condensing
+- Installation: Outdoor, 20 to 40 ft container, customised
+- Cycle Life: ≥ 3,000 cycles at 70% capacity
+
+Highlights:
+- Energy-type and power-type configurations from 250 kWh to 2 MWh
+- Outdoor 20 to 40 ft container customised to the site
+- Three-phase four-wire output at 380/220 V or 480/220 V and 50/60 Hz
+- Voltage THD below 3% and current THD below 4.5%
+- Forced-air cooling for -20 °C to +60 °C operation
+- Cycle life of at least 3,000 cycles at 70% capacity
+
+Applications:
+- Utility-scale solar and wind firming
+- Commercial and industrial peak shaving
+- Microgrids and weak-grid or island sites
+- Backup power for industrial parks
+- Data-center campus energy storage
+
+Certifications and documentation: CE / TUV certification per model; IEC 62619 test documentation on request; UN 38.3 transport documentation
+
+Comparison — Containerized BESS vs FH-241 cabinet vs HV rack: scaling from 20 kWh to 2 MWh:
+Columns: Oliter containerized BESS | Oliter FH-241 cabinet | Oliter HV rack 204.8 V
+- Energy: 500 kWh–2 MWh (energy-type); 250 kWh–1 MWh (power-type) | 241 kWh per cabinet | 20.48 kWh per cabinet
+- Power: 50 kW–1 MW | 100 kW (PCS included) | External PCS or UPS
+- Form: Outdoor 20–40 ft container | Cabinet, 1554 × 1315 × 2394 mm | 19-inch cabinet, 600 × 600 × 1100 mm
+- Cooling: Forced air | Liquid cooling | Passive / room cooling
+- Typical site: Utility-scale solar, wind and microgrids | Commercial and industrial sites | Data centres and equipment rooms
+
+FAQ:
+Q: What is the difference between the energy-type and power-type configurations?
+A: Energy-type configurations pair a lower power rating with a larger energy capacity for 1 to 4-hour discharge duties such as peak shaving and solar shifting, for example 250 kW / 2 MWh. Power-type configurations pair higher power with shorter duration, such as 1 MW / 1 MWh, for high-power backup, frequency support and rapid load changes.
+
+Q: Can the container be customised for the site and grid?
+A: The datasheet specifies outdoor installation in a customised 20 to 40 ft container, with 380/220 V or 480/220 V output and 50 Hz or 60 Hz grid frequency. Send the site ambient temperature, altitude, grid voltage and required capacity so Oliter can confirm the container layout and cooling design.
+
+Q: How much energy fits in a 20 ft or 40 ft BESS container?
+A: Oliter configures containerized BESS from 500 kWh to 2 MWh for energy-type duty and from 250 kWh to 1 MWh for power-type duty in 20 to 40 ft containers. Energy-type modules (50 kW / 500 kWh up to 250 kW / 2 MWh) suit two- to four-hour shifting; power-type modules (250 kW / 250 kWh up to 1 MW / 1 MWh) suit short, high-power events such as demand spikes.
+
+## 12.8V 100Ah Lead-Acid Replacement LiFePO4 Battery
+URL: https://oliter-energy.github.io/products/drop-in-12-8v-100ah/
+Category: LiFePO4 Lead-Acid Replacement Batteries and Prismatic Cells
+Last updated: 2026-12-21
+
+Summary: The Oliter 12.8 V 100 Ah LiFePO4 drop-in replacement battery replaces a standard lead-acid block with 1,280 Wh of storage in a 330 × 171 × 214 mm case weighing 12 kg. It accepts a 1.0C charge current and delivers 1.0C discharge, with 14.2 V charge and 11.2 V cut-off limits. Typical uses include RV, solar, small UPS and golf-cart systems.
+
+Specifications:
+- Battery Type: LiFePO4 (lithium-ion)
+- Model Reference: 12.8V 100Ah
+- Nominal Voltage: 12.8 V
+- Rated Capacity: 100 Ah
+- Rated Energy: 1,280 Wh
+- Charge Cut-off Voltage: 14.2 V
+- Discharge Cut-off Voltage: 11.2 V
+- Max. Charge / Discharge Rate: 1.0C / 1.0C
+- Internal Resistance: 0.7 ± 0.05 mΩ
+- Dimensions (L × W × H): 330 × 171 × 214 mm
+- Weight: 12 ± 0.20 kg
+
+Highlights:
+- Drop-in replacement for 12 V 100 Ah lead-acid blocks
+- 1.0C charge and 1.0C discharge ratings
+- 0.7 mΩ internal resistance for lower voltage sag under load
+- 12 kg case with a standard terminal layout
+- BMS protection against over-charge, over-discharge and over-current
+
+Applications:
+- RV and camper house batteries
+- Solar and wind off-grid storage
+- Small UPS and backup power
+- Golf carts and utility vehicles
+- Marine and leisure batteries
+
+Certifications and documentation: CE / TUV certification per model; IEC 62619 test documentation on request; UN 38.3 transport documentation
+
+Comparison — 12.8 V 100 Ah vs 25.6 V 100 Ah vs 25.6 V 120 Ah: three Oliter drop-in batteries:
+Columns: Oliter 12.8 V 100 Ah | Oliter 25.6 V 100 Ah | Oliter 25.6 V 120 Ah
+- Energy: 1,280 Wh | 2,560 Wh | 3,072 Wh
+- Replaces: One 12 V lead-acid block | Two 12 V blocks in a 24 V bank | A 24 V deep-cycle bank
+- Charge / discharge rating: 1.0C / 1.0C | 1.0C / 1.0C | 100 A max charge; 100 A continuous, 200 A (≤5 s) pulse
+- Weight: 12 kg | 24 kg | 25 kg (IP65 ABS case)
+- Typical use: RV, small UPS, golf carts | RV and solar 24 V banks | Wheelchairs, mobility scooters, golf trolleys
+
+FAQ:
+Q: Can I use my existing lead-acid charger with this battery?
+A: Only if the charger has a LiFePO4 profile that limits charge voltage to 14.2 V and stops charging when the current tapers. A conventional lead-acid float or equalise charge can exceed the battery's limits. Check the charger settings first; if the charger is not configurable, use a LiFePO4-compatible charger.
+
+Q: Is it safe to mount the battery in any orientation?
+A: The battery uses a sealed case and can be mounted in the orientation allowed by the product manual and local rules. Secure it against movement, keep the terminals protected, and avoid locations where the case can be submerged or exposed to sustained heat. Follow the torque and cable sizes in the manual.
+
+Q: Is a 100 Ah LiFePO4 battery really equal to a 100 Ah lead-acid battery?
+A: Not one-for-one on usable energy. A 100 Ah lead-acid battery should only be discharged to about 50% depth of discharge, so it gives roughly 50 Ah of usable capacity, while the Oliter 12.8 V 100 Ah LiFePO4 pack delivers close to its full 100 Ah (1,280 Wh). It also weighs 12 kg, less than half a comparable 12 V AGM block.
+
+## 25.6V 120Ah Lead-Acid Replacement LiFePO4 Battery
+URL: https://oliter-energy.github.io/products/drop-in-25-6v-120ah/
+Category: LiFePO4 Lead-Acid Replacement Batteries and Prismatic Cells
+Last updated: 2026-12-21
+
+Summary: The Oliter 25.6 V 120 Ah LiFePO4 battery delivers 3,072 Wh in an IP65 ABS case as a 24 V lead-acid replacement. It is rated for 100 A continuous discharge and a 200 A pulse for under five seconds, with more than 4,500 cycles at 0.5C and 80% depth of discharge. Wheelchairs, mobility scooters, solar storage, small UPS systems and golf trolleys are typical applications.
+
+Specifications:
+- Model Reference: OLT-25.6V 120Ah
+- Nominal Voltage: 25.6 V
+- Nominal Capacity: 120 Ah
+- Energy: 3,072 Wh (3.07 kWh)
+- Internal Resistance (AC): ≤ 20 mΩ
+- Cycle Life: > 4,500 cycles at 0.5C and 80% DOD
+- Self-discharge: < 3% per month
+- Charge Voltage: 28.8 ± 0.2 V
+- Charge Mode: 0.5C to 28.8 V, then 28.8 V at decreasing current to 0.02C (CC/CV)
+- Charge Current: 100 A maximum
+- Continuous Discharge Current: 100 A
+- Max. Pulse Current: 200 A for less than 5 seconds
+- Discharge Cut-off Voltage: 20 V
+- Temperature Range: Charge 0 to +55 °C; discharge -20 to +60 °C; storage -20 to +45 °C
+- IP Class / Case: IP65, ABS plastic case
+- Dimensions: 522 × 242 × 218 mm
+- Weight / Terminal: 25 kg, M8 terminal
+
+Highlights:
+- 3.07 kWh in a 24 V lead-acid replacement footprint
+- 100 A continuous discharge and 200 A pulse for under 5 seconds
+- More than 4,500 cycles at 0.5C and 80% depth of discharge
+- IP65 ABS case for outdoor, marine and vehicle installations
+- Integrated BMS for over-charge, over-discharge, over-current and temperature protection
+
+Applications:
+- Wheelchairs and mobility scooters
+- Solar and wind energy storage
+- Backup power for small UPS systems
+- Golf trolleys and buggies
+- RV and marine house batteries
+
+Certifications and documentation: CE / TUV certification per model; IEC 62619 test documentation on request; UN 38.3 transport documentation
+
+Comparison — 25.6 V 120 Ah vs 25.6 V 100 Ah vs 12.8 V 100 Ah: matching the battery to the load:
+Columns: Oliter 25.6 V 120 Ah | Oliter 25.6 V 100 Ah | Oliter 12.8 V 100 Ah
+- Energy: 3,072 Wh | 2,560 Wh | 1,280 Wh
+- Discharge rating: 100 A continuous, 200 A (≤5 s) pulse | 1.0C (100 A) continuous | 1.0C (100 A) continuous
+- Case and weight: IP65 ABS, 25 kg | 24 kg | 12 kg
+- Typical use: Wheelchairs, mobility scooters, golf trolleys | RV and solar 24 V banks | RV, golf carts, small UPS
+
+FAQ:
+Q: What makes the 25.6 V 120 Ah model different from the 100 Ah version?
+A: The 120 Ah model stores 3,072 Wh, has a 200 A pulse rating for under five seconds and is built in an IP65 ABS case with M8 terminals. The 25.6 V 100 Ah model stores 2,560 Wh with a 1.0C charge and discharge rate. Choose the 120 Ah version for higher inrush loads such as mobility equipment or inverters with start-up surges.
+
+Q: Can the battery be charged with a standard 24 V lead-acid charger?
+A: The charger must follow a LiFePO4 profile: constant current up to 28.8 V, then constant voltage at 28.8 V until the current tapers. Many lead-acid chargers use different float or equalise voltages, so verify the settings or use a charger approved for 8S LiFePO4 batteries. The maximum charge current is 100 A.
+
+Q: What battery size does an electric wheelchair or mobility scooter need?
+A: Most 24 V mobility scooters and many powered wheelchairs use one 24 V pack or two 12 V blocks of 50–120 Ah, and hill starts draw a short surge well above the continuous rating. Look for at least 100 A continuous discharge with a 200 A pulse rating, BMS protection and a damp-resistant case. The Oliter 25.6 V 120 Ah offers 100 A continuous, a 200 A (≤5 s) pulse and an IP65 ABS case at 25 kg.
+
+## 25.6V 100Ah Lead-Acid Replacement LiFePO4 Battery
+URL: https://oliter-energy.github.io/products/drop-in-25-6v-100ah/
+Category: LiFePO4 Lead-Acid Replacement Batteries and Prismatic Cells
+Last updated: 2026-12-21
+
+Summary: The Oliter 25.6 V 100 Ah LiFePO4 battery provides 2,560 Wh in a 530 × 207 × 215 mm case weighing 24 kg as a direct 24 V lead-acid replacement. It supports 1.0C charge and 1.0C discharge with 28.4 V charge and 22.4 V cut-off limits. RV, solar, small UPS and golf-cart users can upgrade without changing system voltage.
+
+Specifications:
+- Battery Type: LiFePO4 (lithium-ion)
+- Model Reference: 25.6V 100Ah
+- Nominal Voltage: 25.6 V
+- Rated Capacity: 100 Ah
+- Rated Energy: 2,560 Wh
+- Charge Cut-off Voltage: 28.4 V
+- Discharge Cut-off Voltage: 22.4 V
+- Max. Charge / Discharge Rate: 1.0C / 1.0C
+- Internal Resistance: 0.7 ± 0.05 mΩ
+- Dimensions (L × W × H): 530 × 207 × 215 mm
+- Weight: 24 ± 0.20 kg
+
+Highlights:
+- 2,560 Wh in a 24 V lead-acid replacement case
+- 1.0C charge and 1.0C discharge ratings
+- 0.7 mΩ internal resistance for stable power delivery
+- 24 kg case with a 530 × 207 × 215 mm footprint
+- BMS protection against over-charge, over-discharge and over-current
+
+Applications:
+- RV and camper battery banks
+- Solar and wind storage
+- Small UPS backup systems
+- Golf carts and trolleys
+- Marine and off-grid leisure systems
+
+Certifications and documentation: CE / TUV certification per model; IEC 62619 test documentation on request; UN 38.3 transport documentation
+
+Comparison — 25.6 V 100 Ah vs 25.6 V 120 Ah vs 12.8 V 100 Ah: which drop-in fits:
+Columns: Oliter 25.6 V 100 Ah | Oliter 25.6 V 120 Ah | Oliter 12.8 V 100 Ah
+- Energy: 2,560 Wh | 3,072 Wh | 1,280 Wh
+- Discharge rating: 1.0C (100 A) continuous | 100 A continuous, 200 A (≤5 s) pulse | 1.0C (100 A) continuous
+- Weight: 24 kg | 25 kg (IP65 ABS case) | 12 kg
+- Typical use: RV and solar 24 V banks | Wheelchairs, mobility scooters, golf trolleys | RV, golf carts, small UPS
+
+FAQ:
+Q: Why choose the 25.6 V 100 Ah model over the 120 Ah version?
+A: The 100 Ah model is a lighter 24 kg pack for loads that stay within a 100 A continuous discharge. The 120 Ah model adds capacity, a 200 A pulse rating and an IP65 case. Choose the 100 Ah version when the case size, weight or budget matters and the peak load is modest.
+
+Q: How do I connect the battery in a 24 V system?
+A: It is a single 25.6 V pack that replaces a 24 V lead-acid block or string of the same nominal voltage. Do not series-connect it with another 25.6 V pack to make 48 V unless Oliter confirms the configuration. Check the charger's LiFePO4 profile against the 28.4 V charge and 22.4 V cut-off limits.
+
+Q: What is the difference between 24 V and 25.6 V LiFePO4 batteries?
+A: Nothing in practice: both names describe the same eight-cell LiFePO4 pack. Eight 3.2 V cells in series give 25.6 V nominal, while 24 V refers to the lead-acid system voltage the pack replaces. Charge at 28.4 V and set the discharge cut-off at 22.4 V, using a LiFePO4 charge profile rather than a 24 V lead-acid equalise stage.
+
+## 3.2V 100Ah Prismatic LiFePO4 Cell
+URL: https://oliter-energy.github.io/products/prismatic-cell-3-2v-100ah/
+Category: LiFePO4 Lead-Acid Replacement Batteries and Prismatic Cells
+Last updated: 2026-12-21
+
+Summary: The Oliter WLD50160120 is a 3.2 V 100 Ah prismatic LiFePO4 cell measuring 50 × 160 × 120 mm and weighing 1.9 kg. It offers at least 160 Wh/kg energy density, 0.3 mΩ typical internal resistance and a 4,000-cycle life at 100% state of charge. It is intended for OEM pack assembly and custom battery modules.
+
+Specifications:
+- Model Reference: WLD50160120 / 100Ah
+- Battery Type: LiFePO4 (lithium-ion)
+- Nominal Voltage: 3.2 V
+- Rated Capacity: 100 Ah
+- Energy Density: ≥ 160 Wh/kg (datasheet rating)
+- Internal Resistance: 0.3 ± 0.05 mΩ
+- Charge Cut-off Voltage: 3.65 V
+- Discharge Cut-off Voltage: 2.5 V
+- Max. Charge / Discharge Rate: 1.0C / 1.0C
+- Cycle Life: 4,000 cycles at 100% SOC (laboratory condition)
+- Dimensions: 50 × 160 × 120 mm
+- Weight: 1.9 ± 0.20 kg
+
+Highlights:
+- 4,000-cycle life at 100% state of charge under laboratory conditions
+- Energy density of at least 160 Wh/kg
+- AC internal resistance of 0.35 mΩ or less
+- Prismatic aluminium case for compact pack layouts
+- 1.0C charge and 1.0C discharge ratings
+
+Applications:
+- OEM battery pack assembly
+- Residential and commercial storage modules
+- Light electric vehicle and motorcycle packs
+- Telecom and UPS battery strings
+- Replacement cells for custom enclosures
+
+Certifications and documentation: CE / TUV certification per model; IEC 62619 test documentation on request; UN 38.3 transport documentation
+
+Comparison — One cell vs assembled packs: what WLD50160120 builds:
+Columns: Oliter WLD50160120 cell | Oliter 51.2 V rack 3U (16S1P) | Oliter 12.8 V 100 Ah drop-in (4S1P)
+- Voltage / capacity: 3.2 V · 100 Ah | 51.2 V · 100 Ah | 12.8 V · 100 Ah
+- Energy: 0.32 kWh | 5.12 kWh | 1.28 kWh
+- Cells in series: 1 | 16 | 4
+- Weight: 1.9 kg | 41 kg | 12 kg
+- Best for: OEM pack assembly and custom modules | 48 V UPS, telecom and solar strings | Lead-acid drop-in replacement
+
+FAQ:
+Q: Is the cell supplied with busbars and a BMS?
+A: This product is the bare 3.2 V 100 Ah prismatic cell for pack builders. Busbars, cell holders, BMS boards and temperature sensors are selected according to the series-parallel arrangement and enclosure. Tell us the pack configuration and we can quote the matching accessories or discuss a complete pack build.
+
+Q: What are the storage and charging limits for pack assembly?
+A: Charge to 3.65 V maximum and discharge to 2.5 V cut-off, with a maximum continuous charge and discharge rate of 1.0C. The BMS must limit cell voltage and temperature during charge and discharge. The cell is rated for 4,000 cycles at 100% state of charge under laboratory conditions; actual pack life depends on depth of discharge, temperature and C-rate.
+
+Q: How many 3.2 V 100 Ah cells are needed for a 48 V 100 Ah battery?
+A: Sixteen cells in series (16S1P). Sixteen 3.2 V cells give 51.2 V nominal and, with 100 Ah cells, 5.12 kWh — the same configuration as Oliter 51.2 V rack and wall-mounted batteries. A 12.8 V 100 Ah pack uses four cells (4S1P, 1.28 kWh) and a 25.6 V 100 Ah pack uses eight (8S1P, 2.56 kWh). Add busbars, a BMS and a compression frame.
+
+## Electric Motorcycle Battery Pack
+URL: https://oliter-energy.github.io/products/e-motorcycle-battery/
+Category: Lithium Power Battery Packs for Electric Vehicles and Machinery
+Last updated: 2026-12-21
+
+Summary: Oliter electric motorcycle battery packs cover eight models from 51.2 V 24 Ah (1.23 kWh) to 76.8 V 60 Ah (4.6 kWh), weighing 8.5 kg to 29 kg. The packs support 2C fast charging, Bluetooth app monitoring and BMS protection for over-charge, over-discharge and over-current. Built-in and swappable formats suit city mopeds, delivery fleets and high-speed motorcycles.
+
+Specifications:
+- 51.2V 24Ah: 1.23 kWh · 265 × 170 × 150 mm · 8.5 kg · city e-moped and short commuting
+- 51.2V 30Ah: 1.54 kWh · 300 × 180 × 155 mm · 10.8 kg · short delivery trips and extended range
+- 64V 30Ah: 1.92 kWh · 320 × 190 × 170 mm · 13.2 kg · standard e-motorcycle and daily delivery
+- 64V 40Ah: 2.56 kWh · 360 × 210 × 175 mm · 17 kg · long-range delivery
+- 76.8V 30Ah: 2.3 kWh · 330 × 200 × 180 mm · 15.5 kg · entry high-speed e-motorcycle
+- 76.8V 40Ah: 3.1 kWh · 360 × 220 × 190 mm · 20 kg · high-speed, long-range delivery
+- 76.8V 52Ah: 4 kWh · 450 × 230 × 200 mm · 24.5 kg · high-power high-speed and long-distance riding
+- 76.8V 60Ah: 4.6 kWh · 450 × 240 × 210 mm · 29 kg · high-performance modified motorcycles
+- Fast Charging: 2C fast charge; about 1 hour to full (per manufacturer datasheet)
+- Monitoring: Bluetooth app for state of charge, mileage and battery health status
+- Protection: BMS over-charge, over-discharge, over-current and temperature protection
+- Pack Formats: Built-in or swappable pack options
+
+Highlights:
+- Eight models from 51.2 V 24 Ah to 76.8 V 60 Ah
+- 2C fast charging, about one hour to full per the datasheet
+- Bluetooth app for state of charge, mileage and battery health
+- BMS protection against over-charge, over-discharge, over-current and temperature faults
+- Built-in and swappable pack formats for delivery and fleet use
+- Water- and dust-resistant construction
+
+Applications:
+- City e-mopeds and commuting
+- Food delivery and courier fleets
+- Long-distance commuting
+- High-speed electric motorcycles
+- Battery-swapping fleet operations
+
+Certifications and documentation: UN 38.3 transport documentation; CE / TUV certification per model; IEC 62133 test documentation on request
+
+Comparison — Oliter electric motorcycle packs: entry, delivery and high-speed models:
+Columns: 51.2 V 24 Ah (entry) | 64 V 40 Ah (delivery) | 76.8 V 60 Ah (high-speed)
+- Energy: 1.23 kWh | 2.56 kWh | 4.6 kWh
+- Dimensions (L × W × H): 265 × 170 × 150 mm | 360 × 210 × 175 mm | 450 × 240 × 210 mm
+- Weight: 8.5 kg | 17 kg | 29 kg
+- Typical use: City e-moped, short commuting | Long-range delivery | High-performance modified motorcycles
+- Format: Built-in or swappable | Built-in or swappable | Built-in or swappable
+
+FAQ:
+Q: How do I choose the right voltage and capacity for my scooter?
+A: Match the pack voltage to the controller and motor rating first: 51.2 V for city e-mopeds, 64 V for standard e-motorcycles and 76.8 V for high-speed models. Then choose capacity from daily range and charging time. The specifications table lists dimensions and weight for each pack so you can confirm the battery bay.
+
+Q: What does the 2C fast charge rating mean in practice?
+A: At 2C the pack charges in about one hour when paired with a compatible charger and adequate cell cooling, according to the manufacturer's datasheet. Fast charging should stay within the BMS temperature limits, and daily charging at a lower rate generally supports longer service life. Use only chargers approved for the pack voltage and chemistry.
+
+Q: How far can a 76.8 V 60 Ah battery pack go?
+A: Range depends on speed, rider weight and terrain. As a planning guide, a 4.6 kWh pack (76.8 V × 60 Ah) typically covers roughly 60–90 km in mixed city riding at 45–60 km/h, and less at sustained high speed. A 51.2 V 24 Ah (1.23 kWh) pack suits short commutes of about 20–30 km. Ask for Wh/km at your target speed and keep a 20% reserve.
+
+## EV Battery Pack for Commercial Vehicles — C and H Series
+URL: https://oliter-energy.github.io/products/standard-battery-pack/
+Category: Lithium Power Battery Packs for Electric Vehicles and Machinery
+Last updated: 2026-12-21
+
+Summary: Oliter's EV battery packs for commercial vehicles come in C-series and H-series enclosures with eight models from 31.64 kWh to 70.66 kWh. Voltages run from 115.2 V to 307.2 V and capacities from 206 Ah to 304 Ah, with energy density of 140.2 to 159.5 Wh/kg. Liquid-cooling, air-cooling, remote monitoring and dynamic capacity expansion options are available.
+
+Specifications:
+- C-series Enclosure: 1,060 × 630 × 240 mm
+- H-series Enclosure: 2,120 × 636 × 240 mm
+- OLT-206C: 1P48S · 153.6 V · 206 Ah · 31.6416 kWh · 220 kg · 143.8 Wh/kg
+- OLT-230C: 1P48S · 153.6 V · 230 Ah · 35.328 kWh · 224 kg · 157.7 Wh/kg
+- OLT-280C: 1P36S · 115.2 V · 280 Ah · 32.256 kWh · 230 kg · 140.2 Wh/kg
+- OLT-304C: 1P36S · 115.2 V · 304 Ah · 35.0208 kWh · 222 kg · 157.8 Wh/kg
+- OLT-206H: 1P96S · 307.2 V · 206 Ah · 63.2832 kWh · 450 kg · 140.6 Wh/kg
+- OLT-230H: 1P96S · 307.2 V · 230 Ah · 70.656 kWh · 460 kg · 153.6 Wh/kg
+- OLT-280H: 1P72S · 230.4 V · 280 Ah · 64.512 kWh · 452 kg · 142.7 Wh/kg
+- OLT-304H: 1P72S · 230.4 V · 304 Ah · 70.0416 kWh · 439 kg · 159.5 Wh/kg
+- Thermal Options: Liquid cooling/heating or air cooling; balanced system option
+- Monitoring and Expansion: Big-data backend, battery data FOTA, remote monitoring and dynamic capacity expansion
+- Vehicle Integration: BMS communicates with the vehicle VCU for whole-vehicle control and safety protection
+
+Highlights:
+- C-series and H-series enclosures with eight standard models
+- Capacity range of 31.64 kWh to 70.66 kWh and 115.2 V to 307.2 V
+- Energy density from 140.2 to 159.5 Wh/kg across the range
+- Liquid-cooling/heating or air-cooling options
+- BMS communication with the vehicle VCU for whole-vehicle control
+- Remote monitoring, battery data FOTA and dynamic capacity expansion options
+
+Applications:
+- City buses and coaches
+- Heavy-duty trucks and logistics vehicles
+- Construction machinery and mobile equipment
+- Port, mining and industrial vehicles
+- Fleet electrification projects
+
+Certifications and documentation: UN 38.3 transport documentation; CE / TUV certification per model; IEC 62619 test documentation on request
+
+Comparison — Oliter C series vs H series: enclosure, voltage and energy:
+Columns: C series — OLT-230C | H series — OLT-230H | H series — OLT-304H
+- Configuration: 1P48S · 153.6 V · 230 Ah | 1P96S · 307.2 V · 230 Ah | 1P72S · 230.4 V · 304 Ah
+- Energy: 35.3 kWh | 70.7 kWh | 70.0 kWh
+- Enclosure (L × W × H): 1,060 × 630 × 240 mm | 2,120 × 636 × 240 mm | 2,120 × 636 × 240 mm
+- Weight / energy density: 224 kg · 157.7 Wh/kg | 460 kg · 153.6 Wh/kg | 439 kg · 159.5 Wh/kg
+- Typical use: Light commercial vehicles, smaller machinery bays | City buses, coaches and heavy trucks | Heavy trucks and long-range fleets
+
+FAQ:
+Q: Which series should I choose, C or H?
+A: The C-series uses a 1,060 × 630 × 240 mm enclosure with 115.2 V or 153.6 V strings and 31.6 to 35.3 kWh. The H-series uses a longer 2,120 × 636 × 240 mm enclosure with 230.4 V or 307.2 V strings and 63.3 to 70.7 kWh. Choose the series that fits the vehicle bay and the inverter or motor voltage window.
+
+Q: What cooling and monitoring options are available?
+A: The standard pack range offers liquid-cooling/heating or air-cooling options, a balanced system option, big-data backend, battery data FOTA, remote monitoring and dynamic capacity expansion. The BMS communicates with the vehicle VCU. Confirm the exact option set for your duty cycle and vehicle platform with our engineers.
+
+Q: What is the difference between the C series and H series packs?
+A: Enclosure format and voltage. C-series packs use a 1,060 × 630 × 240 mm enclosure with 36S or 48S configurations (115.2 V or 153.6 V), 31.6–35.3 kWh and 220–230 kg. H-series packs use a longer 2,120 × 636 × 240 mm enclosure with 72S or 96S configurations (230.4 V or 307.2 V), 63.3–70.7 kWh and 439–460 kg, suiting buses, heavy trucks and higher-voltage drivetrains.
+
+GUIDES
+============================================================
+
+## How to Size a Battery Storage System: A Six-Step Guide
+URL: https://oliter-energy.github.io/guides/how-to-size-a-battery-storage-system/
+Summary: Sizing a battery storage system starts with the load, not the product catalog. This guide explains how to estimate daily shiftable energy, backup runtime, peak power and usable capacity, then apply depth-of-discharge, temperature and ageing margins. It includes worked examples for a home, a telecom site and a commercial building, plus the data to include in an RFQ.
+
+## Lead-Acid vs LiFePO4 Batteries: A Practical Comparison for Buyers
+URL: https://oliter-energy.github.io/guides/lead-acid-vs-lifepo4-batteries/
+Summary: Lead-acid and LiFePO4 batteries differ in far more than price. This guide compares usable capacity, cycle life, weight, charging behaviour, maintenance and total cost of ownership, and explains when a drop-in LiFePO4 replacement makes sense for solar, telecom, UPS and marine applications.
+
+## Battery Storage for Data Centers: UPS, Rack and Room Planning
+URL: https://oliter-energy.github.io/guides/battery-storage-for-data-centers/
+Summary: Data center UPS batteries must carry the full load the instant grid power fails, then hand over cleanly to generators. This guide covers VRLA versus LiFePO4 choices for UPS, the 51.2 V and 204.8 V rack formats, room and cabinet planning, monitoring, and the questions to settle before specifying a replacement bank.
+
+## Solar Storage System Design Checklist: From Site Survey to Commissioning
+URL: https://oliter-energy.github.io/guides/solar-storage-system-design-checklist/
+Summary: A solar-plus-storage system only performs as designed when the PV array, inverter, battery and loads are planned together. This checklist walks through the site survey, array and inverter sizing, battery voltage matching, protection and earthing, commissioning tests and the documentation to hand over, with notes on Oliter's 51.2 V to 204.8 V battery range.
+
+## IEC 62619 and UN 38.3: What Battery Certifications Mean for Buyers
+URL: https://oliter-energy.github.io/guides/iec-62619-un383-battery-certifications/
+Summary: IEC 62619 and UN 38.3 are the two documents buyers and freight forwarders ask for most often, yet they answer different questions. This guide explains what each standard tests, who relies on the report, and how to check that a certificate covers the exact battery model, cell and configuration you are ordering.
+
+SOLUTIONS
+============================================================
+
+## Battery Storage for Data Centers and UPS Backup
+URL: https://oliter-energy.github.io/solutions/data-center-power/
+Summary: Data centers need battery strings that carry critical IT load through grid disturbances and bridge the gap until generators start. Oliter supplies 51.2 V 3U rack batteries, 204.8 V rack cabinets and containerized BESS for UPS backup, peak shaving and renewable integration. Engineers match each battery to the UPS DC bus, runtime and site conditions, then document safety and transport compliance.
+
+## Battery Backup for Telecom Base Stations and Remote Sites
+URL: https://oliter-energy.github.io/solutions/telecom-site-power/
+Summary: Telecom base stations need compact, long-life batteries that tolerate heat, wide temperature swings and frequent partial discharge. Oliter supplies 51.2 V 3U rack batteries, 51.2 V wall-mounted batteries and LiFePO4 drop-in packs for 48 V DC cabinets, solar-powered sites and remote micro-base stations. For off-grid sites, containerized storage with solar can replace or reduce diesel runtime.
+
+## Solar-Plus-Storage Microgrids for Commercial and Industrial Sites
+URL: https://oliter-energy.github.io/solutions/solar-storage-microgrids/
+Summary: Solar-plus-storage microgrids shift daytime PV output into evening peaks, hold critical loads through outages and reduce diesel use at weak-grid sites. Oliter combines stackable batteries, 204.8 V rack cabinets and 500 kWh to 2 MWh containerized BESS with BMS and EMS integration. Projects range from rooftop solar self-consumption to off-grid microgrids in Africa, the Middle East and remote islands.
+
+COMPLIANCE
+============================================================
+
+## ISO 9001 and ISO 14001 Management Systems
+URL: https://oliter-energy.github.io/compliance/iso-9001-iso-14001/
+Certificate: ISO 9001 Quality Management System and ISO 14001 Environmental Management System Copy on request · Issued by Accredited certification body · Valid As stated on certificate to As stated on certificate
+Summary: Oliter operates quality and environmental management systems aligned with ISO 9001 and ISO 14001 across its Gaoyou production base. The systems cover incoming inspection, cell grading, pack assembly, electrical testing, non-conforming product control and final release. Certificate copies, issuing bodies and current validity dates are supplied on request for vendor qualification and tender submissions.
+
+## IEC 62619 Battery Safety Testing
+URL: https://oliter-energy.github.io/compliance/iec-62619-battery-safety/
+Certificate: IEC 62619 Battery Safety Test Documentation Report number on request · Issued by Accredited third-party test laboratory · Valid As stated on test report to As stated on test report
+Summary: IEC 62619 is the product safety standard for lithium cells and batteries used in industrial and stationary applications. Oliter provides IEC 62619 test documentation for its LiFePO4 storage batteries, covering over-charge, short circuit, impact, thermal abuse and BMS protection functions. Report numbers, issuing laboratories, scope and dates are supplied on request for the exact models ordered.
+
+## UN 38.3 Lithium Battery Transport Testing
+URL: https://oliter-energy.github.io/compliance/un-38-3-transport-testing/
+Certificate: UN 38.3 Lithium Battery Transport Test Summary Test summary number on request · Issued by Accredited third-party test laboratory · Valid As stated on test summary to As stated on test summary
+Summary: UN 38.3 is the transport test requirement for lithium batteries shipped by air, sea, rail or road. Oliter provides UN 38.3 test summaries for its lithium battery models and prepares the packing, marking and documentation needed for Class 9 shipment. Test summary numbers and issuing laboratories are supplied on request for the exact models ordered.
+
+## CE, TUV and UL International Certifications
+URL: https://oliter-energy.github.io/compliance/ce-tuv-ul-certifications/
+Certificate: CE, TUV and UL International Product Certifications Model-specific — copies on request · Issued by TÜV, EU notified bodies and UL-recognised certification bodies · Valid As stated on certificate to As stated on certificate
+Summary: Oliter states that its products have obtained TUV, CE, IEC and UL certifications where applicable. These marks support market access in Europe, North America and other regions, but they apply to specific models and configurations. Certificate numbers, issuing bodies, validity dates and the models covered are confirmed with the quotation so buyers can verify the exact product.

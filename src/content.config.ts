@@ -58,7 +58,8 @@ const products = defineCollection({
 });
 
 const solutions = defineCollection({
-  loader: glob({ pattern: '*.md', base: './src/content/solutions' }),
+  // Root files are English; translated copies live in language folders (e.g. solutions/zh/*.md).
+  loader: glob({ pattern: '**/*.md', base: './src/content/solutions' }),
   schema: z.object({
     title: z.string(),
     summary: z.string(),

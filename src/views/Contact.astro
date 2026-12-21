@@ -1,0 +1,591 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import AnswerBox from '@/components/AnswerBox.astro';
+import { getProducts } from '@/lib/content';
+import { absUrl } from '@/lib/seo';
+import { fill } from '@/lib/ui';
+import { localeFromPath, getSite, getUi, getCopy, localePath, localeDef } from '@/lib/i18n';
+
+const locale = localeFromPath(Astro.url.pathname);
+const site = getSite(locale);
+const ui = getUi(locale);
+const copy = getCopy(locale).contactPage;
+const lp = (href: string) => localePath(href, locale);
+const lang = localeDef(locale).htmlLang;
+
+const products = await getProducts(locale);
+const forms = site.forms;
+const turnstileSiteKey = forms.turnstileSiteKey;
+const trackingEnabled = (site as any).tracking?.enabled === true;
+const telHref = 'tel:' + site.contact.phone.replace(/[^+\d]/g, '');
+
+const c = ui.contact;
+const title = copy.title;
+const description = copy.metaDescription;
+const breadcrumbs = [
+  { name: ui.nav.home, href: lp('/') },
+  { name: c.breadcrumb, href: lp('/contact/') },
+];
+const answerText = copy.answer;
+
+const inputCls =
+  'w-full rounded-lg border border-slate-300 bg-white px-3.5 py-2.5 text-sm text-slate-800 placeholder:text-slate-400 focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/25';
+const labelCls = 'mb-1.5 block text-sm font-semibold text-brand-dark';
+
+const nextSteps = copy.nextSteps;
+
+const formMessages = {
+  emailRequired: c.messages.emailRequired,
+  emailInvalid: c.messages.emailInvalid,
+  notConfigured: c.messages.notConfigured,
+  sending: c.messages.sending,
+  success: c.messages.success,
+  failed: c.messages.failed
+};
+
+const fallbackBody = fill(c.fallbackBody, { email: site.contact.email });
+const directWrite = fill(c.fallbackDirectWrite, { email: site.contact.email });
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  canonicalPath="/contact/"
+  breadcrumbs={breadcrumbs}
+  jsonLd={[
+    {
+      '@context': 'https://schema.org',
+      '@type': 'ContactPage',
+      name: title,
+      description,
+      inLanguage: lang,
+      url: absUrl(lp('/contact/')),
+      mainEntity: { '@id': `${site.siteUrl.replace(/\/+$/, '')}/#organization` },
+    },
+  ]}
+>
+  <Breadcrumbs items={breadcrumbs} />
+
+  <section class="border-b border-slate-100 bg-slate-50">
+    <div class="wrap py-12 lg:py-16">
+      <p class="eyebrow">{copy.eyebrow}</p>
+      <h1 class="mt-3 max-w-3xl text-3xl font-bold leading-tight sm:text-4xl lg:text-[2.7rem]">
+        {copy.h1}
+      </h1>
+      <p class="mt-4 max-w-2xl text-lg leading-relaxed text-slate-600">
+        {copy.lead} {site.contact.responseTime}.
+      </p>
+      <div class="mt-7 max-w-3xl">
+        <AnswerBox label={ui.common.quickAnswer} text={answerText} />
+      </div>
+    </div>
+  </section>
+
+  <section class="py-14 lg:py-18">
+    <div class="wrap grid gap-10 lg:grid-cols-12">
+      <!-- Form -->
+      <div class="lg:col-span-7">
+        <div id="rfq" class="card scroll-mt-28 p-6 sm:p-8">
+          <h2 class="text-2xl font-bold">{c.formHeading}</h2>
+          <p class="mt-2 text-sm leading-relaxed text-slate-600">
+            {c.formIntro}
+          </p>
+
+          <form
+            id="rfq-form"
+            class="mt-6"
+            novalidate
+            data-provider={forms.provider}
+            data-endpoint={forms.endpoint}
+            data-relay-endpoint={forms.relayEndpoint ?? ''}
+            data-email={site.contact.email}
+            data-brand={site.brand}
+            data-messages={JSON.stringify(formMessages)}
+            aria-describedby="rfq-status"
+          >
+            {forms.provider === 'formspree' && <input type="hidden" name="_subject" value={`${site.brand} website enquiry (${lang})`} />}
+            <input type="hidden" name="source" value={forms.sourceLabel ?? 'website-rfq'} />
+            <input type="hidden" name="locale" value={lang} />
+            <input type="hidden" name="page_language" value={lang} />
+            {
+              trackingEnabled && (
+                <>
+                  <input type="hidden" name="tracking_email" id="rfq-tracking-email" value="" />
+                  <input type="hidden" name="tracking_campaign" id="rfq-tracking-campaign" value="" />
+                </>
+              )
+            }
+
+            <div class="grid gap-5 sm:grid-cols-2">
+              <div>
+                <label for="rfq-name" class={labelCls}>{c.labels.name}</label>
+                <input id="rfq-name" name="name" type="text" autocomplete="name" placeholder={c.placeholders.name} class={inputCls} />
+              </div>
+              <div>
+                <label for="rfq-company" class={labelCls}>{c.labels.company}</label>
+                <input id="rfq-company" name="company" type="text" autocomplete="organization" placeholder={c.placeholders.company} class={inputCls} />
+              </div>
+              <div>
+                <label for="rfq-email" class={labelCls}>{c.labels.email} <span class="text-accent-warm">*</span></label>
+                <input id="rfq-email" name="email" type="email" required autocomplete="email" placeholder={c.placeholders.email} class={inputCls} aria-describedby="rfq-email-error" />
+                <p id="rfq-email-error" class="mt-1 hidden text-xs font-medium text-red-600" role="alert"></p>
+              </div>
+              <div>
+                <label for="rfq-phone" class={labelCls}>{c.labels.phone}</label>
+                <input id="rfq-phone" name="phone" type="tel" autocomplete="tel" placeholder={c.placeholders.phone} class={inputCls} />
+              </div>
+              <div>
+                <label for="rfq-country" class={labelCls}>{c.labels.country}</label>
+                <input id="rfq-country" name="country" type="text" autocomplete="country-name" placeholder={c.placeholders.country} class={inputCls} />
+              </div>
+              <div>
+                <label for="rfq-intent" class={labelCls}>{c.labels.intent} <span class="text-accent-warm">*</span></label>
+                <select id="rfq-intent" name="inquiry_type" required class={inputCls}>
+                  {c.intents.map((intent) => (
+                    <option value={intent.value}>{intent.label}</option>
+                  ))}
+                </select>
+              </div>
+              <div>
+                <label for="rfq-product" class={labelCls}>{c.labels.product}</label>
+                <select id="rfq-product" name="product" class={inputCls}>
+                  <option value="">{c.placeholders.productEmpty}</option>
+                  {products.map((p) => (
+                    <option value={p.data.slug} data-category={p.data.category}>
+                      {p.data.title}
+                    </option>
+                  ))}
+                </select>
+              </div>
+              <div>
+                <label for="rfq-quantity" class={labelCls}>{c.labels.quantity}</label>
+                <input id="rfq-quantity" name="quantity" type="text" placeholder={c.placeholders.quantity} class={inputCls} />
+              </div>
+              <div>
+                <label for="rfq-referral" class={labelCls}>{c.labels.source}</label>
+                <select id="rfq-referral" name="referral_source" class={inputCls}>
+                  {c.sourceOptions.map((option) => (
+                    <option value={option.value}>{option.label}</option>
+                  ))}
+                </select>
+              </div>
+              <div class="sm:col-span-2">
+                <label for="rfq-message" class={labelCls}>{c.labels.message} <span class="font-normal text-slate-400">{c.labels.messageOptional}</span></label>
+                <textarea
+                  id="rfq-message"
+                  name="message"
+                  rows="6"
+                  placeholder={c.placeholders.message}
+                  class={inputCls}
+                ></textarea>
+              </div>
+            </div>
+
+            <!-- Honeypot: hidden from users and assistive technology, filled only by spam bots -->
+            <div class="sr-only" aria-hidden="true">
+              <label for="rfq-website">{c.honeypotLabel}</label>
+              <input id="rfq-website" name="website" type="text" tabindex="-1" autocomplete="off" />
+            </div>
+
+            {turnstileSiteKey && (
+              <>
+                <script is:inline src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+                <div class="cf-turnstile mt-5" data-sitekey={turnstileSiteKey}></div>
+              </>
+            )}
+
+            <div class="mt-6 flex items-start gap-3">
+              <input
+                id="rfq-consent"
+                name="consent"
+                type="checkbox"
+                checked
+                class="mt-1 h-4 w-4 shrink-0 rounded border-slate-300 accent-[var(--accent)]"
+              />
+              <label for="rfq-consent" class="text-sm leading-relaxed text-slate-600">
+                {fill(c.consent, { brand: site.brand })}
+              </label>
+            </div>
+
+            <div class="mt-7 flex flex-col gap-4 sm:flex-row sm:items-center">
+              <button type="submit" class="btn btn-primary px-6">{c.submitLabel}</button>
+              <p class="text-xs leading-relaxed text-slate-500">
+                {c.preferEmail} <a href={`mailto:${site.contact.email}`} class="font-semibold text-accent hover:text-brand">{site.contact.email}</a>
+              </p>
+            </div>
+
+            <p id="rfq-status" role="status" aria-live="polite" class="mt-4 min-h-5 text-sm font-medium text-brand"></p>
+          </form>
+
+          <!-- Email fallback: shown when online delivery is unavailable or fails -->
+          <div id="rfq-fallback" hidden class="mt-6 rounded-xl border border-accent/30 bg-accent/5 p-5">
+            <p class="text-sm font-semibold text-brand-dark">{c.fallbackTitle}</p>
+            <p class="mt-1.5 text-sm leading-relaxed text-slate-600">
+              {fallbackBody}
+            </p>
+            <pre id="rfq-preview" class="mt-4 max-h-56 overflow-auto whitespace-pre-wrap rounded-lg border border-slate-200 bg-white p-4 text-xs leading-relaxed text-slate-600"></pre>
+            <div class="mt-4 flex flex-col gap-3 sm:flex-row">
+              <a id="rfq-mailto" href={`mailto:${site.contact.email}`} class="btn btn-primary">{c.fallbackOpenLabel}</a>
+              <button
+                id="rfq-copy"
+                type="button"
+                class="btn btn-outline"
+                data-copied={c.fallbackCopiedLabel}
+                data-copy-failed={c.fallbackCopyFailedLabel}
+              >
+                {c.fallbackCopyLabel}
+              </button>
+            </div>
+            <p class="mt-3 text-xs text-slate-500">
+              {directWrite}
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact info -->
+      <aside class="space-y-6 lg:col-span-5">
+        <div class="card p-6 sm:p-7">
+          <h2 class="text-xl font-bold">{c.detailsHeading}</h2>
+          <dl class="mt-5 space-y-4 text-[0.95rem] leading-relaxed">
+            <div class="flex gap-4">
+              <dt class="w-24 shrink-0 text-xs font-bold uppercase tracking-wider text-slate-400">{c.detailsTags.email}</dt>
+              <dd>
+                <a href={`mailto:${site.contact.email}`} class="font-semibold text-brand-dark hover:text-accent">{site.contact.email}</a>
+                <span class="mt-0.5 block text-xs text-slate-500">{c.detailsEmailNote}</span>
+              </dd>
+            </div>
+            <div class="flex gap-4">
+              <dt class="w-24 shrink-0 text-xs font-bold uppercase tracking-wider text-slate-400">{c.detailsTags.phone}</dt>
+              <dd>
+                <a href={telHref} class="font-semibold text-brand-dark hover:text-accent">{site.contact.phone}</a>
+                <span class="mt-0.5 block text-xs text-slate-500">{site.contact.hours}</span>
+              </dd>
+            </div>
+            <div class="flex gap-4">
+              <dt class="w-24 shrink-0 text-xs font-bold uppercase tracking-wider text-slate-400">{c.detailsTags.whatsapp}</dt>
+              <dd>
+                <a href={site.contact.whatsappUrl} target="_blank" rel="noopener noreferrer" class="font-semibold text-brand-dark hover:text-accent">
+                  {site.contact.whatsapp}
+                </a>
+              </dd>
+            </div>
+            <div class="flex gap-4">
+              <dt class="w-24 shrink-0 text-xs font-bold uppercase tracking-wider text-slate-400">{c.detailsTags.factory}</dt>
+              <dd class="text-slate-600">
+                {site.address.street}<br />
+                {site.address.district}, {site.address.city} {site.address.postalCode}<br />
+                {site.address.countryName}
+              </dd>
+            </div>
+          </dl>
+          <a
+            href={site.contact.whatsappUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-dark mt-6 w-full"
+          >
+            {c.whatsappButton}
+          </a>
+        </div>
+
+        <div class="card p-6 sm:p-7">
+          <h2 class="text-xl font-bold">{c.nextStepsHeading}</h2>
+          <ol class="mt-5 space-y-4">
+            {
+              nextSteps.map((step, index) => (
+                <li class="flex gap-4">
+                  <span class="grid h-8 w-8 shrink-0 place-items-center rounded-lg bg-brand text-sm font-bold text-white">
+                    {index + 1}
+                  </span>
+                  <span>
+                    <span class="block font-semibold text-brand-dark">{step.title}</span>
+                    <span class="mt-1 block text-sm leading-relaxed text-slate-600">{step.text}</span>
+                  </span>
+                </li>
+              ))
+            }
+          </ol>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200 bg-slate-50 p-6">
+          <h2 class="text-lg font-semibold">{c.usefulPagesHeading}</h2>
+          <ul class="mt-3 space-y-2 text-sm font-semibold">
+            {
+              copy.usefulPages.map((item) => (
+                <li><a href={lp(item.href)} class="text-accent hover:text-brand">{item.label}</a></li>
+              ))
+            }
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <script>
+    const form = document.querySelector<HTMLFormElement>('#rfq-form');
+
+    if (form) {
+      const params = new URLSearchParams(window.location.search);
+      const productParam = params.get('product') ?? '';
+      const categoryParam = params.get('category') ?? '';
+      const intentParam = params.get('intent') ?? '';
+
+      const productSelect = form.querySelector<HTMLSelectElement>('#rfq-product');
+      const intentSelect = form.querySelector<HTMLSelectElement>('#rfq-intent');
+
+      if (productSelect) {
+        if (productParam) {
+          productSelect.value = productParam;
+        } else if (categoryParam) {
+          const match = productSelect.querySelector<HTMLOptionElement>(`option[data-category="${categoryParam}"]`);
+          if (match) productSelect.value = match.value;
+        }
+      }
+
+      if (intentSelect && intentParam) {
+        const wanted = intentParam === 'quote' ? 'rfq' : intentParam;
+        if (Array.from(intentSelect.options).some((option) => option.value === wanted)) {
+          intentSelect.value = wanted;
+        }
+      }
+
+      // Attribution from an earlier email-link open (written by OpenTracker into localStorage "fl:attr").
+      const trackingEmailInput = form.querySelector<HTMLInputElement>('#rfq-tracking-email');
+      const trackingCampaignInput = form.querySelector<HTMLInputElement>('#rfq-tracking-campaign');
+      if (trackingEmailInput) {
+        try {
+          const raw = window.localStorage.getItem('fl:attr');
+          if (raw) {
+            const attr = JSON.parse(raw) as { email?: string; name?: string; campaign?: string };
+            const attrEmail = String(attr.email ?? '').trim();
+            const attrName = String(attr.name ?? '').trim();
+            const attrCampaign = String(attr.campaign ?? '').trim();
+            const emailInput = form.querySelector<HTMLInputElement>('#rfq-email');
+            const nameInput = form.querySelector<HTMLInputElement>('#rfq-name');
+            if (emailInput && !emailInput.value && attrEmail) emailInput.value = attrEmail;
+            if (nameInput && !nameInput.value && attrName) nameInput.value = attrName;
+            trackingEmailInput.value = attrEmail;
+            if (trackingCampaignInput) trackingCampaignInput.value = attrCampaign;
+          }
+        } catch {
+          /* attribution is optional; ignore unreadable storage */
+        }
+      }
+
+      const status = document.querySelector<HTMLElement>('#rfq-status');
+      const fallback = document.querySelector<HTMLElement>('#rfq-fallback');
+      const mailtoLink = document.querySelector<HTMLAnchorElement>('#rfq-mailto');
+      const preview = document.querySelector<HTMLElement>('#rfq-preview');
+      const copyButton = document.querySelector<HTMLButtonElement>('#rfq-copy');
+      const submitButton = form.querySelector<HTMLButtonElement>('button[type="submit"]');
+
+      const email = form.dataset.email ?? '';
+      const brand = form.dataset.brand ?? '';
+      const localEndpoint = form.dataset.endpoint ?? '';
+      const relayEndpoint = form.dataset.relayEndpoint ?? '';
+      // GitHub Pages / any static host cannot serve /api/inquiry. When a Vercel relay
+      // URL is configured, use it for non-local hosts. Local Node server (npm start)
+      // and Vercel-hosted same-origin deployments keep using the relative endpoint.
+      const host = window.location.hostname;
+      const isLocal = host === 'localhost' || host === '127.0.0.1';
+      const endpoint = !isLocal && relayEndpoint ? relayEndpoint : localEndpoint;
+      const provider = form.dataset.provider ?? 'none';
+
+      const messages = (() => {
+        try {
+          return JSON.parse(form.dataset.messages ?? '{}') as Record<string, string>;
+        } catch {
+          return {} as Record<string, string>;
+        }
+      })();
+      const msg = (key: string, vars: Record<string, string> = {}) =>
+        String(messages[key] ?? '').replace(/\{(\w+)\}/g, (match, name: string) =>
+          name in vars ? vars[name] : match,
+        );
+
+      const emailInput = form.querySelector<HTMLInputElement>('#rfq-email');
+      const emailError = document.querySelector<HTMLElement>('#rfq-email-error');
+      // Keep the browser-side check in sync with the server: name@domain.tld is enough.
+      const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+      const setEmailError = (message: string) => {
+        if (!emailError) return;
+        emailError.textContent = message;
+        emailError.classList.toggle('hidden', !message);
+        emailInput?.setAttribute('aria-invalid', message ? 'true' : 'false');
+      };
+
+      const validateEmail = (): boolean => {
+        const value = (emailInput?.value ?? '').trim();
+        if (!value) {
+          setEmailError(msg('emailRequired'));
+          emailInput?.focus();
+          return false;
+        }
+        if (!EMAIL_RE.test(value)) {
+          setEmailError(msg('emailInvalid'));
+          emailInput?.focus();
+          return false;
+        }
+        setEmailError('');
+        return true;
+      };
+
+      // Clear the inline error as soon as the visitor starts fixing the address.
+      emailInput?.addEventListener('input', () => {
+        if (emailError && !emailError.classList.contains('hidden')) setEmailError('');
+      });
+
+      // Best-effort country hint from the browser locale; the server still prefers IP/CDN geo data.
+      // Sent as a hidden field so the visitor never has to fill the country box to be identified.
+      try {
+        const localeRegion = (navigator.language || '').split('-').pop() ?? '';
+        if (/^[A-Za-z]{2}$/.test(localeRegion)) {
+          let countryHint = form.querySelector<HTMLInputElement>('#rfq-country-hint');
+          if (!countryHint) {
+            countryHint = document.createElement('input');
+            countryHint.type = 'hidden';
+            countryHint.id = 'rfq-country-hint';
+            countryHint.name = 'detected_country';
+            form.appendChild(countryHint);
+          }
+          countryHint.value = localeRegion.toUpperCase();
+        }
+      } catch {
+        /* optional hint; ignore */
+      }
+
+      const selectedIntentLabel = (intent: string): string => {
+        const option = intentSelect?.querySelector<HTMLOptionElement>(`option[value="${intent}"]`);
+        return option?.textContent?.trim() || intent;
+      };
+
+      const buildEnquiry = () => {
+        const data = new FormData(form);
+        const get = (key: string) => String(data.get(key) ?? '').trim();
+        const intent = get('inquiry_type');
+        const intentLabel = selectedIntentLabel(intent);
+        const subject = `[${brand} enquiry] ${intentLabel} - ${get('product') || 'General'}`;
+        const lines = [
+          `Name: ${get('name')}`,
+          `Company: ${get('company') || '-'}`,
+          `Email: ${get('email')}`,
+          `Phone / WhatsApp: ${get('phone') || '-'}`,
+          `Country / port: ${get('country') || '-'}`,
+          `Enquiry type: ${intentLabel}`,
+          `Product: ${get('product') || 'Not specified'}`,
+          `Quantity: ${get('quantity') || '-'}`,
+          `How found us: ${get('referral_source') || '-'}`,
+          `Page language: ${get('page_language') || 'en'}`,
+          'Page: ' + window.location.pathname,
+        ];
+        const trackingEmail = get('tracking_email');
+        const trackingCampaign = get('tracking_campaign');
+        if (trackingEmail || trackingCampaign) {
+          lines.push(
+            `Email link attribution: ${trackingEmail || '-'}${trackingCampaign ? ` / campaign: ${trackingCampaign}` : ''}`,
+          );
+        }
+        lines.push('', 'Requirement:', get('message'));
+        return { subject, body: lines.join('\n') };
+      };
+
+      // Prepare the email draft (used when delivery is not configured or the relay is unreachable).
+      const showFallback = (subject: string, body: string) => {
+        if (!fallback || !mailtoLink || !preview) return;
+        mailtoLink.href = `mailto:${email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        preview.textContent = `To: ${email}\nSubject: ${subject}\n\n${body}`;
+        fallback.hidden = false;
+        fallback.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      };
+
+      form.addEventListener('submit', async (event) => {
+        event.preventDefault();
+
+        // Honeypot: silently discard bot submissions.
+        const honeypot = form.querySelector<HTMLInputElement>('#rfq-website');
+        if (honeypot && honeypot.value.trim() !== '') return;
+
+        // Email is the ONLY required field; validate it with a friendly inline message
+        // (native reportValidity bubbles are inconsistent across browsers).
+        if (!validateEmail()) return;
+
+        const { subject, body } = buildEnquiry();
+
+        if (!endpoint || provider === 'none') {
+          showFallback(subject, body);
+          if (status) status.textContent = msg('notConfigured');
+          return;
+        }
+
+        if (submitButton) submitButton.disabled = true;
+        if (status) status.textContent = msg('sending');
+
+        try {
+          // Send the form as multipart/form-data (CORS-safelisted, no preflight needed).
+          // `page` and `product_label` give the relay readable context for the group message.
+          const payload = new FormData(form);
+          payload.set('page', window.location.pathname);
+          const selectedProduct = productSelect && productSelect.value ? productSelect.selectedOptions[0] : null;
+          payload.set('product_label', selectedProduct?.textContent?.trim() ?? '');
+
+          const response = await fetch(endpoint, {
+            method: 'POST',
+            headers: { Accept: 'application/json' },
+            body: payload,
+          });
+          const result = await response.json().catch(() => ({} as { error?: string }));
+          if (!response.ok) {
+            // 400 = validation rejected by the server. Show the real reason inline so the
+            // visitor can fix it — do NOT silently fall back to an email draft and hide it.
+            if (response.status === 400 && result?.error) {
+              if (/email/i.test(result.error)) setEmailError(result.error);
+              else if (status) status.textContent = result.error;
+              throw new Error('validation');
+            }
+            throw new Error(`Request failed with status ${response.status}`);
+          }
+          form.reset();
+          setEmailError('');
+          if (fallback) fallback.hidden = true;
+          if (status) status.textContent = msg('success');
+
+          // Conversion event for GA4 / Plausible / Umami (see components/Analytics.astro).
+          // Only non-personal form metadata is sent — never the name, email or message.
+          const track = (window as unknown as { oeTrack?: (event: string, params?: Record<string, string>) => void }).oeTrack;
+          track?.('generate_lead', {
+            form: 'rfq',
+            inquiry_type: String(payload.get('inquiry_type') ?? '') || 'rfq',
+            product: String(payload.get('product') ?? '') || 'unspecified',
+            how_found_us: String(payload.get('referral_source') ?? '') || 'unspecified',
+            locale: String(payload.get('page_language') ?? 'en'),
+          });
+        } catch (error) {
+          // A validation (400) error was already shown inline — don't overwrite it with the draft fallback.
+          if (error instanceof Error && error.message === 'validation') return;
+          // Network / relay failure: never lose a lead, prepare the email draft.
+          showFallback(subject, body);
+          if (status) status.textContent = msg('failed', { email });
+        } finally {
+          if (submitButton) submitButton.disabled = false;
+        }
+      });
+
+      const copyLabel = copyButton?.textContent ?? '';
+      copyButton?.addEventListener('click', async () => {
+        if (!preview) return;
+        try {
+          await navigator.clipboard.writeText(preview.textContent ?? '');
+          copyButton.textContent = copyButton.dataset.copied ?? '';
+          window.setTimeout(() => {
+            copyButton.textContent = copyLabel;
+          }, 2500);
+        } catch {
+          copyButton.textContent = copyButton.dataset.copyFailed ?? '';
+        }
+      });
+    }
+  </script>
+</BaseLayout>

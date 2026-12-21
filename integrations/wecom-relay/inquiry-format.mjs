@@ -27,6 +27,30 @@ const INQUIRY_TYPES = {
   other: '其他',
 };
 
+/** Languages the public site may be viewed in (lowercase input -> canonical code + label). */
+const PAGE_LANGUAGES = {
+  en: ['en', 'English'],
+  es: ['es', 'Español'],
+  'zh-cn': ['zh-CN', '简体中文'],
+  de: ['de', 'Deutsch'],
+  ru: ['ru', 'Русский'],
+  ar: ['ar', 'العربية'],
+};
+
+/** Canonical page language code from a form field, or '' when absent/not supported. */
+export function normalizePageLanguage(value) {
+  const hit = PAGE_LANGUAGES[String(value ?? '').trim().toLowerCase()];
+  return hit ? hit[0] : '';
+}
+
+/** Human-readable "Español (es)" for non-English leads; '' for English or unknown. */
+export function pageLanguageLabel(code) {
+  const canonical = normalizePageLanguage(code);
+  if (!canonical || canonical === 'en') return '';
+  const hit = Object.values(PAGE_LANGUAGES).find(([c]) => c === canonical);
+  return hit ? `${hit[1]} (${canonical})` : canonical;
+}
+
 const byteLength = (text) => encoder.encode(text).length;
 
 /**
@@ -113,6 +137,7 @@ export function normalizeInquiry(input, options = {}) {
     quantity: cleanLine(get('quantity'), 120),
     referral_source: cleanLine(get('referral_source'), 80),
     page: cleanLine(get('page'), 200),
+    page_language: normalizePageLanguage(get('page_language') || get('locale')),
     tracking_email: cleanLine(get('tracking_email'), 160),
     tracking_campaign: cleanLine(get('tracking_campaign'), 120),
     message: cleanBlock(get('message'), 4000),
@@ -188,6 +213,8 @@ export function buildInquiryMarkdown(data, options = {}) {
     if (data.quantity) lines.push(`> 数量：${data.quantity}`);
     if (data.referral_source) lines.push(`> 获客渠道：${data.referral_source}`);
     lines.push(`> 提交页面：${data.page || '/contact/'}`);
+    const language = pageLanguageLabel(data.page_language);
+    if (language) lines.push(`> 页面语言：${language}`);
     if (data.tracking_email || data.tracking_campaign) {
       lines.push(`> 邮件链接归属：${data.tracking_email || '-'}${data.tracking_campaign ? ` / 活动：${data.tracking_campaign}` : ''}`);
     }

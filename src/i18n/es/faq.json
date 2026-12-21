@@ -1,0 +1,123 @@
+[
+  {
+    "category": "Dimensionamiento y selección de producto",
+    "items": [
+      {
+        "question": "¿Cuántos kWh tiene una batería LiFePO4 de 51,2 V y 100 Ah?",
+        "answer": "Una batería LiFePO4 de 51,2 V 100 Ah almacena 5,12 kWh (51,2 V × 100 Ah = 5.120 Wh), que es la capacidad de los modelos Oliter de pared y de rack 3U. La energía utilizable es inferior a la nominal al aplicar la profundidad de descarga, el rendimiento de ida y vuelta y el margen de fin de vida: con un 90 % de profundidad de descarga y un 92 % de eficiencia, llegan a la carga unos 4,2 kWh."
+      },
+      {
+        "question": "¿Cuál es la diferencia entre una batería LiFePO4 de 48 V y de 51,2 V?",
+        "answer": "48 V es la etiqueta nominal que se usa para sistemas de plomo-ácido formados por cuatro bloques de 12 V, mientras que 51,2 V es la tensión nominal de una batería LiFePO4 16S (16 × 3,2 V) que sustituye a esa misma cadena de 48 V. Los modelos Oliter de 51,2 V 100 Ah cargan hasta 56,8 V y se cortan a 44,8 V, por lo que funcionan con inversores y cargadores de 48 V que ofrezcan un perfil LiFePO4. Compare la ventana de tensión del cargador más que la etiqueta."
+      },
+      {
+        "question": "¿Cuántas baterías de 51,2 V 100 Ah necesito para 10 kWh de almacenamiento?",
+        "answer": "Dos baterías de 51,2 V 100 Ah almacenan 10,24 kWh nominales, algo más de 10 kWh, por lo que dos unidades cubren el requisito antes de aplicar reducciones. Con un 90 % de profundidad de descarga y un 92 % de eficiencia, el par entrega unos 8,5 kWh a la carga. Si los 10 kWh deben ser utilizables y no nominales, prevea tres unidades o una batería única mayor, como el modelo apilable delgado de 15,36 kWh."
+      },
+      {
+        "question": "¿Qué diferencia hay entre una batería doméstica apilable de 204,8 V y una batería de rack de 204,8 V?",
+        "answer": "Ambas usan construcción 64S1P de 204,8 V 100 Ah y almacenan 20,48 kWh, pero se fabrican para instalaciones distintas. La apilable para hogar tiene carcasa IP55 y una huella autoportante de 590 × 420 × 845 mm para garajes, cuartos de instalaciones y muros exteriores resguardados; la de rack es un módulo 3U de 19 pulgadas con IP20 en un gabinete de 600 × 600 × 1.100 mm para salas técnicas interiores, sistemas UPS y centros de datos."
+      },
+      {
+        "question": "¿Para qué sirve un gabinete de almacenamiento refrigerado por líquido de 100 kW / 241 kWh?",
+        "answer": "El Oliter FH-241 es un gabinete exterior integrado de fábrica con 100 kW / 241 kWh y EMS, PCS y BMS incorporados. Se utiliza para recorte de picos comercial e industrial, gestión del cargo por demanda, firmeza de solar y microrredes, y respaldo en fábricas, polígonos industriales, estaciones de carga de VE y edificios comerciales. Hasta ocho gabinetes pueden conectarse en paralelo, y su IP55 con protección anticorrosión C4 permite montaje en suelo en exteriores."
+      },
+      {
+        "question": "¿Puede una batería LiFePO4 de 12,8 V 100 Ah sustituir la batería de mi autocaravana o motor de pesca por arrastre?",
+        "answer": "En la mayoría de los casos sí, siempre que el cargador y el motor admitan litio de 12 V. La batería de sustitución directa de 12,8 V 100 Ah almacena 1.280 Wh en una caja de 330 × 171 × 214 mm que encaja en muchas bandejas de plomo-ácido, carga hasta 14,2 V y se corta a 11,2 V, y pesa 12 kg. Compruebe que el cargador tenga ajuste LiFePO4 y que la corriente del motor no supere la descarga continua de 1,0C (100 A)."
+      },
+      {
+        "question": "¿Cuánto dura una batería doméstica de 20,48 kWh durante un corte de luz?",
+        "answer": "Una batería apilable de 20,48 kWh con un 90 % de profundidad de descarga y un 92 % de eficiencia entrega unos 17 kWh a la vivienda. Un hogar con cargas esenciales a 500 W de media aguanta unas 34 horas; a 1 kW, unas 17 horas; y a 2 kW, unas 8,5 horas. La autonomía real también depende de las pérdidas del inversor, la temperatura y cuántas cargas son realmente esenciales, así que dimensione a partir de la lista de cargas esenciales y no de toda la casa."
+      }
+    ]
+  },
+  {
+    "category": "Pedidos",
+    "items": [
+      {
+        "question": "¿Cuál es el pedido mínimo (MOQ) de las baterías Oliter?",
+        "answer": "El pedido mínimo depende del modelo y la configuración. Los paquetes estándar suelen cotizarse en cantidades de palé o de proyecto, y a menudo se pueden combinar distintos modelos para alcanzar el mínimo. Los paquetes personalizados y los sistemas en contenedor se cotizan a partir de la especificación; envíenos la cantidad objetivo y le confirmaremos por escrito el MOQ."
+      },
+      {
+        "question": "¿Cuál es el plazo de entrega?",
+        "answer": "El plazo se confirma en la cotización una vez conocidos el modelo, la cantidad, la aprobación de especificaciones y el destino. Los modelos de catálogo repetidos y los paquetes personalizados siguen calendarios distintos, y los proyectos de BESS en contenedor incluyen revisión de diseño, pruebas de fábrica e hitos de inspección. Facilitamos un plan de producción con la confirmación del pedido."
+      },
+      {
+        "question": "¿Qué condiciones de pago aceptan?",
+        "answer": "Las condiciones de pago se acuerdan en cada cotización y se indican en la factura proforma. Dependen del importe del pedido, el modelo, el destino y de si el cliente es nuevo o recurrente. Indíquenos las condiciones que prefiere su equipo financiero y le confirmaremos las disponibles para su pedido."
+      },
+      {
+        "question": "¿Qué Incoterms y puertos de carga utilizan?",
+        "answer": "Oliter cotiza según los Incoterms acordados para cada envío, con términos FOB, CIF, CFR y DAP disponibles. Los puertos de carga dependen del producto, el transitario y el destino; indíquenos el puerto de destino y le confirmaremos la opción de carga más cercana y una estimación de flete junto con la cotización."
+      }
+    ]
+  },
+  {
+    "category": "Técnico",
+    "items": [
+      {
+        "question": "¿Debo elegir LiFePO4 o plomo-ácido para mi proyecto?",
+        "answer": "Elija LiFePO4 cuando necesite más capacidad utilizable por kilogramo, mayor vida útil en ciclos, mejor rendimiento de ida y vuelta o una huella más pequeña. El plomo-ácido aún puede servir para servicios de reserva de bajo coste con cargadores existentes. Las baterías de sustitución de plomo-ácido de 12,8 V y 25,6 V de Oliter están diseñadas para muchos sistemas existentes de 12 V y 24 V; compruebe primero las tensiones del cargador y la guía de plomo-ácido frente a LiFePO4."
+      },
+      {
+        "question": "¿Qué información necesitan para dimensionar un sistema de almacenamiento con baterías?",
+        "answer": "Envíe la carga continua y de pico en kW, la duración de respaldo o descarga requerida en horas, la ventana de tensión de bus CC de su inversor o UPS, el consumo diario si hay desplazamiento de solar, el entorno de instalación y el país de destino. Con esos datos nuestros ingenieros pueden confirmar el modelo, la disposición serie-paralelo y la cantidad."
+      },
+      {
+        "question": "¿Pueden comunicarse las baterías Oliter con mi inversor o EMS?",
+        "answer": "Las baterías de almacenamiento Oliter usan un BMS gestionado y ofrecen comunicación RS485 o CAN en los modelos de pared, apilables y de rack cuando la ficha técnica lo indica. La compatibilidad de protocolos varía según la marca de inversor y EMS, así que envíe su lista de inversores y le confirmaremos el protocolo y conector admitidos antes del pedido."
+      },
+      {
+        "question": "¿Qué batería conviene a una vivienda: de pared o apilable?",
+        "answer": "Una batería de pared de 5,12 kWh encaja en un sistema compacto de autoconsumo solar con una carga nocturna moderada. La apilable delgada de 15,36 kWh y la apilable de 20,48 kWh encajan en viviendas con mayor consumo diario o requisitos de respaldo más largos. El dimensionamiento depende de la carga y las horas de respaldo; nuestra guía explica el cálculo paso a paso."
+      },
+      {
+        "question": "¿Ofrecen producción OEM, ODM y marca blanca?",
+        "answer": "Sí, sujeto a confirmación para cada modelo. Ofrecemos producción de marca blanca, personalización de etiquetas y manuales, y configuraciones empaquetadas bajo pedido. Las carcasas personalizadas, los ajustes de BMS y los protocolos de comunicación dependen del modelo y el volumen; comparta su requisito y confirmaremos viabilidad, utillajes y cantidades mínimas."
+      }
+    ]
+  },
+  {
+    "category": "Calidad y cumplimiento",
+    "items": [
+      {
+        "question": "¿Qué certificaciones e informes de ensayo están disponibles?",
+        "answer": "Los sistemas de gestión de Oliter están alineados con ISO 9001 e ISO 14001, y la empresa declara que sus productos han obtenido certificaciones TUV, CE, IEC y UL cuando corresponde. Los certificados son específicos por modelo: las copias vigentes, números de informe, organismos emisores y fechas de validez se facilitan con la cotización para los modelos exactos pedidos."
+      },
+      {
+        "question": "¿Qué documentos se suministran con cada envío?",
+        "answer": "Cada pedido incluye lista de embalaje, factura comercial, certificado de origen y ficha técnica del modelo. Las baterías de litio se envían con el resumen de ensayo UN 38.3 y la ficha de datos de seguridad aplicables, y los pedidos de proyecto pueden añadir planos aprobados, registros de pruebas de rutina e informes de inspección de terceros."
+      },
+      {
+        "question": "¿Aceptan inspección de terceros antes del envío?",
+        "answer": "Sí. Damos la bienvenida a inspectores de SGS, BV, TUV, Intertek o de su propio equipo de calidad y podemos organizar controles presenciados de capacidad, aislamiento, comunicación BMS y embalaje antes del despacho. Indique el alcance y la norma de inspección en la orden de compra para programar la visita y preparar el plan de muestreo."
+      },
+      {
+        "question": "¿Cómo rastrean los problemas de calidad después de la entrega?",
+        "answer": "Cada batería recibe un número de serie vinculado a su lote de celdas, firmware de BMS, resultados de pruebas y registros de inspección. Si aparece un fallo, nuestros ingenieros usan ese registro para revisar el lote, analizar la unidad devuelta y ofrecer información de causa raíz, unidades de reemplazo o repuestos según los términos de garantía acordados."
+      }
+    ]
+  },
+  {
+    "category": "Envío y soporte",
+    "items": [
+      {
+        "question": "¿Cómo se embalan las baterías de litio para el envío internacional?",
+        "answer": "Las baterías se embalan con protección de terminales, desecante y acolchado en cajas de cartón reforzado o cajas de contrachapado conformes con la UN, y se fijan sobre palés de exportación. El estado de carga se ajusta al nivel exigido por el transportista, y cada bulto lleva la etiqueta de mercancía peligrosa clase 9, el número UN, la designación oficial de transporte y las marcas requeridas."
+      },
+      {
+        "question": "¿Qué garantía ofrecen?",
+        "answer": "Las condiciones de garantía se rigen por el contrato de venta y la ficha técnica del producto. Varían según la familia de baterías y se confirman en la cotización, así que revise las condiciones propuestas antes del pedido. La ficha técnica de la batería de sustitución de plomo-ácido de 25,6 V 120 Ah, por ejemplo, indica más de 4.500 ciclos a 0,5C y 80 % de profundidad de descarga."
+      },
+      {
+        "question": "¿Ofrecen soporte de instalación y puesta en marcha?",
+        "answer": "Cada batería se envía con su ficha técnica e instrucciones de instalación. Para pilas de alta tensión, sistemas de rack y proyectos de BESS en contenedor, los ingenieros de Oliter apoyan la puesta en marcha de forma remota y pueden organizar supervisión en sitio para pedidos mayores bajo un acuerdo de servicio separado."
+      },
+      {
+        "question": "¿Qué soporte posventa está disponible?",
+        "answer": "Oliter ofrece soporte técnico posventa 7×24. Para consultas no urgentes, nuestro servicio responde en un día hábil y coordina diagnósticos, repuestos y reclamaciones de garantía con el ingeniero de ventas que gestionó su pedido."
+      }
+    ]
+  }
+]

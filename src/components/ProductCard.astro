@@ -2,16 +2,20 @@
 import type { ProductEntry } from '@/lib/content';
 import { getCategory } from '@/lib/content';
 import manifest from '@/data/image-manifest.json';
-import { fill, ui } from '@/lib/ui';
+import { fill } from '@/lib/ui';
+import { getUi, localeFromPath, localePath } from '@/lib/i18n';
 
 interface Props {
   product: ProductEntry;
   headingLevel?: 'h2' | 'h3';
 }
 
+const locale = localeFromPath(Astro.url.pathname);
+const ui = getUi(locale);
 const { product, headingLevel = 'h3' } = Astro.props;
 const p = product.data;
-const category = getCategory(p.category);
+const category = getCategory(p.category, locale);
+const lp = (href: string) => localePath(href, locale);
 const dims =
   (manifest as Record<string, { width: number; height: number }>)[p.featuredImage] ?? {
     width: 1200,
@@ -21,7 +25,7 @@ const Heading = headingLevel;
 ---
 
 <article class="card card-hover group flex h-full flex-col overflow-hidden">
-  <a href={`/products/${p.slug}/`} class="block overflow-hidden bg-slate-100">
+  <a href={lp(`/products/${p.slug}/`)} class="block overflow-hidden bg-slate-100">
     <img
       src={p.featuredImage}
       width={dims.width}
@@ -35,11 +39,11 @@ const Heading = headingLevel;
   <div class="flex flex-1 flex-col p-5">
     {category && <p class="eyebrow">{category.name}</p>}
     <Heading class="mt-2 text-lg font-semibold leading-snug">
-      <a href={`/products/${p.slug}/`} class="hover:text-accent">{p.title}</a>
+      <a href={lp(`/products/${p.slug}/`)} class="hover:text-accent">{p.title}</a>
     </Heading>
     <p class="mt-2.5 text-sm leading-relaxed text-slate-600 line-clamp-3">{p.summary}</p>
     <div class="mt-auto flex items-center justify-between gap-3 pt-4">
-      <a href={`/products/${p.slug}/`} class="link-arrow text-sm" aria-label={fill(ui.common.viewDetailsAria, { title: p.title })}>
+      <a href={lp(`/products/${p.slug}/`)} class="link-arrow text-sm" aria-label={fill(ui.common.viewDetailsAria, { title: p.title })}>
         {ui.common.viewDetails}
         <svg width="15" height="15" viewBox="0 0 20 20" fill="none" aria-hidden="true">
           <path d="M4 10h11m0 0l-4.2-4.2M15 10l-4.2 4.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>

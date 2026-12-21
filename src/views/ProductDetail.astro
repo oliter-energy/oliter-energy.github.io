@@ -1,0 +1,391 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import AnswerBox from '@/components/AnswerBox.astro';
+import SpecTable from '@/components/SpecTable.astro';
+import FaqList from '@/components/FaqList.astro';
+import ProductCard from '@/components/ProductCard.astro';
+import CtaBand from '@/components/CtaBand.astro';
+import manifest from '@/data/image-manifest.json';
+import { getProducts, getCategory, pickProducts, type ProductEntry } from '@/lib/content';
+import { productLd, faqLd, isoDate } from '@/lib/seo';
+import { fill } from '@/lib/ui';
+import { localeFromPath, getSite, getUi, getCopy, localePath, localeDef, formatLocaleDate } from '@/lib/i18n';
+
+interface Props {
+  product: ProductEntry;
+}
+
+const locale = localeFromPath(Astro.url.pathname);
+const site = getSite(locale);
+const ui = getUi(locale);
+const copy = getCopy(locale).productPage;
+const lp = (href: string) => localePath(href, locale);
+const lang = localeDef(locale).htmlLang;
+
+const { product } = Astro.props;
+const p = product.data;
+const category = getCategory(p.category, locale);
+const allProducts = await getProducts(locale);
+const related = pickProducts(allProducts, p.relatedProducts);
+const dims = manifest as Record<string, { width: number; height: number }>;
+const imageDims = dims[p.featuredImage] ?? { width: 1200, height: 900 };
+
+const path = `/products/${p.slug}/`;
+const crumbs = [
+  { name: ui.nav.home, href: lp('/') },
+  { name: ui.nav.products, href: lp('/products/') },
+  ...(category ? [{ name: category.name, href: lp(`/products/category/${category.slug}/`) }] : []),
+  { name: p.title, href: lp(path) },
+];
+
+const rfqHref = lp(`/contact/?product=${p.slug}#rfq`);
+const datasheetHref = lp(`/contact/?product=${p.slug}&intent=datasheet#rfq`);
+const telHref = 'tel:' + site.contact.phone.replace(/[^+\d]/g, '');
+const lastmod = isoDate(p.lastmod);
+const modelRow = p.specs.find((s) => /^model(\s*(reference|no\.?|number))?$/i.test(s.label.trim()));
+const sku = modelRow && /^[A-Z0-9][A-Z0-9./-]{2,23}$/i.test(modelRow.value.trim()) ? modelRow.value.trim() : undefined;
+---
+
+<BaseLayout
+  title={p.seoTitle}
+  description={p.metaDescription}
+  canonicalPath={path}
+  noindex={p.noindex}
+  ogType="product"
+  ogImage={p.featuredImage}
+  breadcrumbs={crumbs}
+  jsonLd={[
+    productLd({
+      url: lp(path),
+      title: p.title,
+      summary: p.summary,
+      categoryName: category?.name ?? p.category,
+      image: p.featuredImage,
+      gallery: p.gallery,
+      specs: p.specs,
+      certifications: p.certifications,
+      sku,
+      dateModified: lastmod,
+      inLanguage: lang,
+    }),
+    ...(p.faq.length > 0 ? [faqLd(p.faq, lang)] : []),
+  ]}
+>
+  <Breadcrumbs items={crumbs} />
+
+  <!-- Product header -->
+  <section class="border-b border-slate-100 bg-gradient-to-b from-slate-50 to-white">
+    <div class="wrap grid gap-10 py-10 lg:grid-cols-12 lg:py-14">
+      <div class="lg:col-span-7">
+        {category && (
+          <a href={lp(`/products/category/${category.slug}/`)} class="eyebrow hover:text-brand">
+            <span class="h-1.5 w-1.5 rounded-full bg-accent"></span>
+            {category.name}
+          </a>
+        )}
+        <h1 class="mt-3 text-3xl font-bold leading-tight sm:text-4xl">{p.title}</h1>
+
+        <div class="mt-6">
+          <AnswerBox label={ui.common.quickAnswer} text={p.summary} />
+        </div>
+
+        <div class="mt-6 flex flex-col gap-3 sm:flex-row">
+          <a href={rfqHref} class="btn btn-primary">{ui.common.getQuote}</a>
+          <a href={datasheetHref} class="btn btn-outline">{ui.productPage.requestDatasheet}</a>
+        </div>
+
+        <p class="mt-4 text-xs text-slate-500">
+          {ui.common.updatedPrefix} <time datetime={lastmod}>{formatLocaleDate(p.lastmod, locale)}</time> · {fill(ui.productPage.bylineTeam, { brand: site.brand })}
+        </p>
+
+        {
+          p.attachments.length > 0 && (
+            <div class="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm">
+              <span class="font-semibold text-brand-dark">{ui.productPage.downloadsLabel}</span>
+              {p.attachments.map((att) => (
+                <a
+                  href={att.file}
+                  class="inline-flex items-center gap-1.5 font-medium text-accent underline decoration-accent/30 underline-offset-4 hover:text-brand"
+                >
+                  <svg width="14" height="14" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M5 2.5h7l3 3v12H5v-15zM12 2.5v3h3" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
+                  </svg>
+                  {att.label}
+                </a>
+              ))}
+            </div>
+          )
+        }
+      </div>
+
+      <div class="lg:col-span-5">
+        <div class="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-[0_24px_60px_-36px_rgba(13,43,69,0.45)]">
+          <img
+            src={p.featuredImage}
+            width={imageDims.width}
+            height={imageDims.height}
+            alt={`${p.title} — ${copy.imageAltSuffix}`}
+            fetchpriority="high"
+            decoding="async"
+            data-lcp
+            class="h-auto w-full"
+          />
+        </div>
+        {
+          p.gallery.length > 0 && (
+            <div class="mt-4 grid grid-cols-3 gap-3">
+              {p.gallery.map((img) => {
+                const gd = dims[img] ?? { width: 1200, height: 900 };
+                return (
+                  <div class="overflow-hidden rounded-xl border border-slate-200 bg-white">
+                    <img
+                      src={img}
+                      width={gd.width}
+                      height={gd.height}
+                      alt={`${p.title} — ${copy.galleryAltSuffix}`}
+                      loading="lazy"
+                      decoding="async"
+                      class="h-auto w-full"
+                    />
+                  </div>
+                );
+              })}
+            </div>
+          )
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- Product body -->
+  <section class="py-14 lg:py-18">
+    <div class="wrap grid gap-12 lg:grid-cols-12">
+      <div class="space-y-14 lg:col-span-8">
+        {
+          p.highlights.length > 0 && (
+            <div>
+              <h2 class="text-2xl font-bold">{ui.productPage.featuresHeading}</h2>
+              <ul class="mt-5 grid gap-3 sm:grid-cols-2">
+                {p.highlights.map((item) => (
+                  <li class="flex gap-3 rounded-xl border border-slate-200 bg-white p-4 text-[0.95rem] leading-relaxed text-slate-700">
+                    <svg width="18" height="18" viewBox="0 0 20 20" fill="none" aria-hidden="true" class="mt-0.5 shrink-0 text-accent">
+                      <path d="M4.5 10.5l3.5 3.5 7.5-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )
+        }
+
+        <div id="specifications" class="scroll-mt-28">
+          <h2 class="text-2xl font-bold">{ui.productPage.specsHeading}</h2>
+          <p class="mt-2 text-[0.95rem] text-slate-500">
+            {ui.productPage.specsIntro}
+          </p>
+          <div class="mt-5">
+            <SpecTable specs={p.specs} caption={`${p.title} — ${ui.productPage.specsCaptionSuffix}`} />
+          </div>
+          {
+            p.compare && (
+              <div class="mt-8">
+                <h3 class="text-lg font-semibold text-brand-dark">{p.compare.heading}</h3>
+                <div class="mt-3 overflow-x-auto rounded-xl border border-slate-300">
+                  <table class="w-full border-collapse text-left text-[0.925rem] leading-snug">
+                    <caption class="sr-only">{p.compare.heading}</caption>
+                    <thead>
+                      <tr class="bg-brand text-white">
+                        <th scope="col" class="w-1/5 px-4 py-3 font-semibold sm:px-5">{ui.productPage.compareSpecHeading}</th>
+                        {p.compare.columns.map((col) => (
+                          <th scope="col" class="px-4 py-3 font-semibold sm:px-5">{col}</th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {p.compare.rows.map((row, index) => (
+                        <tr class={index % 2 === 0 ? 'bg-white' : 'bg-slate-50'}>
+                          <th
+                            scope="row"
+                            class="border-b border-slate-100 px-4 py-3.5 align-top font-semibold text-brand-dark sm:px-5"
+                          >
+                            {row.label}
+                          </th>
+                          {row.values.map((val) => (
+                            <td class="border-b border-slate-100 px-4 py-3.5 align-top text-slate-600 sm:px-5">{val}</td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              </div>
+            )
+          }
+        </div>
+
+        {
+          p.applications.length > 0 && (
+            <div>
+              <h2 class="text-2xl font-bold">{ui.productPage.applicationsHeading}</h2>
+              <ul class="mt-5 grid gap-2.5 sm:grid-cols-2">
+                {p.applications.map((app) => (
+                  <li class="flex items-start gap-2.5 text-[0.95rem] leading-relaxed text-slate-600">
+                    <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-accent"></span>
+                    <span>{app}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )
+        }
+
+        {
+          p.certifications.length > 0 && (
+            <div>
+              <h2 class="text-2xl font-bold">{ui.productPage.certificationsHeading}</h2>
+              <p class="mt-2 text-[0.95rem] text-slate-500">
+                {ui.productPage.certificationsTextPrefix}
+                <a href={lp('/compliance/')} class="font-semibold text-accent hover:text-brand"> {ui.productPage.certificationsLinkLabel}</a>
+                {ui.productPage.certificationsTextSuffix}
+              </p>
+              <ul class="mt-5 flex flex-wrap gap-2">
+                {p.certifications.map((cert) => (
+                  <li class="rounded-full border border-slate-200 bg-slate-50 px-3.5 py-1.5 text-sm font-semibold text-brand-dark">
+                    {cert}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )
+        }
+
+        {
+          p.attachments.length > 0 && (
+            <div>
+              <h2 class="text-2xl font-bold">{ui.productPage.documentsHeading}</h2>
+              <ul class="mt-5 grid gap-3">
+                {p.attachments.map((att) => (
+                  <li>
+                    <a href={att.file} class="card card-hover flex items-center justify-between gap-4 p-4 sm:p-5">
+                      <span class="flex items-center gap-3">
+                        <span class="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-accent/10 text-accent">
+                          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                            <path d="M5 2.5h7l3 3v12H5v-15zM12 2.5v3h3M7.5 10h5M7.5 13h5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                          </svg>
+                        </span>
+                        <span>
+                          <span class="block font-semibold text-brand-dark">{att.label}</span>
+                          <span class="block text-xs text-slate-500">{ui.productPage.docMeta}</span>
+                        </span>
+                      </span>
+                      <span class="link-arrow shrink-0 text-sm">{ui.productPage.downloadLabel}</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )
+        }
+
+        {
+          p.faq.length > 0 && (
+            <div>
+              <h2 class="text-2xl font-bold">{ui.common.faqHeading}</h2>
+              <div class="mt-5">
+                <FaqList items={p.faq} />
+              </div>
+            </div>
+          )
+        }
+      </div>
+
+      <!-- Aside -->
+      <aside class="space-y-6 lg:sticky lg:top-24 lg:col-span-4 lg:self-start">
+        <div class="rounded-2xl bg-brand p-6 text-white">
+          <h2 class="text-lg font-semibold text-white">{copy.quoteHeading}</h2>
+          <p class="mt-2 text-sm leading-relaxed text-slate-300">
+            {copy.quoteText} {site.contact.responseTime}.
+          </p>
+          <a href={rfqHref} class="btn btn-light mt-4 w-full">{ui.common.getQuote}</a>
+          <a href={datasheetHref} class="btn mt-2.5 w-full border border-white/30 text-white hover:bg-white/10">
+            {ui.productPage.requestDatasheet}
+          </a>
+          <div class="mt-5 space-y-1.5 border-t border-white/15 pt-4 text-sm text-slate-300">
+            <p>
+              {ui.productPage.contactEmailLabel} <a href={`mailto:${site.contact.email}`} class="text-white underline underline-offset-2">{site.contact.email}</a>
+            </p>
+            <p>
+              {ui.productPage.contactPhoneLabel} <a href={telHref} class="text-white underline underline-offset-2">{site.contact.phone}</a>
+            </p>
+            <p>
+              <a href={site.contact.whatsappUrl} target="_blank" rel="noopener noreferrer" class="text-white underline underline-offset-2">
+                {ui.productPage.contactWhatsappLabel} {site.contact.whatsapp}
+              </a>
+            </p>
+          </div>
+        </div>
+
+        {
+          related.length > 0 && (
+            <div class="card p-6">
+              <h2 class="text-lg font-semibold">{ui.productPage.relatedHeading}</h2>
+              <ul class="mt-3 divide-y divide-slate-100">
+                {related.map((rp) => (
+                  <li>
+                    <a href={lp(`/products/${rp.data.slug}/`)} class="group flex items-center justify-between gap-3 py-3">
+                      <span>
+                        <span class="block text-sm font-semibold leading-snug text-brand-dark group-hover:text-accent">
+                          {rp.data.title}
+                        </span>
+                        <span class="mt-0.5 block text-xs text-slate-500">{getCategory(rp.data.category, locale)?.name}</span>
+                      </span>
+                      <svg width="14" height="14" viewBox="0 0 20 20" fill="none" aria-hidden="true" class="shrink-0 text-slate-300">
+                        <path d="M4 10h11m0 0l-4.2-4.2M15 10l-4.2 4.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                      </svg>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )
+        }
+
+        {
+          copy.resources && copy.resources.length > 0 && (
+            <div class="card p-6">
+              <h2 class="text-lg font-semibold">{copy.resourcesHeading}</h2>
+              <p class="mt-2 text-[0.92rem] leading-relaxed text-slate-600">
+                {copy.resourcesText}
+              </p>
+              <ul class="mt-3 space-y-2 text-sm font-semibold">
+                {copy.resources.map((item) => (
+                  <li><a href={lp(item.href)} class="text-accent hover:text-brand">{item.label}</a></li>
+                ))}
+              </ul>
+            </div>
+          )
+        }
+      </aside>
+    </div>
+  </section>
+
+  {
+    related.length > 0 && (
+      <section class="border-t border-slate-100 bg-slate-50 py-14 lg:py-18">
+        <div class="wrap">
+          <div class="flex items-end justify-between gap-4">
+            <h2 class="text-2xl font-bold">{ui.productPage.relatedHeading}</h2>
+            <a href={lp('/products/')} class="link-arrow text-sm">{ui.common.allProducts}</a>
+          </div>
+          <div class="mt-7 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {related.map((rp) => <ProductCard product={rp} />)}
+          </div>
+        </div>
+      </section>
+    )
+  }
+
+  <CtaBand />
+</BaseLayout>

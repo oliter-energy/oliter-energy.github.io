@@ -1,16 +1,25 @@
 ---
-import site from '@/data/site.json';
+import baseSite from '@/data/site.json';
 import { getCompliance } from '@/lib/content';
-import { ui } from '@/lib/ui';
+import { getSite, getUi, localeFromPath, localePath } from '@/lib/i18n';
 
+const locale = localeFromPath(Astro.url.pathname);
+const site = getSite(locale);
+const ui = getUi(locale);
+const homeHref = localePath('/', locale);
 const telHref = 'tel:' + site.contact.phone.replace(/[^+\d]/g, '');
 const compliance = await getCompliance();
-const certBadges = compliance.slice(0, 4).map((item) => ({
-  label: item.data.badgeLabel ?? item.data.certificateName,
-  href: `/compliance/${item.id}/`,
-}));
+// Competence / compliance records are English-only in this batch, so their badges
+// only appear in the English footer; localized footers keep translated links only.
+const certBadges =
+  locale === 'en'
+    ? compliance.slice(0, 4).map((item) => ({
+        label: item.data.badgeLabel ?? item.data.certificateName,
+        href: `/compliance/${item.id}/`,
+      }))
+    : [];
 const monogram = site.brand.trim().charAt(0).toUpperCase();
-const analytics = ((site as { analytics?: { provider?: string; id?: string; requireConsent?: boolean } }).analytics ?? {});
+const analytics = ((baseSite as { analytics?: { provider?: string; id?: string; requireConsent?: boolean } }).analytics ?? {});
 const consentBanner =
   ['ga4', 'plausible', 'umami'].includes(String(analytics.provider ?? '')) &&
   String(analytics.id ?? '').trim() !== '' &&
@@ -20,7 +29,7 @@ const consentBanner =
 <footer class="mt-auto bg-brand-dark text-slate-300">
   <div class="wrap grid gap-10 py-14 lg:grid-cols-12 lg:gap-8">
     <div class="lg:col-span-4">
-      <a href="/" class="inline-flex items-center gap-2" aria-label={`${site.wordmark} — home`}>
+      <a href={homeHref} class="inline-flex items-center gap-2" aria-label={`${site.wordmark} — ${ui.common.homeLabel}`}>
         <span class="grid h-9 w-9 place-items-center rounded-lg bg-accent text-base font-extrabold text-white">{monogram}</span>
         <span class="text-lg font-bold tracking-tight text-white">{site.brand}<span class="text-[#5fd0c6]">.</span></span>
       </a>
@@ -62,7 +71,7 @@ const consentBanner =
             <ul class="mt-4 space-y-2.5 text-sm">
               {col.links.map((link) => (
                 <li>
-                  <a href={link.href} class="text-slate-300 transition-colors hover:text-white">{link.label}</a>
+                  <a href={localePath(link.href, locale)} class="text-slate-300 transition-colors hover:text-white">{link.label}</a>
                 </li>
               ))}
             </ul>
@@ -89,7 +98,7 @@ const consentBanner =
       </div>
       <div class="flex items-center gap-4 text-xs text-slate-500">
         <a href="/sitemap.xml" class="hover:text-white">{ui.footer.sitemap}</a>
-        <a href="/privacy/" class="hover:text-white">{ui.footer.privacy}</a>
+        <a href={localePath('/privacy/', locale)} class="hover:text-white">{ui.footer.privacy}</a>
         {
           consentBanner && (
             <button type="button" data-cookie-reset class="cursor-pointer hover:text-white">
@@ -97,7 +106,7 @@ const consentBanner =
             </button>
           )
         }
-        <a href="/contact/" class="hover:text-white">{ui.footer.contact}</a>
+        <a href={localePath('/contact/', locale)} class="hover:text-white">{ui.footer.contact}</a>
       </div>
     </div>
   </div>

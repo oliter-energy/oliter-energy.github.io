@@ -1,0 +1,175 @@
+{
+  "cta": {
+    "title": "Cuéntenos la carga, el sitio y las horas de respaldo. Nosotros dimensionamos la batería.",
+    "text": "Comparta su consumo diario, demanda máxima, tensión de bus CC y destino. Los ingenieros de Oliter responden con una configuración de batería recomendada, ficha técnica y cotización en un día hábil.",
+    "primaryLabel": "Solicitar cotización / RFQ",
+    "primaryHref": "/contact/#rfq",
+    "secondaryLabel": "Solicitar ficha técnica",
+    "secondaryHref": "/contact/?intent=datasheet#rfq"
+  },
+  "home": {
+    "title": "Oliter Energy | Baterías LiFePO4 y sistemas de almacenamiento",
+    "metaDescription": "Baterías LiFePO4 Oliter para hogar, almacenamiento comercial, paquetes de sustitución de plomo-ácido y celdas prismáticas. Solicite la ficha técnica.",
+    "itemListName": "Familias de baterías y almacenamiento de Oliter Energy",
+    "hero": {
+      "eyebrow": "Almacenamiento de energía y baterías",
+      "h1": "Almacenamiento de energía para la fábrica cero emisiones",
+      "lead": "Desde una batería de pared de 5,12 kWh hasta un BESS en contenedor de 2 MWh, OLITER diseña y fabrica almacenamiento LiFePO4, paquetes de sustitución de plomo-ácido y potencia para VE para proyectos solares, UPS y microrredes.",
+      "badges": [
+        "Almacenamiento LiFePO4",
+        "5,12 kWh – 2 MWh",
+        "Exportación a 80+ países",
+        "Residencial · C&I · Utility",
+        "OEM/ODM"
+      ]
+    },
+    "facts": [
+      {
+        "value": "1998",
+        "label": "Fundada en Gaoyou, Jiangsu"
+      },
+      {
+        "value": "50.000 m²",
+        "label": "Base de producción moderna"
+      },
+      {
+        "value": "20+",
+        "label": "Sectores atendidos"
+      },
+      {
+        "value": "80+",
+        "label": "Países y regiones abastecidos"
+      }
+    ],
+    "offer": {
+      "eyebrow": "Qué fabricamos",
+      "heading": "Cuatro familias de baterías, una plataforma de fabricación",
+      "answer": "Oliter fabrica cuatro familias de baterías: almacenamiento residencial y comercial, baterías LiFePO4 de sustitución de plomo-ácido y celdas, y paquetes de potencia para vehículos eléctricos. Las capacidades van de 1,28 kWh en paquetes de sustitución directa a 2 MWh en sistemas contenedorizados, con ensamblaje propio, integración de BMS y documentación de exportación.",
+      "listHeading": "Explorar por familia de baterías",
+      "listIntro": "Cada página de familia explica dónde encajan los productos, qué valores eléctricos y mecánicos están disponibles y enlaza a modelos individuales con ficha técnica y soporte RFQ.",
+      "listLinkLabel": "Ver los {count} productos"
+    },
+    "solutions": {
+      "eyebrow": "Soluciones por aplicación",
+      "heading": "Almacenamiento dimensionado según la carga, no el catálogo",
+      "linkLabel": "Todas las soluciones",
+      "cardLink": "Leer la solución"
+    },
+    "plant": {
+      "eyebrow": "Dentro de Oliter",
+      "heading": "Una base de producción de 50.000 m² en Gaoyou, Jiangsu",
+      "linkLabel": "Sobre Oliter"
+    },
+    "compliance": {
+      "eyebrow": "Certificaciones y cumplimiento",
+      "heading": "Documentación que respalda la aprobación de proyectos",
+      "lead": "Los sistemas de calidad y medio ambiente, las pruebas de seguridad de baterías y la documentación de transporte de Oliter respaldan auditorías de compradores y aprobaciones de proyecto. Solicite copias vigentes de certificados e informes de ensayo para los modelos que pida.",
+      "badge": "Registro",
+      "linkLabel": "Todos los registros"
+    },
+    "guides": {
+      "eyebrow": "Guías y notas técnicas",
+      "heading": "Respuestas prácticas para ingenieros y compradores",
+      "lead": "Guías de dimensionamiento, química, refrigeración líquida, selección de racks y certificación escritas para las preguntas que surgen en las consultas reales de almacenamiento.",
+      "linkLabel": "Todas las guías"
+    }
+  },
+  "productsIndex": {
+    "title": "Productos de almacenamiento y baterías | LiFePO4, BESS y VE | Oliter",
+    "metaDescription": "Explore los productos Oliter: baterías para hogar, racks, gabinete líquido FH-241, BESS en contenedor, baterías de sustitución, celdas y paquetes para VE.",
+    "eyebrow": "Gama de productos",
+    "h1": "Productos de almacenamiento de energía y baterías",
+    "lead": "Baterías residenciales, comerciales, de servicios públicos, de sustitución y de tracción, con las capacidades, tensiones y documentos que solicitan los equipos de proyecto.",
+    "answer": "Oliter fabrica trece productos principales en cuatro familias: baterías LiFePO4 de pared y apilables para hogar, baterías de rack de baja y alta tensión, el gabinete de almacenamiento refrigerado por líquido FH-241 de 100 kW / 241 kWh, un BESS en contenedor de clase megavatio, paquetes de sustitución de plomo-ácido de 12,8 V a 25,6 V, una celda prismática de 3,2 V 100 Ah y paquetes para motos eléctricas y vehículos eléctricos.",
+    "families": {
+      "heading": "Explorar por familia de baterías",
+      "intro": "Cada página de familia explica dónde encajan los productos y qué tensiones, capacidades y carcasas están disponibles.",
+      "cardLink": "Ver categoría"
+    },
+    "catalog": {
+      "eyebrow": "Todos los modelos",
+      "heading": "Catálogo de productos",
+      "linkLabel": "Solicitar fichas técnicas de todos los modelos"
+    }
+  },
+  "categoryPage": {
+    "eyebrow": "Categoría de producto",
+    "modelsHeading": "Modelos de esta familia",
+    "allProductsLink": "Todos los productos",
+    "capabilitiesHeading": "Capacidades típicas",
+    "helpHeading": "¿No sabe qué modelo encaja?",
+    "helpText": "Envíe la carga diaria, la demanda máxima, las horas de respaldo, la tensión de bus CC y el espacio de instalación. Los ingenieros de Oliter confirman por escrito la configuración de batería, la cantidad y el plazo de entrega.",
+    "helpLink": "Leer las preguntas frecuentes de pedido",
+    "othersHeading": "Otras familias de baterías"
+  },
+  "productPage": {
+    "imageAltSuffix": "fotografía de estudio del producto de batería Oliter",
+    "galleryAltSuffix": "detalle de construcción del producto",
+    "quoteHeading": "Solicitar esta batería",
+    "quoteText": "Indíquenos la cantidad, el puerto de destino, la tensión requerida y el calendario del proyecto. Respondemos con ficha técnica, propuesta de configuración y precio en",
+    "resourcesHeading": "¿Necesita ayuda para elegir?",
+    "resourcesText": "Nuestras guías técnicas explican el dimensionamiento del sistema, las diferencias entre químicas y los datos que conviene enviar en una consulta.",
+    "resources": []
+  },
+  "solutionsIndex": {
+    "title": "Soluciones de almacenamiento: centros de datos, telecom y solar | Oliter",
+    "metaDescription": "Almacenamiento con baterías para centros de datos, telecomunicaciones y microrredes solares. Baterías Oliter recomendadas y datos de dimensionamiento.",
+    "jsonLdName": "Soluciones de almacenamiento con baterías Oliter por aplicación",
+    "eyebrow": "Soluciones por aplicación",
+    "h1": "Soluciones de almacenamiento con baterías por aplicación",
+    "lead": "Cada sitio exige algo distinto a una batería. Estas guías relacionan el perfil de carga, el tiempo de autonomía y los requisitos ambientales de aplicaciones habituales con familias de baterías, configuraciones y documentación, para que su RFQ parta del servicio y no de un número de catálogo.",
+    "answer": "Oliter suministra almacenamiento con baterías para tres aplicaciones principales: respaldo de centros de datos y UPS, alimentación de estaciones base de telecomunicaciones y sitios remotos, y microrredes solares con almacenamiento para sitios comerciales e industriales. Cada solución combina modelos de batería recomendados con los requisitos de autonomía, tensión, entorno y documentación que determinan la configuración final."
+  },
+  "solutionPage": {
+    "quoteHeading": "Comparta su perfil de carga",
+    "quoteText": "Envíe la carga crítica, la autonomía requerida, la tensión de bus CC y las condiciones del sitio. Devolveremos una propuesta de batería ajustada con fichas técnicas y notas de dimensionamiento."
+  },
+  "faqPage": {
+    "title": "Preguntas frecuentes: baterías LiFePO4 y almacenamiento | Oliter",
+    "metaDescription": "Respuestas sobre dimensionamiento LiFePO4, kWh por batería de 51,2 V 100 Ah, baterías apilables frente a rack, pedidos, plazos, certificaciones, envío UN 38.3 y garantía.",
+    "eyebrow": "Centro de ayuda",
+    "h1": "Preguntas frecuentes sobre pedidos de almacenamiento y baterías",
+    "lead": "Respuestas directas sobre pedidos, selección técnica, documentos de calidad y transporte. Si su pregunta no está aquí, envíela a nuestros ingenieros y responderemos con el razonamiento.",
+    "answer": "Una batería LiFePO4 de 51,2 V 100 Ah almacena 5,12 kWh, una de 204,8 V 100 Ah almacena 20,48 kWh y el gabinete FH-241 entrega 100 kW / 241 kWh. Los pedidos mínimos, plazos y condiciones de pago dependen del modelo, la configuración y el destino, por lo que se confirman en cada cotización. El dimensionamiento, la selección técnica, los documentos de cumplimiento y los requisitos de envío se tratan en las secciones siguientes.",
+    "stillHeading": "¿Aún tiene una pregunta?",
+    "stillText": "Envíe su perfil de carga, tensión de batería, capacidad, cantidad y destino. Nuestros ingenieros responderán con una recomendación concreta en lugar de una respuesta genérica."
+  },
+  "contactPage": {
+    "title": "Contacto Oliter | Solicitar cotización o ficha técnica de baterías",
+    "metaDescription": "Envíe su necesidad de baterías a Oliter. Solicite cotización, ficha técnica o revisión técnica por correo, WhatsApp o el formulario RFQ. Respondemos en un día hábil.",
+    "eyebrow": "Contacto y RFQ",
+    "h1": "Solicitar cotización o ficha técnica de baterías",
+    "lead": "Cuéntenos qué debe alimentar la batería y durante cuánto tiempo. Los ingenieros de Oliter confirman la configuración y responden con ficha técnica, precio y plazo en",
+    "answer": "Envíe su consulta por correo, WhatsApp o el formulario RFQ de esta página. Indique la carga en kW, horas de respaldo, tensión de bus CC, consumo diario, cantidad y destino para que nuestros ingenieros confirmen el modelo y la cotización con precisión. Respondemos con ficha técnica y propuesta en un día hábil.",
+    "nextSteps": [
+      {
+        "title": "Revisamos su perfil de carga",
+        "text": "Un ingeniero contrasta la carga, la autonomía, la tensión y las condiciones del sitio con la gama de productos y señala lo que falte antes de cotizar."
+      },
+      {
+        "title": "Recibe una configuración y una propuesta",
+        "text": "Respondemos en un día hábil con el modelo recomendado, cantidad, precio, plazo de entrega y la ficha técnica correspondiente."
+      },
+      {
+        "title": "Aprobación de especificaciones antes de producir",
+        "text": "En cada pedido enviamos la hoja de configuración y el plano para aprobación, y le mantenemos informado en cada hito de producción."
+      }
+    ],
+    "usefulPages": [
+      {
+        "label": "Preguntas frecuentes sobre pedidos y envíos",
+        "href": "/faq/"
+      },
+      {
+        "label": "Ver todos los productos",
+        "href": "/products/"
+      }
+    ]
+  },
+  "notFound": {
+    "title": "Página no encontrada | Oliter Energy",
+    "metaDescription": "La página solicitada no existe. Explore productos de baterías y almacenamiento Oliter, soluciones, registros de cumplimiento y guías técnicas.",
+    "h1": "Página no encontrada",
+    "lead": "La página que busca puede haberse movido o cambiado de nombre. Use los siguientes enlaces para encontrar un producto, una guía técnica o nuestros datos de contacto."
+  }
+}

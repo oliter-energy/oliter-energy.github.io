@@ -1,0 +1,319 @@
+{
+  "common": {
+    "skipToContent": "跳到正文",
+    "demoLabel": "演示",
+    "quickAnswer": "快速回答",
+    "getQuote": "获取报价 / 询价",
+    "browseProducts": "浏览产品",
+    "allProducts": "全部产品",
+    "askEngineers": "咨询工程师",
+    "viewDetails": "查看详情",
+    "viewDetailsAria": "查看 {title} 详情",
+    "datasheetLink": "规格书 (PDF)",
+    "downloadDatasheetAria": "下载 {title} 规格书",
+    "productImageAlt": "{title} — 产品示意图",
+    "pdfBadge": "PDF",
+    "updatedPrefix": "更新于",
+    "minRead": "分钟阅读",
+    "faqHeading": "常见问题",
+    "numberPrefix": "编号",
+    "homeLabel": "首页"
+  },
+  "nav": {
+    "home": "首页",
+    "products": "产品",
+    "solutions": "解决方案",
+    "compliance": "合规与认证",
+    "guides": "技术指南",
+    "about": "关于我们",
+    "faq": "常见问题",
+    "contact": "联系我们",
+    "breadcrumbAria": "面包屑导航"
+  },
+  "header": {
+    "quoteCta": "获取报价",
+    "mobileQuoteCta": "获取报价 / 询价",
+    "faqLink": "常见问题",
+    "primaryNavAria": "主导航",
+    "mobileNavAria": "移动端导航",
+    "openMenuAria": "打开导航菜单",
+    "languageAria": "语言"
+  },
+  "footer": {
+    "sitemap": "网站地图",
+    "privacy": "隐私政策",
+    "cookieSettings": "Cookie 设置",
+    "contact": "联系我们",
+    "whatsappPrefix": "WhatsApp："
+  },
+  "ctaBand": {
+    "eyebrow": "下一步"
+  },
+  "home": {
+    "heroSince": "始于",
+    "inShortLabel": "简而言之",
+    "primaryCta": {
+      "label": "获取报价 / 询价",
+      "href": "/contact/#rfq"
+    },
+    "secondaryCta": {
+      "label": "浏览产品",
+      "href": "/products/"
+    }
+  },
+  "about": {
+    "breadcrumb": "关于我们",
+    "eyebrow": "关于 {brand}",
+    "primaryCta": {
+      "label": "开始沟通",
+      "href": "/contact/#rfq"
+    },
+    "secondaryCta": {
+      "label": "认证与合规",
+      "href": "/compliance/"
+    },
+    "factsAria": "公司概况",
+    "storyEyebrow": "我们的故事",
+    "capabilitiesEyebrow": "制造能力",
+    "capabilitiesHeading": "我们自主完成的工作",
+    "qualityEyebrow": "质量",
+    "marketsEyebrow": "出口市场",
+    "visitHeading": "到访或联系我们",
+    "contactLabels": {
+      "address": "地址",
+      "email": "邮箱",
+      "phone": "电话",
+      "hours": "工作时间",
+      "whatsapp": "WhatsApp"
+    }
+  },
+  "notFound": {
+    "errorCode": "错误 404",
+    "homeCta": {
+      "label": "返回首页",
+      "href": "/"
+    },
+    "productsCta": {
+      "label": "浏览产品",
+      "href": "/products/"
+    },
+    "contactCta": {
+      "label": "联系我们",
+      "href": "/contact/"
+    },
+    "guidesLink": "技术指南",
+    "faqLink": "常见问题"
+  },
+  "faq": {
+    "breadcrumb": "常见问题",
+    "topicsAria": "问题分类",
+    "primaryCta": {
+      "label": "咨询工程师",
+      "href": "/contact/#rfq"
+    },
+    "secondaryCta": {
+      "label": "阅读技术指南",
+      "href": "/guides/"
+    }
+  },
+  "productsIndex": {
+    "categoriesAria": "产品分类",
+    "modelSingular": "款型号",
+    "modelPlural": "款型号"
+  },
+  "categoryPage": {
+    "seeTheModel": "查看该型号",
+    "seeModels": "查看 {count} 款型号"
+  },
+  "productPage": {
+    "requestDatasheet": "索取规格书",
+    "downloadsLabel": "下载：",
+    "featuresHeading": "核心特点",
+    "specsHeading": "技术规格",
+    "specsIntro": "以下为标准配置参数。实际数值以确认图纸及所选材料的压力-温度额定值表为准。",
+    "applicationsHeading": "典型应用",
+    "certificationsHeading": "认证与标准",
+    "certificationsTextPrefix": "以下标识与标准适用于标准配置。证书编号与认证范围说明请参见",
+    "certificationsLinkLabel": "合规页面",
+    "certificationsTextSuffix": "。",
+    "documentsHeading": "资料下载",
+    "docMeta": "PDF 文件 — 在新标签页打开或下载",
+    "downloadLabel": "下载",
+    "contactEmailLabel": "邮箱：",
+    "contactPhoneLabel": "电话：",
+    "contactWhatsappLabel": "WhatsApp：",
+    "relatedHeading": "相关产品",
+    "bylineTeam": "由 {brand} 工程团队撰写",
+    "specsCaptionSuffix": "技术规格",
+    "compareSpecHeading": "参数"
+  },
+  "solutionsIndex": {
+    "readLink": "阅读解决方案"
+  },
+  "solutionPage": {
+    "eyebrow": "行业解决方案",
+    "industriesAria": "服务行业",
+    "statsHeading": "方案速览",
+    "productsHeading": "推荐产品"
+  },
+  "complianceIndex": {
+    "recordBadge": "记录",
+    "certificateNumber": "证书编号",
+    "validUntil": "有效期至",
+    "issuedBy": "签发机构",
+    "viewRecord": "查看认证记录",
+    "pdfCopy": "PDF 副本"
+  },
+  "complianceDetail": {
+    "eyebrow": "认证记录",
+    "cardTitle": "认证记录",
+    "downloadPrefix": "下载",
+    "lastReviewedPrefix": "最近审核",
+    "documentReferenceLabel": "文件参考编号",
+    "recordLabels": {
+      "certificate": "证书",
+      "certificateNumber": "证书编号",
+      "issuedBy": "签发机构",
+      "validFrom": "生效日期",
+      "validUntil": "有效期至",
+      "scope": "认证范围"
+    },
+    "documentsHeading": "文件",
+    "coveredHeading": "覆盖产品",
+    "promo": {
+      "title": "投标需要这份证书？",
+      "text": "请发送项目名称与所需文件清单，我们将准备对应的证书副本与检测报告样本。",
+      "buttonLabel": "索取文件",
+      "buttonHref": "/contact/#rfq",
+      "secondaryLabel": "全部认证记录",
+      "secondaryHref": "/compliance/"
+    }
+  },
+  "guidesIndex": {
+    "readLink": "阅读指南"
+  },
+  "guidePage": {
+    "byline": "由 {brand} 工程团队撰写",
+    "topicsAria": "主题",
+    "backLink": "返回全部指南",
+    "productsHeading": "本指南提到的产品"
+  },
+  "contact": {
+    "breadcrumb": "联系我们",
+    "formHeading": "发送询价",
+    "formIntro": "只需填写邮箱即可开始，其余均为选填。线表、图纸等附件可在提交后通过邮件发送。",
+    "labels": {
+      "name": "姓名",
+      "company": "公司",
+      "email": "企业邮箱",
+      "phone": "电话 / WhatsApp",
+      "country": "国家或目的港",
+      "intent": "询价类型",
+      "product": "意向产品",
+      "quantity": "数量",
+      "message": "需求说明",
+      "messageOptional": "（选填）",
+      "source": "您如何了解到我们？"
+    },
+    "placeholders": {
+      "name": "张先生",
+      "company": "公司或项目名称",
+      "email": "you@company.com",
+      "phone": "+86 138 0000 0000",
+      "country": "例如：德国汉堡",
+      "quantity": "例如：20 台，1 个订单项",
+      "message": "请说明容量、电压、应用场景、数量或其他关键信息，几句话即可。",
+      "productEmpty": "尚未确定 — 请帮我选型"
+    },
+    "intents": [
+      {
+        "value": "rfq",
+        "label": "获取报价 / 询价"
+      },
+      {
+        "value": "datasheet",
+        "label": "索取规格书"
+      },
+      {
+        "value": "technical",
+        "label": "技术咨询"
+      },
+      {
+        "value": "other",
+        "label": "其他"
+      }
+    ],
+    "honeypotLabel": "请勿填写此字段",
+    "consent": "我同意 {brand} 使用以上信息回复我的询价。",
+    "submitLabel": "提交询价",
+    "preferEmail": "更习惯邮件？请发送至",
+    "fallbackTitle": "您的询价已准备好，可通过邮件发送",
+    "fallbackBody": "如果在线表单未能送达，您的填写内容已生成发送至 {email} 的邮件草稿。打开草稿并点击发送即可，信息不会丢失。",
+    "fallbackOpenLabel": "打开邮件草稿",
+    "fallbackCopyLabel": "复制询价内容",
+    "fallbackCopiedLabel": "已复制到剪贴板",
+    "fallbackCopyFailedLabel": "请选中上方文本并手动复制",
+    "fallbackDirectWrite": "您也可以直接写信至 {email}。",
+    "detailsHeading": "联系方式",
+    "detailsTags": {
+      "email": "邮箱",
+      "phone": "电话",
+      "whatsapp": "WhatsApp",
+      "factory": "工厂"
+    },
+    "detailsEmailNote": "销售与询价邮箱",
+    "whatsappButton": "通过 WhatsApp 联系我们",
+    "nextStepsHeading": "接下来会发生什么",
+    "usefulPagesHeading": "提交前可先查阅",
+    "messages": {
+      "emailRequired": "请填写您的邮箱地址，以便我们回复。",
+      "emailInvalid": "邮箱格式似乎不正确，请检查后重试。",
+      "notConfigured": "在线表单尚未配置完成，您的询价已生成下方的邮件草稿。",
+      "sending": "正在发送您的询价……",
+      "success": "感谢您的询价，我们已收到并会在一个工作日内回复。",
+      "failed": "表单自动发送失败。您的询价已生成下方的邮件草稿，也可直接发送邮件至 {email}。"
+    },
+    "sourceOptions": [
+      {
+        "value": "",
+        "label": "请选择（选填）"
+      },
+      {
+        "value": "Google search",
+        "label": "Google 搜索"
+      },
+      {
+        "value": "Bing or other search engine",
+        "label": "必应或其他搜索引擎"
+      },
+      {
+        "value": "AI assistant (ChatGPT, Perplexity, Gemini)",
+        "label": "AI 助手（ChatGPT、Perplexity、Gemini）"
+      },
+      {
+        "value": "LinkedIn",
+        "label": "LinkedIn"
+      },
+      {
+        "value": "YouTube",
+        "label": "YouTube"
+      },
+      {
+        "value": "B2B marketplace (Alibaba, Made-in-China)",
+        "label": "B2B 平台（阿里巴巴、中国制造网）"
+      },
+      {
+        "value": "Referral or existing customer",
+        "label": "老客户或转介绍"
+      },
+      {
+        "value": "Trade show or exhibition",
+        "label": "展会"
+      },
+      {
+        "value": "Other",
+        "label": "其他"
+      }
+    ]
+  }
+}

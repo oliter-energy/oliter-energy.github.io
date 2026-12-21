@@ -1,0 +1,9 @@
+---
+import Faq from '@/views/Faq.astro';
+import { TRANSLATED_LOCALES, localeDef } from '@/lib/i18n';
+
+export function getStaticPaths() {
+  return TRANSLATED_LOCALES.map((code) => ({ params: { lang: localeDef(code).segment } }));
+}
+---
+<Faq />

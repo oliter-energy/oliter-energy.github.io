@@ -7,14 +7,19 @@ import {
   getCompliance,
   getGuides,
   productsInCategory,
+  solutionSlug,
 } from '@/lib/content';
 import { absUrl, isoDate } from '@/lib/seo';
+import { LOCALE_DEFS, localePath } from '@/lib/i18n';
 
 interface SitemapEntry {
-  loc: string;
+  /** Locale-independent base path, e.g. "/products/foo/". */
+  base: string;
   lastmod: string;
   changefreq: 'daily' | 'weekly' | 'monthly' | 'yearly';
   priority: number;
+  /** Translated core page: listed in every active locale with hreflang alternates. */
+  translated: boolean;
 }
 
 function latest(dates: (Date | string | undefined)[], fallback: string): string {
@@ -37,7 +42,9 @@ function escapeXml(value: string): string {
 
 /**
  * Sitemap contains ONLY published, indexable (noindex=false) pages.
- * Drafts, 404 pages and any noindex landing pages are excluded by construction.
+ * Translated core pages are emitted once per active locale (en at the root,
+ * es at /es/, zh-CN at /zh/), each with xhtml:link alternates including x-default.
+ * English-only pages (guides, compliance) are emitted once without alternates.
  */
 export const GET: APIRoute = async () => {
   const siteLastmod = site.lastmod;
@@ -47,98 +54,123 @@ export const GET: APIRoute = async () => {
   const guides = (await getGuides()).filter((g) => !g.data.noindex);
 
   const entries: SitemapEntry[] = [];
+  const add = (entry: SitemapEntry) => entries.push(entry);
 
-  entries.push({ loc: absUrl('/'), lastmod: siteLastmod, changefreq: 'weekly', priority: 1.0 });
+  add({ base: '/', lastmod: siteLastmod, changefreq: 'weekly', priority: 1.0, translated: true });
 
-  entries.push({
-    loc: absUrl('/products/'),
+  add({
+    base: '/products/',
     lastmod: latest(products.map((p) => p.data.lastmod), siteLastmod),
     changefreq: 'weekly',
     priority: 0.9,
+    translated: true,
   });
   for (const category of categories) {
     const inCategory = productsInCategory(products, category.slug);
-    entries.push({
-      loc: absUrl(`/products/category/${category.slug}/`),
+    add({
+      base: `/products/category/${category.slug}/`,
       lastmod: latest(inCategory.map((p) => p.data.lastmod), siteLastmod),
       changefreq: 'weekly',
       priority: 0.8,
+      translated: true,
     });
   }
   for (const product of products) {
-    entries.push({
-      loc: absUrl(`/products/${product.data.slug}/`),
+    add({
+      base: `/products/${product.data.slug}/`,
       lastmod: isoDate(product.data.lastmod),
       changefreq: 'monthly',
       priority: 0.8,
+      translated: true,
     });
   }
 
-  entries.push({
-    loc: absUrl('/solutions/'),
+  add({
+    base: '/solutions/',
     lastmod: latest(solutions.map((s) => s.data.lastmod), siteLastmod),
     changefreq: 'monthly',
     priority: 0.8,
+    translated: true,
   });
   for (const solution of solutions) {
-    entries.push({
-      loc: absUrl(`/solutions/${solution.id}/`),
+    add({
+      base: `/solutions/${solutionSlug(solution)}/`,
       lastmod: isoDate(solution.data.lastmod),
       changefreq: 'monthly',
       priority: 0.7,
+      translated: true,
     });
   }
 
-  entries.push({
-    loc: absUrl('/compliance/'),
+  add({
+    base: '/compliance/',
     lastmod: latest(compliance.map((c) => c.data.lastmod), siteLastmod),
     changefreq: 'monthly',
     priority: 0.7,
+    translated: false,
   });
   for (const item of compliance) {
-    entries.push({
-      loc: absUrl(`/compliance/${item.id}/`),
+    add({
+      base: `/compliance/${item.id}/`,
       lastmod: isoDate(item.data.lastmod),
       changefreq: 'monthly',
       priority: 0.6,
+      translated: false,
     });
   }
 
-  entries.push({
-    loc: absUrl('/guides/'),
+  add({
+    base: '/guides/',
     lastmod: latest(guides.map((g) => g.data.lastmod), siteLastmod),
     changefreq: 'weekly',
     priority: 0.8,
+    translated: false,
   });
   for (const guide of guides) {
-    entries.push({
-      loc: absUrl(`/guides/${guide.id}/`),
+    add({
+      base: `/guides/${guide.id}/`,
       lastmod: isoDate(guide.data.lastmod),
       changefreq: 'monthly',
       priority: 0.7,
+      translated: false,
     });
   }
 
-  entries.push({ loc: absUrl('/about/'), lastmod: siteLastmod, changefreq: 'yearly', priority: 0.6 });
-  entries.push({ loc: absUrl('/faq/'), lastmod: siteLastmod, changefreq: 'monthly', priority: 0.6 });
-  entries.push({ loc: absUrl('/contact/'), lastmod: siteLastmod, changefreq: 'yearly', priority: 0.7 });
-  entries.push({ loc: absUrl('/privacy/'), lastmod: siteLastmod, changefreq: 'yearly', priority: 0.3 });
+  add({ base: '/about/', lastmod: siteLastmod, changefreq: 'yearly', priority: 0.6, translated: true });
+  add({ base: '/faq/', lastmod: siteLastmod, changefreq: 'monthly', priority: 0.6, translated: true });
+  add({ base: '/contact/', lastmod: siteLastmod, changefreq: 'yearly', priority: 0.7, translated: true });
+  add({ base: '/privacy/', lastmod: siteLastmod, changefreq: 'yearly', priority: 0.3, translated: true });
 
-  // Defensive: never emit duplicates even if content is misconfigured.
+  const xmlBlocks: string[] = [];
   const seen = new Set<string>();
-  const unique = entries.filter((entry) => {
-    if (seen.has(entry.loc)) return false;
-    seen.add(entry.loc);
-    return true;
-  });
+  for (const entry of entries) {
+    const locales = entry.translated ? LOCALE_DEFS : [LOCALE_DEFS[0]];
+    const alternates = entry.translated
+      ? [
+          ...LOCALE_DEFS.map((d) => ({ hreflang: d.hreflang, href: absUrl(localePath(entry.base, d.code)) })),
+          { hreflang: 'x-default', href: absUrl(entry.base) },
+        ]
+      : [];
+    for (const def of locales) {
+      const loc = absUrl(localePath(entry.base, def.code));
+      if (seen.has(loc)) continue;
+      seen.add(loc);
+      const links = alternates
+        .map(
+          (alt) =>
+            `    <xhtml:link rel="alternate" hreflang="${escapeXml(alt.hreflang)}" href="${escapeXml(alt.href)}"/>`,
+        )
+        .join('\n');
+      xmlBlocks.push(
+        `  <url>\n    <loc>${escapeXml(loc)}</loc>\n${links ? links + '\n' : ''}    <lastmod>${entry.lastmod}</lastmod>\n    <changefreq>${entry.changefreq}</changefreq>\n    <priority>${entry.priority.toFixed(1)}</priority>\n  </url>`,
+      );
+    }
+  }
 
   const body = [
     '<?xml version="1.0" encoding="UTF-8"?>',
-    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
-    ...unique.map(
-      (entry) =>
-        `  <url>\n    <loc>${escapeXml(entry.loc)}</loc>\n    <lastmod>${entry.lastmod}</lastmod>\n    <changefreq>${entry.changefreq}</changefreq>\n    <priority>${entry.priority.toFixed(1)}</priority>\n  </url>`,
-    ),
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">',
+    ...xmlBlocks,
     '</urlset>',
     '',
   ].join('\n');

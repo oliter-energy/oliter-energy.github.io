@@ -97,22 +97,23 @@ export function organizationLd() {
   };
 }
 
-export function websiteLd() {
+export function websiteLd(inLanguage: string = 'en') {
   return {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
     '@id': `${SITE_URL}/#website`,
     name: site.brand,
     url: `${SITE_URL}/`,
-    inLanguage: 'en',
+    inLanguage,
     publisher: { '@id': `${SITE_URL}/#organization` },
   };
 }
 
-export function faqLd(faq: { question: string; answer: string }[]) {
+export function faqLd(faq: { question: string; answer: string }[], inLanguage?: string) {
   return {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
+    ...(inLanguage ? { inLanguage } : {}),
     mainEntity: faq.map((item) => ({
       '@type': 'Question',
       name: item.question,
@@ -134,6 +135,8 @@ export interface ProductLdInput {
   sku?: string;
   /** ISO date (YYYY-MM-DD) of the last content revision. */
   dateModified?: string;
+  /** BCP 47 language of the localized product copy (omitted for the default English source). */
+  inLanguage?: string;
 }
 
 export function productLd(p: ProductLdInput) {
@@ -151,6 +154,7 @@ export function productLd(p: ProductLdInput) {
     manufacturer: { '@id': `${SITE_URL}/#organization` },
     ...(p.sku ? { sku: p.sku, mpn: p.sku } : {}),
     ...(p.dateModified ? { dateModified: p.dateModified } : {}),
+    ...(p.inLanguage ? { inLanguage: p.inLanguage } : {}),
     additionalProperty: p.specs.map((s) => ({
       '@type': 'PropertyValue',
       name: s.label,
@@ -195,7 +199,7 @@ export function techArticleLd(input: {
   };
 }
 
-export function webPageLd(input: { url: string; name: string; description: string; date?: string }) {
+export function webPageLd(input: { url: string; name: string; description: string; date?: string; inLanguage?: string }) {
   return {
     '@context': 'https://schema.org',
     '@type': 'WebPage',
@@ -203,7 +207,7 @@ export function webPageLd(input: { url: string; name: string; description: strin
     url: absUrl(input.url),
     name: input.name,
     description: input.description,
-    inLanguage: 'en',
+    inLanguage: input.inLanguage ?? 'en',
     isPartOf: { '@id': `${SITE_URL}/#website` },
     about: { '@id': `${SITE_URL}/#organization` },
     dateModified: input.date,

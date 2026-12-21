@@ -1,6 +1,6 @@
 ---
 import '@/styles/global.css';
-import site from '@/data/site.json';
+import baseSite from '@/data/site.json';
 import SeoHead from '@/components/SeoHead.astro';
 import JsonLd from '@/components/JsonLd.astro';
 import Header from '@/components/Header.astro';
@@ -8,14 +8,24 @@ import Footer from '@/components/Footer.astro';
 import OpenTracker from '@/components/OpenTracker.astro';
 import Analytics from '@/components/Analytics.astro';
 import { organizationLd, breadcrumbLd, websiteLd } from '@/lib/seo';
-import { ui } from '@/lib/ui';
+import { localeFromPath, localeDef, getSite, getUi, LOCALE_DEFS } from '@/lib/i18n';
 
-const tracking = ((site as any).tracking ?? {}) as { enabled?: boolean; endpoint?: string };
+const locale = localeFromPath(Astro.url.pathname);
+const def = localeDef(locale);
+const site = getSite(locale);
+const ui = getUi(locale);
+/** Locale code -> localized home path, used by the remembered-preference redirect. */
+const LOCALE_HOME = Object.fromEntries(
+  LOCALE_DEFS.filter((d) => d.segment).map((d) => [d.code, `/${d.segment}/`]),
+);
+
+const tracking = ((baseSite as any).tracking ?? {}) as { enabled?: boolean; endpoint?: string };
 const trackingActive = tracking.enabled === true && String(tracking.endpoint ?? '').trim() !== '';
 
 interface Props {
   title: string;
   description: string;
+  /** Locale-independent base path (e.g. "/products/foo/"); SeoHead prefixes the current locale. */
   canonicalPath?: string | null;
   noindex?: boolean;
   ogType?: 'website' | 'article' | 'product';
@@ -36,15 +46,15 @@ const {
 } = Astro.props;
 
 const cssVars = [
-  `--brand:${site.theme.brand}`,
-  `--brand-dark:${site.theme.brandDark}`,
-  `--accent:${site.theme.accent}`,
-  `--accent-warm:${site.theme.accentWarm}`,
+  `--brand:${baseSite.theme.brand}`,
+  `--brand-dark:${baseSite.theme.brandDark}`,
+  `--accent:${baseSite.theme.accent}`,
+  `--accent-warm:${baseSite.theme.accentWarm}`,
 ].join(';');
 ---
 
 <!doctype html>
-<html lang="en" style={cssVars}>
+<html lang={def.htmlLang} dir={def.dir} style={cssVars}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -59,13 +69,13 @@ const cssVars = [
     <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
     <meta name="generator" content={Astro.generator} />
     {
-      site.googleSiteVerification && (
-        <meta name="google-site-verification" content={site.googleSiteVerification} />
+      baseSite.googleSiteVerification && (
+        <meta name="google-site-verification" content={baseSite.googleSiteVerification} />
       )
     }
     {
-      site.bingSiteVerification && (
-        <meta name="msvalidate.01" content={site.bingSiteVerification} />
+      baseSite.bingSiteVerification && (
+        <meta name="msvalidate.01" content={baseSite.bingSiteVerification} />
       )
     }
   </head>
@@ -78,13 +88,13 @@ const cssVars = [
     </a>
 
     {
-      site.demoMode && (
+      baseSite.demoMode && (
         <div class="bg-brand-dark text-white" role="note" data-demo-banner>
           <div class="wrap flex items-start gap-2 py-2 text-[0.72rem] leading-snug text-slate-200 sm:items-center">
             <span class="mt-0.5 shrink-0 rounded bg-accent px-1.5 py-0.5 text-[0.62rem] font-bold uppercase tracking-wider text-white sm:mt-0">
               {ui.common.demoLabel}
             </span>
-            <span>{site.demoNotice}</span>
+            <span>{baseSite.demoNotice}</span>
           </div>
         </div>
       )
@@ -102,13 +112,13 @@ const cssVars = [
     <Analytics />
 
     <JsonLd data={organizationLd()} />
-    {includeWebsite && <JsonLd data={websiteLd()} />}
+    {includeWebsite && <JsonLd data={websiteLd(locale)} />}
     {breadcrumbs && breadcrumbs.length > 1 && <JsonLd data={breadcrumbLd(breadcrumbs)} />}
     {jsonLd.map((item) => <JsonLd data={item} />)}
 
-    <script>
-      const toggle = document.querySelector<HTMLButtonElement>('[data-nav-toggle]');
-      const panel = document.querySelector<HTMLElement>('[data-nav-panel]');
+    <script is:inline define:vars={{ LOCALE_HOME }}>
+      const toggle = document.querySelector('[data-nav-toggle]');
+      const panel = document.querySelector('[data-nav-panel]');
       if (toggle && panel) {
         toggle.addEventListener('click', () => {
           const isHidden = panel.hasAttribute('hidden');
@@ -116,6 +126,31 @@ const cssVars = [
           else panel.setAttribute('hidden', '');
           toggle.setAttribute('aria-expanded', String(isHidden));
         });
+      }
+
+      // Remember an explicit language choice from the header switcher. On the default
+      // (English) homepage a returning visitor is taken to the locale they chose earlier;
+      // there is no IP/browser auto-detection, so first-time visitors always see English.
+      const LOCALE_KEY = 'oe:locale';
+      document.querySelectorAll('a[data-locale-switch]').forEach((link) => {
+        link.addEventListener('click', () => {
+          try {
+            window.localStorage.setItem(LOCALE_KEY, link.dataset.localeSwitch || 'en');
+          } catch {
+            /* storage may be blocked; the link still works */
+          }
+        });
+      });
+      try {
+        const path = window.location.pathname;
+        const current = document.documentElement.lang || 'en';
+        const saved = window.localStorage.getItem(LOCALE_KEY);
+        if ((path === '/' || path === '') && current === 'en' && saved && saved !== 'en') {
+          const target = LOCALE_HOME[saved] || '/';
+          if (target !== '/') window.location.replace(target);
+        }
+      } catch {
+        /* ignore */
       }
     </script>
   </body>

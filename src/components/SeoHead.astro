@@ -1,11 +1,15 @@
 ---
 import site from '@/data/site.json';
-import { absUrl } from '@/lib/seo';
+import { absUrl, normalizePath } from '@/lib/seo';
+import { localeFromPath, localeDef, isTranslatedBase, translatedAlternates } from '@/lib/i18n';
 
 interface Props {
   title: string;
   description: string;
-  /** undefined = current path; null = omit canonical (used by 404). */
+  /**
+   * Locale-independent base path (e.g. "/products/foo/") for indexable pages;
+   * undefined = current path; null = omit canonical (used by 404).
+   */
   canonicalPath?: string | null;
   noindex?: boolean;
   ogType?: 'website' | 'article' | 'product';
@@ -21,8 +25,19 @@ const {
   ogImage = site.ogImage.path,
 } = Astro.props;
 
-const canonical = canonicalPath === null ? null : absUrl(canonicalPath ?? Astro.url.pathname);
+const locale = localeFromPath(Astro.url.pathname);
+const def = localeDef(locale);
+const basePath = canonicalPath === undefined ? Astro.url.pathname : canonicalPath;
+const showCanonical = basePath !== null && !noindex;
+const prefix = def.segment ? `/${def.segment}` : '';
+const canonical = basePath === null ? null : absUrl(prefix + normalizePath(basePath));
 const ogImageUrl = absUrl(ogImage);
+
+// Only core pages that exist in every active locale advertise hreflang alternates.
+// English-only pages (guides, compliance, 404) keep a single self-referencing hreflang.
+const translated = basePath !== null && isTranslatedBase(basePath);
+const alternates = translated ? translatedAlternates(basePath as string) : null;
+const selfHreflang = def.hreflang;
 ---
 
 <title>{title}</title>
@@ -31,8 +46,13 @@ const ogImageUrl = absUrl(ogImage);
 {noindex
   ? <meta name="robots" content="noindex, follow" />
   : <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />}
-{canonical && !noindex && <link rel="alternate" hreflang="en" href={canonical} />}
-{canonical && !noindex && <link rel="alternate" hreflang="x-default" href={canonical} />}
+{
+  showCanonical && alternates && alternates.map((alt) => (
+    <link rel="alternate" hreflang={alt.hreflang} href={alt.href} />
+  ))
+}
+{showCanonical && !alternates && <link rel="alternate" hreflang={selfHreflang} href={canonical} />}
+{showCanonical && !alternates && <link rel="alternate" hreflang="x-default" href={canonical} />}
 <meta name="theme-color" content={site.theme.brand} />
 
 <meta property="og:site_name" content={site.legalName} />
@@ -44,7 +64,12 @@ const ogImageUrl = absUrl(ogImage);
 <meta property="og:image:width" content={String(site.ogImage.width)} />
 <meta property="og:image:height" content={String(site.ogImage.height)} />
 <meta property="og:image:alt" content={site.ogImage.alt} />
-<meta property="og:locale" content="en_US" />
+<meta property="og:locale" content={def.ogLocale} />
+{
+  translated && alternates && alternates.filter((alt) => alt.code !== locale && alt.hreflang !== 'x-default').map((alt) => (
+    <meta property="og:locale:alternate" content={localeDef(alt.code).ogLocale} />
+  ))
+}
 
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content={title} />

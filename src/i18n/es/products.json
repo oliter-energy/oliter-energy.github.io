@@ -1,0 +1,1239 @@
+{
+  "specLabels": {
+    "Energy-type Configurations": "Configuraciones de tipo energía",
+    "Power-type Configurations": "Configuraciones de tipo potencia",
+    "Rated Grid Voltage": "Tensión de red nominal",
+    "Allowed Grid Voltage Range": "Rango de tensión de red permitido",
+    "Rated Grid Frequency": "Frecuencia de red nominal",
+    "Allowed Frequency Range": "Rango de frecuencia permitido",
+    "Output Connection": "Conexión de salida",
+    "Voltage Total Harmonic Distortion": "Distorsión armónica total de tensión",
+    "Current Total Harmonic Distortion": "Distorsión armónica total de corriente",
+    "Energy Conversion Efficiency": "Eficiencia de conversión de energía",
+    "Cooling Method": "Método de refrigeración",
+    "Operating Temperature": "Temperatura de funcionamiento",
+    "Recommended Storage Temperature": "Temperatura de almacenamiento recomendada",
+    "Relative Humidity": "Humedad relativa",
+    "Installation": "Instalación",
+    "Cycle Life": "Vida útil (ciclos)",
+    "Battery Type": "Tipo de batería",
+    "Model Reference": "Modelo de referencia",
+    "Nominal Voltage": "Tensión nominal",
+    "Rated Capacity": "Capacidad nominal",
+    "Rated Energy": "Energía nominal",
+    "Charge Cut-off Voltage": "Tensión de corte de carga",
+    "Discharge Cut-off Voltage": "Tensión de corte de descarga",
+    "Max. Charge / Discharge Rate": "Tasa máx. de carga / descarga",
+    "Internal Resistance": "Resistencia interna",
+    "Dimensions (L × W × H)": "Dimensiones (L × An × Al)",
+    "Weight": "Peso",
+    "Nominal Capacity": "Capacidad nominal",
+    "Energy": "Energía",
+    "Internal Resistance (AC)": "Resistencia interna (CA)",
+    "Self-discharge": "Autodescarga",
+    "Charge Voltage": "Tensión de carga",
+    "Charge Mode": "Modo de carga",
+    "Charge Current": "Corriente de carga",
+    "Continuous Discharge Current": "Corriente de descarga continua",
+    "Max. Pulse Current": "Corriente máxima de pulso",
+    "Temperature Range": "Rango de temperatura",
+    "IP Class / Case": "Clase IP / Carcasa",
+    "Dimensions": "Dimensiones",
+    "Weight / Terminal": "Peso / Terminal",
+    "Fast Charging": "Carga rápida",
+    "Monitoring": "Monitorización",
+    "Protection": "Protección",
+    "Pack Formats": "Formatos de paquete",
+    "Model": "Modelo",
+    "Rated Output Power": "Potencia de salida nominal",
+    "Rated Energy Capacity": "Capacidad energética nominal",
+    "AC Output Frequency / Voltage": "Frecuencia / tensión de salida CA",
+    "Grid Type": "Tipo de red",
+    "Battery Operating Voltage": "Tensión de funcionamiento de la batería",
+    "Maximum Cycle Efficiency": "Eficiencia máxima de ciclo",
+    "System Communication": "Comunicación del sistema",
+    "Ambient Temperature": "Temperatura ambiente",
+    "Operating Altitude": "Altitud de funcionamiento",
+    "IP Rating": "Grado de protección IP",
+    "Corrosion Protection Level": "Nivel de protección anticorrosión",
+    "Dimensions (W × D × H)": "Dimensiones (An × Pr × Al)",
+    "PCS Rated Output Current": "Corriente de salida nominal del PCS",
+    "PCS Maximum Output Current": "Corriente máxima de salida del PCS",
+    "PCS Maximum Parallel Units": "Unidades máximas en paralelo del PCS",
+    "PCS Peak Power": "Potencia pico del PCS",
+    "PCS Power Factor": "Factor de potencia del PCS",
+    "PCS Current Harmonics": "Armónicos de corriente del PCS",
+    "PCS Operating Temperature": "Temperatura de funcionamiento del PCS",
+    "PCS Operating Humidity": "Humedad de funcionamiento del PCS",
+    "PCS Communication": "Comunicación del PCS",
+    "PCS Maximum Efficiency": "Eficiencia máxima del PCS",
+    "Cell Type": "Tipo de celda",
+    "Module Nominal Voltage": "Tensión nominal del módulo",
+    "Module Capacity": "Capacidad del módulo",
+    "Module Communication": "Comunicación del módulo",
+    "Module Dimensions (W × D × H)": "Dimensiones del módulo (An × Pr × Al)",
+    "Module Weight": "Peso del módulo",
+    "Battery Operating Temperature": "Temperatura de funcionamiento de la batería",
+    "Module Format": "Formato del módulo",
+    "Configuration": "Configuración",
+    "Operating Voltage Range": "Rango de tensión de funcionamiento",
+    "Max. Charge Current": "Corriente máxima de carga",
+    "Max. Discharge Current": "Corriente máxima de descarga",
+    "Discharge Temperature": "Temperatura de descarga",
+    "Charge Temperature": "Temperatura de carga",
+    "System Voltage Range": "Rango de tensión del sistema",
+    "Cell Construction": "Construcción de la celda",
+    "Energy Density": "Densidad energética",
+    "C-series Enclosure": "Recinto serie C",
+    "H-series Enclosure": "Recinto serie H",
+    "Thermal Options": "Opciones térmicas",
+    "Monitoring and Expansion": "Monitorización y ampliación",
+    "Vehicle Integration": "Integración en el vehículo",
+    "Enclosure Protection": "Protección del recinto"
+  },
+  "specValues": {
+    "85% to 110% of rated voltage": "85 % a 110 % de la tensión nominal",
+    "Three-phase four-wire": "Trifásica de cuatro hilos",
+    "≥ 90% (total system efficiency)": "≥ 90 % (eficiencia total del sistema)",
+    "Forced air cooling": "Refrigeración por aire forzado",
+    "< 90%, non-condensing": "< 90 %, sin condensación",
+    "Outdoor, 20 to 40 ft container, customised": "Exterior, contenedor de 20 a 40 ft, personalizado",
+    "≥ 3,000 cycles at 70% capacity": "≥ 3.000 ciclos al 70 % de capacidad",
+    "LiFePO4 (lithium-ion)": "LiFePO4 (ión-litio)",
+    "> 4,500 cycles at 0.5C and 80% DOD": "> 4.500 ciclos a 0.5C y 80 % DOD",
+    "< 3% per month": "< 3 % al mes",
+    "0.5C to 28.8 V, then 28.8 V at decreasing current to 0.02C (CC/CV)": "0.5C hasta 28,8 V, después 28,8 V con corriente decreciente hasta 0.02C (CC/CV)",
+    "100 A maximum": "Máximo 100 A",
+    "200 A for less than 5 seconds": "200 A durante menos de 5 segundos",
+    "Charge 0 to +55 °C; discharge -20 to +60 °C; storage -20 to +45 °C": "Carga de 0 a +55 °C; descarga de -20 a +60 °C; almacenamiento de -20 a +45 °C",
+    "IP65, ABS plastic case": "IP65, carcasa de plástico ABS",
+    "25 kg, M8 terminal": "25 kg, terminal M8",
+    "1.23 kWh · 265 × 170 × 150 mm · 8.5 kg · city e-moped and short commuting": "1,23 kWh · 265 × 170 × 150 mm · 8,5 kg · ciclomotor urbano y desplazamientos cortos",
+    "1.54 kWh · 300 × 180 × 155 mm · 10.8 kg · short delivery trips and extended range": "1,54 kWh · 300 × 180 × 155 mm · 10,8 kg · reparto de corta distancia y mayor autonomía",
+    "1.92 kWh · 320 × 190 × 170 mm · 13.2 kg · standard e-motorcycle and daily delivery": "1,92 kWh · 320 × 190 × 170 mm · 13,2 kg · motocicleta eléctrica estándar y reparto diario",
+    "2.56 kWh · 360 × 210 × 175 mm · 17 kg · long-range delivery": "2,56 kWh · 360 × 210 × 175 mm · 17 kg · reparto de larga distancia",
+    "2.3 kWh · 330 × 200 × 180 mm · 15.5 kg · entry high-speed e-motorcycle": "2,3 kWh · 330 × 200 × 180 mm · 15,5 kg · motocicleta eléctrica de alta velocidad de entrada",
+    "3.1 kWh · 360 × 220 × 190 mm · 20 kg · high-speed, long-range delivery": "3,1 kWh · 360 × 220 × 190 mm · 20 kg · reparto de alta velocidad y larga distancia",
+    "4 kWh · 450 × 230 × 200 mm · 24.5 kg · high-power high-speed and long-distance riding": "4 kWh · 450 × 230 × 200 mm · 24,5 kg · conducción de alta potencia, alta velocidad y larga distancia",
+    "4.6 kWh · 450 × 240 × 210 mm · 29 kg · high-performance modified motorcycles": "4,6 kWh · 450 × 240 × 210 mm · 29 kg · motocicletas modificadas de altas prestaciones",
+    "2C fast charge; about 1 hour to full (per manufacturer datasheet)": "Carga rápida 2C; aproximadamente 1 hora hasta carga completa (según la ficha técnica del fabricante)",
+    "Bluetooth app for state of charge, mileage and battery health status": "App Bluetooth para estado de carga, kilometraje y salud de la batería",
+    "BMS over-charge, over-discharge, over-current and temperature protection": "Protección BMS contra sobrecarga, sobredescarga, sobrecorriente y temperatura",
+    "Built-in or swappable pack options": "Opciones de paquete integrado o intercambiable",
+    "Liquid cooling with low-temperature heating": "Refrigeración líquida con calentamiento a baja temperatura",
+    "Ground mounted": "Montaje sobre suelo",
+    "1.1× rated power (110 kW)": "1,1× potencia nominal (110 kW)",
+    "-20 °C to +65 °C (derating above 45 °C)": "-20 °C a +65 °C (reducción de potencia por encima de 45 °C)",
+    "15% to 85%, non-condensing": "15 % a 85 %, sin condensación",
+    "Charge 0 °C to +55 °C; discharge -20 °C to +55 °C": "Carga de 0 °C a +55 °C; descarga de -20 °C a +55 °C",
+    "≥ 6,000 cycles at 25 ± 2 °C, 0.5C/0.5C, 70% EOL": "≥ 6.000 ciclos a 25 ± 2 °C, 0.5C/0.5C, 70 % EOL",
+    "19-inch standard rack modules, 3U height": "Módulos de rack estándar de 19 pulgadas, altura 3U",
+    "Up to 1000 V DC system design": "Diseño de sistema de hasta 1000 V DC",
+    "3.2 V 100 Ah square aluminium-cased cells": "Celdas de 3,2 V 100 Ah con carcasa cuadrada de aluminio",
+    "≥ 160 Wh/kg (datasheet rating)": "≥ 160 Wh/kg (valor nominal de la ficha técnica)",
+    "4,000 cycles at 100% SOC (laboratory condition)": "4.000 ciclos al 100 % SOC (condiciones de laboratorio)",
+    "19-inch standard rack, 3U height": "Rack estándar de 19 pulgadas, altura 3U",
+    "Liquid cooling/heating or air cooling; balanced system option": "Refrigeración líquida/calefacción o refrigeración por aire; opción de sistema equilibrado",
+    "Big-data backend, battery data FOTA, remote monitoring and dynamic capacity expansion": "Plataforma de big data, FOTA de datos de batería, monitorización remota y ampliación dinámica de capacidad",
+    "BMS communicates with the vehicle VCU for whole-vehicle control and safety protection": "El BMS se comunica con la VCU del vehículo para el control integral y la protección de seguridad",
+    "LiFePO4 (lithium-ion), 16S LiFePO4": "LiFePO4 (ión-litio), 16S LiFePO4",
+    "IP55, suitable for outdoor placement": "IP55, apto para instalación exterior"
+  },
+  "certifications": {
+    "CE / TUV certification per model": "Certificación CE / TUV por modelo",
+    "IEC 62619 test documentation on request": "Documentación de ensayo IEC 62619 bajo petición",
+    "UN 38.3 transport documentation": "Documentación de transporte UN 38.3",
+    "IEC 62133 test documentation on request": "Documentación de ensayo IEC 62133 bajo petición"
+  },
+  "attachments": {
+    "Datasheet (PDF)": "Ficha técnica (PDF)"
+  },
+  "items": {
+    "containerized-bess-mw": {
+      "title": "Sistema de almacenamiento de energía en baterías (BESS) contenedorizado — de 500 kWh a 2 MWh",
+      "seoTitle": "BESS contenedorizado 500 kWh–2 MWh | 20 y 40 ft | Oliter",
+      "metaDescription": "BESS contenedorizado Oliter: tipo energía 500 kWh–2 MWh o tipo potencia 250 kWh–1 MWh en contenedores de 20–40 ft, salida 380/220 V. Fichas y cotización.",
+      "summary": "El sistema de almacenamiento de energía en baterías (BESS) contenedorizado de Oliter integra bastidores de baterías, conversión de potencia, gestión de energía y refrigeración por aire forzado en un contenedor exterior de 20 a 40 ft. Los módulos de tipo energía abarcan de 50 kW / 500 kWh a 250 kW / 2 MWh; los de tipo potencia, de 250 kW / 250 kWh a 1 MW / 1 MWh. La salida trifásica, una eficiencia de sistema de al menos el 90 % y una vida de 3.000 ciclos lo hacen apto para proyectos de servicios públicos e industriales y comerciales.",
+      "highlights": [
+        "Configuraciones de tipo energía y de tipo potencia de 250 kWh a 2 MWh",
+        "Contenedor exterior de 20 a 40 ft personalizado según el sitio",
+        "Salida trifásica de cuatro hilos a 380/220 V o 480/220 V y 50/60 Hz",
+        "THD de tensión inferior al 3 % y THD de corriente inferior al 4,5 %",
+        "Refrigeración por aire forzado para funcionamiento de -20 °C a +60 °C",
+        "Vida útil de al menos 3.000 ciclos al 70 % de capacidad"
+      ],
+      "applications": [
+        "Firmeza de proyectos solares y eólicos a escala de servicios públicos",
+        "Reducción de picos en industria y comercio",
+        "Microrredes y sitios con red débil o islas",
+        "Energía de respaldo para polígonos industriales",
+        "Almacenamiento en campus de centros de datos"
+      ],
+      "faq": [
+        {
+          "question": "¿Cuál es la diferencia entre las configuraciones de tipo energía y de tipo potencia?",
+          "answer": "Las configuraciones de tipo energía combinan una potencia nominal menor con una mayor capacidad energética para descargas de 1 a 4 horas, como la reducción de picos y el desplazamiento de energía solar, por ejemplo 250 kW / 2 MWh. Las de tipo potencia combinan mayor potencia con menor duración, por ejemplo 1 MW / 1 MWh, para respaldo de alta potencia, soporte de frecuencia y cambios rápidos de carga."
+        },
+        {
+          "question": "¿Se puede personalizar el contenedor según el sitio y la red?",
+          "answer": "La ficha técnica indica instalación exterior en un contenedor personalizado de 20 a 40 ft, con salida de 380/220 V o 480/220 V y frecuencia de red de 50 Hz o 60 Hz. Envíe la temperatura ambiente del sitio, la altitud, la tensión de red y la capacidad necesaria para que Oliter confirme el diseño del contenedor y de la refrigeración."
+        },
+        {
+          "question": "¿Cuánta energía cabe en un contenedor BESS de 20 o 40 ft?",
+          "answer": "Oliter configura el BESS contenedorizado de 500 kWh a 2 MWh para servicio de tipo energía y de 250 kWh a 1 MWh para servicio de tipo potencia, en contenedores de 20 a 40 ft. Los módulos de tipo energía (de 50 kW / 500 kWh hasta 250 kW / 2 MWh) sirven para desplazamientos de dos a cuatro horas; los de tipo potencia (de 250 kW / 250 kWh hasta 1 MW / 1 MWh), para eventos breves de alta potencia como picos de demanda."
+        }
+      ],
+      "compare": {
+        "heading": "BESS contenedorizado vs gabinete FH-241 vs rack HV: de 20 kWh a 2 MWh",
+        "columns": [
+          "BESS contenedorizado Oliter",
+          "Gabinete FH-241 Oliter",
+          "Rack HV 204.8 V Oliter"
+        ],
+        "rows": [
+          {
+            "label": "Energía",
+            "values": [
+              "500 kWh–2 MWh (tipo energía); 250 kWh–1 MWh (tipo potencia)",
+              "241 kWh por gabinete",
+              "20,48 kWh por gabinete"
+            ]
+          },
+          {
+            "label": "Potencia",
+            "values": [
+              "50 kW–1 MW",
+              "100 kW (PCS incluido)",
+              "PCS o UPS externos"
+            ]
+          },
+          {
+            "label": "Formato",
+            "values": [
+              "Contenedor exterior de 20–40 ft",
+              "Gabinete, 1554 × 1315 × 2394 mm",
+              "Gabinete de 19 pulgadas, 600 × 600 × 1100 mm"
+            ]
+          },
+          {
+            "label": "Refrigeración",
+            "values": [
+              "Aire forzado",
+              "Refrigeración líquida",
+              "Pasiva / refrigeración de sala"
+            ]
+          },
+          {
+            "label": "Sitio típico",
+            "values": [
+              "Solar y eólica a escala de servicios públicos y microrredes",
+              "Instalaciones comerciales e industriales",
+              "Centros de datos y salas de equipos"
+            ]
+          }
+        ]
+      }
+    },
+    "drop-in-12-8v-100ah": {
+      "title": "Batería LiFePO4 12.8V 100Ah, reemplazo directo de plomo-ácido",
+      "seoTitle": "Batería LiFePO4 12.8V 100Ah reemplazo de plomo-ácido | Oliter",
+      "metaDescription": "Batería LiFePO4 de reemplazo directo Oliter 12.8V 100Ah: 1.280 Wh, 12 kg, 330×171×214 mm, carga a 14,2 V, corte a 11,2 V, carga y descarga 1.0C. Ver especificaciones.",
+      "summary": "La batería LiFePO4 de reemplazo directo Oliter 12.8 V 100 Ah sustituye un bloque de plomo-ácido estándar con 1.280 Wh de almacenamiento en una caja de 330 × 171 × 214 mm y 12 kg. Admite una corriente de carga de 1.0C y ofrece una descarga de 1.0C, con límites de carga de 14,2 V y de corte de 11,2 V. Se usa habitualmente en autocaravanas, instalaciones solares, pequeños UPS y carros de golf.",
+      "highlights": [
+        "Reemplazo directo de bloques de plomo-ácido de 12 V 100 Ah",
+        "Valores nominales de carga y descarga de 1.0C",
+        "Resistencia interna de 0,7 mΩ para una menor caída de tensión bajo carga",
+        "Caja de 12 kg con disposición estándar de terminales",
+        "Protección BMS contra sobrecarga, sobredescarga y sobrecorriente"
+      ],
+      "applications": [
+        "Baterías de habitáculo para autocaravanas y campers",
+        "Almacenamiento solar y eólico aislado de la red",
+        "Pequeños UPS y energía de respaldo",
+        "Carros de golf y vehículos utilitarios",
+        "Baterías marinas y de recreo"
+      ],
+      "faq": [
+        {
+          "question": "¿Puedo usar mi cargador de plomo-ácido actual con esta batería?",
+          "answer": "Solo si el cargador tiene un perfil LiFePO4 que limite la tensión de carga a 14,2 V y detenga la carga cuando la corriente disminuya. La carga de flotación o de ecualización convencional de plomo-ácido puede superar los límites de la batería. Compruebe primero los ajustes del cargador; si no es configurable, utilice un cargador compatible con LiFePO4."
+        },
+        {
+          "question": "¿Es seguro montar la batería en cualquier orientación?",
+          "answer": "La batería utiliza una caja sellada y puede montarse en la orientación permitida por el manual del producto y la normativa local. Fíjela para evitar movimientos, proteja los terminales y evite ubicaciones donde la caja pueda quedar sumergida o expuesta a calor constante. Respete los pares de apriete y las secciones de cable indicados en el manual."
+        },
+        {
+          "question": "¿Una batería LiFePO4 de 100 Ah equivale realmente a una de plomo-ácido de 100 Ah?",
+          "answer": "No en cuanto a energía utilizable. Una batería de plomo-ácido de 100 Ah solo debe descargarse hasta aproximadamente el 50 % de profundidad de descarga, por lo que ofrece unos 50 Ah útiles, mientras que el paquete LiFePO4 Oliter 12.8 V 100 Ah entrega cerca de sus 100 Ah completos (1.280 Wh). Además pesa 12 kg, menos de la mitad que un bloque AGM de 12 V comparable."
+        }
+      ],
+      "compare": {
+        "heading": "12.8 V 100 Ah vs 25.6 V 100 Ah vs 25.6 V 120 Ah: tres baterías de reemplazo directo Oliter",
+        "columns": [
+          "Oliter 12.8 V 100 Ah",
+          "Oliter 25.6 V 100 Ah",
+          "Oliter 25.6 V 120 Ah"
+        ],
+        "rows": [
+          {
+            "label": "Energía",
+            "values": [
+              "1.280 Wh",
+              "2.560 Wh",
+              "3.072 Wh"
+            ]
+          },
+          {
+            "label": "Sustituye a",
+            "values": [
+              "Un bloque de plomo-ácido de 12 V",
+              "Dos bloques de 12 V en un banco de 24 V",
+              "Un banco de ciclo profundo de 24 V"
+            ]
+          },
+          {
+            "label": "Valoración de carga / descarga",
+            "values": [
+              "1.0C / 1.0C",
+              "1.0C / 1.0C",
+              "Carga máx. 100 A; 100 A continuos, pulso de 200 A (≤5 s)"
+            ]
+          },
+          {
+            "label": "Peso",
+            "values": [
+              "12 kg",
+              "24 kg",
+              "25 kg (caja ABS IP65)"
+            ]
+          },
+          {
+            "label": "Uso típico",
+            "values": [
+              "Autocaravanas, pequeños UPS, carros de golf",
+              "Bancos de 24 V para autocaravanas y solar",
+              "Sillas de ruedas, scooters de movilidad, carros de golf"
+            ]
+          }
+        ]
+      }
+    },
+    "drop-in-25-6v-100ah": {
+      "title": "Batería LiFePO4 25.6V 100Ah, reemplazo directo de plomo-ácido",
+      "seoTitle": "Batería LiFePO4 25.6V 100Ah (reemplazo de plomo-ácido de 24V) | Oliter",
+      "metaDescription": "Batería LiFePO4 Oliter 25.6V 100Ah: reemplazo de plomo-ácido de 24V con 2,56 kWh, 530×207×215 mm, 24 kg, carga a 28,4 V, corte a 22,4 V, carga y descarga 1.0C.",
+      "summary": "La batería LiFePO4 Oliter 25.6 V 100 Ah ofrece 2.560 Wh en una caja de 530 × 207 × 215 mm y 24 kg como reemplazo directo de plomo-ácido de 24 V. Admite carga de 1.0C y descarga de 1.0C, con límites de carga de 28,4 V y de corte de 22,4 V. Los usuarios de autocaravanas, instalaciones solares, pequeños UPS y carros de golf pueden actualizar sin cambiar la tensión del sistema.",
+      "highlights": [
+        "2.560 Wh en una caja de reemplazo de plomo-ácido de 24 V",
+        "Valores nominales de carga y descarga de 1.0C",
+        "Resistencia interna de 0,7 mΩ para un suministro estable",
+        "Caja de 24 kg con huella de 530 × 207 × 215 mm",
+        "Protección BMS contra sobrecarga, sobredescarga y sobrecorriente"
+      ],
+      "applications": [
+        "Bancos de baterías para autocaravanas y campers",
+        "Almacenamiento solar y eólico",
+        "Sistemas de respaldo UPS pequeños",
+        "Carros de golf y carros de arrastre",
+        "Sistemas marinos y recreativos aislados de la red"
+      ],
+      "faq": [
+        {
+          "question": "¿Por qué elegir el modelo de 25.6 V 100 Ah en lugar de la versión de 120 Ah?",
+          "answer": "El modelo de 100 Ah es un paquete más ligero de 24 kg para cargas que no superan una descarga continua de 100 A. El de 120 Ah añade capacidad, una valoración de pulso de 200 A y una caja IP65. Elija la versión de 100 Ah cuando el tamaño de la caja, el peso o el presupuesto sean decisivos y la carga máxima sea moderada."
+        },
+        {
+          "question": "¿Cómo conecto la batería en un sistema de 24 V?",
+          "answer": "Es un único paquete de 25.6 V que sustituye a un bloque o cadena de plomo-ácido de 24 V de la misma tensión nominal. No lo conecte en serie con otro paquete de 25.6 V para obtener 48 V salvo que Oliter confirme la configuración. Compruebe el perfil LiFePO4 del cargador frente a los límites de carga de 28,4 V y de corte de 22,4 V."
+        },
+        {
+          "question": "¿Cuál es la diferencia entre baterías LiFePO4 de 24 V y de 25.6 V?",
+          "answer": "En la práctica ninguna: ambos nombres describen el mismo paquete LiFePO4 de ocho celdas. Ocho celdas de 3,2 V en serie dan 25,6 V nominales, mientras que 24 V se refiere a la tensión del sistema de plomo-ácido al que sustituye. Cargue a 28,4 V y fije el corte de descarga en 22,4 V, usando un perfil de carga LiFePO4 y no una etapa de ecualización de plomo-ácido de 24 V."
+        }
+      ],
+      "compare": {
+        "heading": "25.6 V 100 Ah vs 25.6 V 120 Ah vs 12.8 V 100 Ah: qué reemplazo directo encaja",
+        "columns": [
+          "Oliter 25.6 V 100 Ah",
+          "Oliter 25.6 V 120 Ah",
+          "Oliter 12.8 V 100 Ah"
+        ],
+        "rows": [
+          {
+            "label": "Energía",
+            "values": [
+              "2.560 Wh",
+              "3.072 Wh",
+              "1.280 Wh"
+            ]
+          },
+          {
+            "label": "Valoración de descarga",
+            "values": [
+              "1.0C (100 A) continuos",
+              "100 A continuos, pulso de 200 A (≤5 s)",
+              "1.0C (100 A) continuos"
+            ]
+          },
+          {
+            "label": "Peso",
+            "values": [
+              "24 kg",
+              "25 kg (caja ABS IP65)",
+              "12 kg"
+            ]
+          },
+          {
+            "label": "Uso típico",
+            "values": [
+              "Bancos de 24 V para autocaravanas y solar",
+              "Sillas de ruedas, scooters de movilidad, carros de golf",
+              "Autocaravanas, carros de golf, pequeños UPS"
+            ]
+          }
+        ]
+      }
+    },
+    "drop-in-25-6v-120ah": {
+      "title": "Batería LiFePO4 25.6V 120Ah, reemplazo directo de plomo-ácido",
+      "seoTitle": "Batería LiFePO4 25.6V 120Ah | 3,07 kWh, pulso de 200A | Oliter",
+      "metaDescription": "Batería LiFePO4 Oliter 25.6V 120Ah para sillas de ruedas y scooters: 3.072 Wh, descarga continua de 100 A y pulso de 200 A, más de 4.500 ciclos, caja ABS IP65.",
+      "summary": "La batería LiFePO4 Oliter 25.6 V 120 Ah entrega 3.072 Wh en una caja ABS IP65 como reemplazo de plomo-ácido de 24 V. Está valorada para una descarga continua de 100 A y un pulso de 200 A durante menos de cinco segundos, con más de 4.500 ciclos a 0.5C y 80 % de profundidad de descarga. Sus aplicaciones típicas incluyen sillas de ruedas, scooters de movilidad, almacenamiento solar, pequeños sistemas UPS y carros de golf.",
+      "highlights": [
+        "3,07 kWh en la huella de un reemplazo de plomo-ácido de 24 V",
+        "Descarga continua de 100 A y pulso de 200 A durante menos de 5 segundos",
+        "Más de 4.500 ciclos a 0.5C y 80 % de profundidad de descarga",
+        "Caja ABS IP65 para instalaciones exteriores, marinas y embarcadas",
+        "BMS integrado con protección contra sobrecarga, sobredescarga, sobrecorriente y temperatura"
+      ],
+      "applications": [
+        "Sillas de ruedas y scooters de movilidad",
+        "Almacenamiento de energía solar y eólica",
+        "Energía de respaldo para pequeños sistemas UPS",
+        "Carros de golf y buggies",
+        "Baterías de habitáculo para autocaravanas y embarcaciones"
+      ],
+      "faq": [
+        {
+          "question": "¿Qué diferencia al modelo de 25.6 V 120 Ah de la versión de 100 Ah?",
+          "answer": "El modelo de 120 Ah almacena 3.072 Wh, tiene una valoración de pulso de 200 A durante menos de cinco segundos y se fabrica en una caja ABS IP65 con terminales M8. El modelo de 25.6 V 100 Ah almacena 2.560 Wh con una tasa de carga y descarga de 1.0C. Elija la versión de 120 Ah para cargas de arranque más altas, como equipos de movilidad o inversores con picos de arranque."
+        },
+        {
+          "question": "¿Se puede cargar la batería con un cargador de plomo-ácido estándar de 24 V?",
+          "answer": "El cargador debe seguir un perfil LiFePO4: corriente constante hasta 28,8 V y después tensión constante a 28,8 V hasta que la corriente disminuya. Muchos cargadores de plomo-ácido usan tensiones de flotación o ecualización distintas, así que verifique los ajustes o utilice un cargador aprobado para baterías LiFePO4 de 8S. La corriente máxima de carga es de 100 A."
+        },
+        {
+          "question": "¿Qué tamaño de batería necesita una silla de ruedas eléctrica o un scooter de movilidad?",
+          "answer": "La mayoría de los scooters de 24 V y muchas sillas de ruedas eléctricas usan un paquete de 24 V o dos bloques de 12 V de 50–120 Ah, y los arranques en cuesta exigen una breve punta muy superior a la valoración continua. Busque al menos 100 A de descarga continua con una valoración de pulso de 200 A, protección BMS y una caja resistente a la humedad. El Oliter 25.6 V 120 Ah ofrece 100 A continuos, un pulso de 200 A (≤5 s) y una caja ABS IP65 con 25 kg."
+        }
+      ],
+      "compare": {
+        "heading": "25.6 V 120 Ah vs 25.6 V 100 Ah vs 12.8 V 100 Ah: adaptar la batería a la carga",
+        "columns": [
+          "Oliter 25.6 V 120 Ah",
+          "Oliter 25.6 V 100 Ah",
+          "Oliter 12.8 V 100 Ah"
+        ],
+        "rows": [
+          {
+            "label": "Energía",
+            "values": [
+              "3.072 Wh",
+              "2.560 Wh",
+              "1.280 Wh"
+            ]
+          },
+          {
+            "label": "Valoración de descarga",
+            "values": [
+              "100 A continuos, pulso de 200 A (≤5 s)",
+              "1.0C (100 A) continuos",
+              "1.0C (100 A) continuos"
+            ]
+          },
+          {
+            "label": "Caja y peso",
+            "values": [
+              "ABS IP65, 25 kg",
+              "24 kg",
+              "12 kg"
+            ]
+          },
+          {
+            "label": "Uso típico",
+            "values": [
+              "Sillas de ruedas, scooters de movilidad, carros de golf",
+              "Bancos de 24 V para autocaravanas y solar",
+              "Autocaravanas, carros de golf, pequeños UPS"
+            ]
+          }
+        ]
+      }
+    },
+    "e-motorcycle-battery": {
+      "title": "Paquete de baterías para motocicleta eléctrica",
+      "seoTitle": "Batería para motocicleta eléctrica 72V | 51,2V–76,8V | Oliter",
+      "metaDescription": "Paquetes de baterías Oliter para motocicleta eléctrica: de 51,2V 24Ah a 76,8V 60Ah, 1,23–4,6 kWh, carga rápida 2C, app Bluetooth y paquetes intercambiables para flotas de reparto.",
+      "summary": "Los paquetes de baterías Oliter para motocicleta eléctrica cubren ocho modelos desde 51,2 V 24 Ah (1,23 kWh) hasta 76,8 V 60 Ah (4,6 kWh), con pesos de 8,5 kg a 29 kg. Admiten carga rápida 2C, supervisión mediante app Bluetooth y protección BMS contra sobrecarga, sobredescarga y sobrecorriente. Los formatos integrado e intercambiable se adaptan a ciclomotores urbanos, flotas de reparto y motocicletas de alta velocidad.",
+      "highlights": [
+        "Ocho modelos desde 51,2 V 24 Ah hasta 76,8 V 60 Ah",
+        "Carga rápida 2C, aproximadamente una hora hasta carga completa según la ficha técnica",
+        "App Bluetooth para estado de carga, kilometraje y salud de la batería",
+        "Protección BMS contra sobrecarga, sobredescarga, sobrecorriente y fallos de temperatura",
+        "Formatos integrado e intercambiable para reparto y uso en flotas",
+        "Construcción resistente al agua y al polvo"
+      ],
+      "applications": [
+        "Ciclomotores eléctricos urbanos y desplazamientos diarios",
+        "Flotas de reparto de comida y mensajería",
+        "Desplazamientos de larga distancia",
+        "Motocicletas eléctricas de alta velocidad",
+        "Operaciones de flota con intercambio de baterías"
+      ],
+      "faq": [
+        {
+          "question": "¿Cómo elijo la tensión y la capacidad adecuadas para mi scooter?",
+          "answer": "Haga coincidir primero la tensión del paquete con el controlador y la potencia del motor: 51,2 V para ciclomotores urbanos, 64 V para motocicletas eléctricas estándar y 76,8 V para modelos de alta velocidad. Después elija la capacidad según la autonomía diaria y el tiempo de carga. La tabla de especificaciones indica dimensiones y peso de cada paquete para confirmar el hueco de la batería."
+        },
+        {
+          "question": "¿Qué significa en la práctica la carga rápida 2C?",
+          "answer": "A 2C el paquete se carga en aproximadamente una hora si se combina con un cargador compatible y una refrigeración adecuada de las celdas, según la ficha técnica del fabricante. La carga rápida debe mantenerse dentro de los límites de temperatura del BMS, y la carga diaria a menor tasa suele favorecer una vida útil más larga. Utilice solo cargadores aprobados para la tensión y la química del paquete."
+        },
+        {
+          "question": "¿Cuánta autonomía tiene un paquete de 76,8 V 60 Ah?",
+          "answer": "La autonomía depende de la velocidad, el peso del conductor y el terreno. Como referencia de planificación, un paquete de 4,6 kWh (76,8 V × 60 Ah) suele recorrer unos 60–90 km en uso urbano mixto a 45–60 km/h, y menos a alta velocidad sostenida. Un paquete de 51,2 V 24 Ah (1,23 kWh) sirve para desplazamientos cortos de unos 20–30 km. Solicite los Wh/km a su velocidad objetivo y reserve un 20 %."
+        }
+      ],
+      "compare": {
+        "heading": "Paquetes Oliter para motocicleta eléctrica: modelos de entrada, reparto y alta velocidad",
+        "columns": [
+          "51,2 V 24 Ah (entrada)",
+          "64 V 40 Ah (reparto)",
+          "76,8 V 60 Ah (alta velocidad)"
+        ],
+        "rows": [
+          {
+            "label": "Energía",
+            "values": [
+              "1,23 kWh",
+              "2,56 kWh",
+              "4,6 kWh"
+            ]
+          },
+          {
+            "label": "Dimensiones (L × A × Al)",
+            "values": [
+              "265 × 170 × 150 mm",
+              "360 × 210 × 175 mm",
+              "450 × 240 × 210 mm"
+            ]
+          },
+          {
+            "label": "Peso",
+            "values": [
+              "8,5 kg",
+              "17 kg",
+              "29 kg"
+            ]
+          },
+          {
+            "label": "Uso típico",
+            "values": [
+              "Ciclomotor urbano, desplazamientos cortos",
+              "Reparto de larga distancia",
+              "Motocicletas modificadas de altas prestaciones"
+            ]
+          },
+          {
+            "label": "Formato",
+            "values": [
+              "Integrado o intercambiable",
+              "Integrado o intercambiable",
+              "Integrado o intercambiable"
+            ]
+          }
+        ]
+      }
+    },
+    "fh-241-liquid-cooled-cabinet": {
+      "title": "Gabinete de almacenamiento de energía refrigerado por líquido FH-241 — 100 kW / 241 kWh",
+      "seoTitle": "Gabinete BESS refrigerado por líquido 100kW 241kWh | FH-241 | Oliter",
+      "metaDescription": "Gabinete refrigerado por líquido Oliter FH-241: 100 kW / 241 kWh, LFP 672–864 V (314 Ah), IP55 y C4, 8 en paralelo, 6.000 ciclos. Ver especificaciones.",
+      "summary": "El Oliter FH-241 es un gabinete de almacenamiento de energía refrigerado por líquido de 100 kW / 241 kWh con EMS, PCS y BMS integrados. Su batería LFP de 672–864 V usa celdas de 3,2 V 314 Ah y módulos de 51,2 V / 16,1 kWh, entrega 152 A de salida nominal y admite hasta ocho gabinetes en paralelo. La refrigeración líquida con calentamiento a baja temperatura, IP55, protección anticorrosión C4 y extinción por aerosol lo hacen apto para instalaciones industriales y comerciales sobre suelo.",
+      "highlights": [
+        "EMS, PCS y BMS integrados con redundancia de alimentación auxiliar",
+        "Refrigeración líquida con calentamiento a baja temperatura; la batería permanece por debajo de 38 °C a plena potencia con una diferencia de temperatura inferior a 3 °C",
+        "Vida útil de al menos 6.000 ciclos a 0.5C/0.5C y 70 % de fin de vida",
+        "Celdas LFP con extinción por aerosol para paquetes y sistema, lana de roca ignífuga de 5 cm y resistencia al fuego de 1 hora",
+        "Diseño antiexplosión de la máquina completa; protección contra rayos secundaria en el lado de CA con alarma de fallo y detección de corriente de fuga",
+        "Recinto IP55 y protección anticorrosión C4 para instalación exterior sobre suelo",
+        "Gestión de un solo clúster con colaboración nube-borde, monitorización en tiempo real y aviso de fallos",
+        "El EMS integrado puede participar en mercados de central eléctrica virtual (VPP) y de respuesta a la demanda; hasta 8 unidades en paralelo"
+      ],
+      "applications": [
+        "Reducción de picos y llenado de valles para bajar la factura eléctrica",
+        "Control de demanda y respuesta a la demanda",
+        "Almacenamiento de excedentes solares y eólicos con salida suavizada",
+        "Microrredes y suministro en islas o redes débiles",
+        "Ampliación virtual de capacidad donde la capacidad de distribución es escasa",
+        "Energía de reserva durante cortes y restricciones",
+        "Polígonos industriales y complejos comerciales"
+      ],
+      "faq": [
+        {
+          "question": "¿Qué contiene el gabinete FH-241?",
+          "answer": "El FH-241 es un gabinete exterior integrado de fábrica con EMS, PCS y BMS integrados, además de redundancia de alimentación auxiliar. Su convertidor está valorado en 100 kW con salida trifásica de cuatro hilos de 380/400 Vac a 50/60 Hz, 152 A de corriente nominal y 167 A de corriente máxima. La batería usa celdas LFP de 3,2 V 314 Ah ensambladas en módulos de 51,2 V / 16,1 kWh, y el gabinete completo está valorado en 241 kWh con un rango de funcionamiento de 672 V a 864 V."
+        },
+        {
+          "question": "¿Cómo funciona la refrigeración líquida y se pueden poner gabinetes en paralelo?",
+          "answer": "El sistema de control de temperatura refrigerado por líquido admite calentamiento a baja temperatura y mantiene la batería por debajo de 38 °C a plena potencia con una diferencia de temperatura inferior a 3 °C. Hasta ocho gabinetes FH-241 pueden funcionar en paralelo, y el EMS integrado admite gestión de un solo clúster con colaboración nube-borde, monitorización en tiempo real y aviso de fallos. El IP55, la protección anticorrosión C4 y la instalación sobre suelo lo hacen apto para instalaciones industriales y comerciales exteriores."
+        },
+        {
+          "question": "¿Qué puede alimentar un gabinete de 100 kW / 241 kWh?",
+          "answer": "Un gabinete FH-241 soporta unos 100 kW de carga durante aproximadamente dos horas, considerando pérdidas de conversión y reserva. Por ejemplo, una carga industrial de 100 kW puede atravesar un pico tarifario de dos horas, o una carga nocturna de 60–80 kW puede funcionar de 2,5 a 3 horas. Hasta ocho gabinetes en paralelo alcanzan unos 800 kW y 1,9 MWh."
+        }
+      ],
+      "compare": {
+        "heading": "Gabinete FH-241 vs BESS contenedorizado vs rack HV: adaptar el formato al sitio",
+        "columns": [
+          "Gabinete FH-241 Oliter",
+          "BESS contenedorizado Oliter",
+          "Rack HV 204.8 V Oliter"
+        ],
+        "rows": [
+          {
+            "label": "Energía / potencia",
+            "values": [
+              "241 kWh · 100 kW (PCS incluido)",
+              "500 kWh–2 MWh tipo energía; 250 kWh–1 MWh tipo potencia",
+              "20,48 kWh por gabinete con PCS o UPS externos"
+            ]
+          },
+          {
+            "label": "Formato",
+            "values": [
+              "Gabinete sobre suelo, 1554 × 1315 × 2394 mm, ≤2.600 kg",
+              "Contenedor exterior de 20–40 ft",
+              "Gabinete de 19 pulgadas, 600 × 600 × 1100 mm"
+            ]
+          },
+          {
+            "label": "Refrigeración",
+            "values": [
+              "Refrigeración líquida con calentamiento a baja temperatura",
+              "Aire forzado",
+              "Pasiva / refrigeración de sala"
+            ]
+          },
+          {
+            "label": "Protección",
+            "values": [
+              "IP55, anticorrosión C4",
+              "Recinto de contenedor, según proyecto",
+              "IP20"
+            ]
+          },
+          {
+            "label": "Sitio típico",
+            "values": [
+              "Instalaciones industriales y comerciales, microrredes",
+              "Solar y eólica a escala de servicios públicos y microrredes",
+              "Centros de datos y salas de equipos"
+            ]
+          }
+        ]
+      }
+    },
+    "hv-rack-204-8v-100ah": {
+      "title": "Batería LiFePO4 de rack de alta tensión — 204.8V 100Ah",
+      "seoTitle": "Batería de rack de alta tensión 204.8V 100Ah | 19 pulgadas 3U | Oliter",
+      "metaDescription": "Batería de rack de alta tensión Oliter 204.8V 100Ah para gabinetes de 19 pulgadas: módulos 3U, 20,48 kWh (64S1P), 179,2–227,2 V, IP20, diseño de sistema de hasta 1000 V DC.",
+      "summary": "La batería de rack de alta tensión Oliter es un sistema LiFePO4 de 204,8 V 100 Ah formado por módulos de 19 pulgadas 3U, con celdas 64S1P que almacenan 20,48 kWh en un gabinete de 600 × 600 × 1100 mm. Su rango de 179,2 V a 227,2 V es compatible con arquitecturas de sistema de 1.000 V DC, con 50 A de carga y 100 A de descarga. La protección IP20, el acceso frontal y la huella compacta la hacen apta para salas de equipos, centros de datos y almacenamiento comercial.",
+      "highlights": [
+        "Rack normalizado de 19 pulgadas con módulos 3U y acceso frontal para mantenimiento",
+        "La cadena de alta tensión de 204,8 V nominal reduce la corriente DC y la sección de cable",
+        "Recinto IP20 para salas de equipos y salas blancas de centros de datos",
+        "Rango de tensión del sistema de hasta 1.000 V DC con un PCS compatible",
+        "Celdas de 3,2 V 100 Ah con carcasa de aluminio extruido para un rendimiento estable"
+      ],
+      "applications": [
+        "UPS de centro de datos y estanterías de alimentación con respaldo de batería",
+        "Autoconsumo solar comercial con PCS de alta tensión",
+        "Sistemas de reducción de picos para fábricas y cámaras frigoríficas",
+        "Centrales de telecomunicaciones y salas de equipos de red",
+        "Bancos de baterías de microrred en edificios sanitarios y de campus"
+      ],
+      "faq": [
+        {
+          "question": "¿Esta batería es un solo módulo o un gabinete completo?",
+          "answer": "Se suministra como una configuración completa de gabinete de batería de 204,8 V valorada en 100 Ah y 20,48 kWh, formada por módulos de 19 pulgadas 3U. Cada módulo usa celdas de 3,2 V 100 Ah con carcasa de aluminio. El gabinete de 600 × 600 × 1.100 mm está destinado a una sala de equipos interior con ventilación."
+        },
+        {
+          "question": "¿Puede conectarse a un PCS de 1.000 V DC?",
+          "answer": "La ficha técnica indica un rango de tensión de sistema de hasta 1.000 V DC. La ventana de funcionamiento de la propia batería es de 179,2 V a 227,2 V, por lo que el PCS debe ser configurable en esa ventana. Envíe el modelo de PCS y el rango de entrada DC y confirmaremos la compatibilidad y la configuración en serie."
+        },
+        {
+          "question": "¿Por qué elegir una batería de rack de alta tensión en lugar de un rack de 51,2 V?",
+          "answer": "Un rack de 204,8 V entrega 20,48 kWh desde un solo gabinete con 50 A de carga y 100 A de descarga, mientras que se necesitarían cuatro módulos de 51,2 V y 5,12 kWh para la misma energía. Menos cadenas en paralelo implican menor corriente en la barra colectora y un cableado más sencillo, y la ventana de 179,2–227,2 V encaja con PCS y rectificadores UPS de clase 1.000 V. El inversor, PCS o rectificador debe aceptar esa ventana."
+        }
+      ],
+      "compare": {
+        "heading": "Rack HV vs apilable vs rack de 51,2 V: tres formas de construir 20 kWh de almacenamiento",
+        "columns": [
+          "Rack HV 204.8 V Oliter",
+          "Apilable 204.8 V Oliter",
+          "Rack 51.2 V 3U Oliter"
+        ],
+        "rows": [
+          {
+            "label": "Energía / configuración",
+            "values": [
+              "20,48 kWh · 64S1P",
+              "20,48 kWh · 64S1P",
+              "5,12 kWh por módulo 3U (×4 para 20,48 kWh)"
+            ]
+          },
+          {
+            "label": "Recinto",
+            "values": [
+              "Gabinete de 19 pulgadas, IP20, 600 × 600 × 1100 mm",
+              "Torre de suelo, IP55, 590 × 420 × 845 mm",
+              "Módulo 3U, 480 × 133 × 440 mm, 41 kg"
+            ]
+          },
+          {
+            "label": "Rango de funcionamiento",
+            "values": [
+              "179,2–227,2 V",
+              "179,2–227,2 V",
+              "44,8–56,8 V"
+            ]
+          },
+          {
+            "label": "Corriente",
+            "values": [
+              "50 A carga / 100 A descarga",
+              "50 A carga / 100 A descarga",
+              "0.5C (50 A) carga / 1.0C (100 A) descarga"
+            ]
+          },
+          {
+            "label": "Instalación típica",
+            "values": [
+              "Centros de datos, UPS y salas de equipos",
+              "Solar residencial y respaldo",
+              "UPS de 48 V, cadenas de telecomunicaciones y solar"
+            ]
+          }
+        ]
+      }
+    },
+    "prismatic-cell-3-2v-100ah": {
+      "title": "Celda prismática LiFePO4 3.2V 100Ah",
+      "seoTitle": "Celda prismática LiFePO4 3.2V 100Ah WLD50160120 | Oliter",
+      "metaDescription": "Celda prismática LiFePO4 Oliter WLD50160120 3.2V 100Ah: 50×160×120 mm, 1,9 kg, ≥160 Wh/kg, resistencia interna 0,3 mΩ, 4.000 ciclos. Para ensamblaje de paquetes OEM.",
+      "summary": "La Oliter WLD50160120 es una celda prismática LiFePO4 de 3,2 V 100 Ah que mide 50 × 160 × 120 mm y pesa 1,9 kg. Ofrece una densidad energética de al menos 160 Wh/kg, una resistencia interna típica de 0,3 mΩ y una vida de 4.000 ciclos al 100 % de estado de carga. Está destinada al ensamblaje de paquetes OEM y a módulos de batería personalizados.",
+      "highlights": [
+        "Vida de 4.000 ciclos al 100 % de estado de carga en condiciones de laboratorio",
+        "Densidad energética de al menos 160 Wh/kg",
+        "Resistencia interna AC de 0,35 mΩ o menos",
+        "Carcasa prismática de aluminio para diseños de paquete compactos",
+        "Valores nominales de carga y descarga de 1.0C"
+      ],
+      "applications": [
+        "Ensamblaje de paquetes de baterías OEM",
+        "Módulos de almacenamiento residencial y comercial",
+        "Paquetes para vehículos eléctricos ligeros y motocicletas",
+        "Cadenas de baterías para telecomunicaciones y UPS",
+        "Celdas de repuesto para carcasas personalizadas"
+      ],
+      "faq": [
+        {
+          "question": "¿La celda se suministra con barras colectoras y BMS?",
+          "answer": "Este producto es la celda prismática desnuda de 3,2 V 100 Ah para ensambladores de paquetes. Las barras colectoras, los soportes de celdas, las placas BMS y los sensores de temperatura se eligen según la disposición serie-paralelo y el recinto. Indíquenos la configuración del paquete y le cotizaremos los accesorios correspondientes o hablaremos de un paquete completo."
+        },
+        {
+          "question": "¿Cuáles son los límites de almacenamiento y carga para el ensamblaje?",
+          "answer": "Cargue como máximo hasta 3,65 V y descargue hasta un corte de 2,5 V, con una tasa máxima de carga y descarga continua de 1.0C. El BMS debe limitar la tensión y la temperatura de las celdas durante la carga y la descarga. La celda está valorada para 4.000 ciclos al 100 % de estado de carga en condiciones de laboratorio; la vida real del paquete depende de la profundidad de descarga, la temperatura y el índice C."
+        },
+        {
+          "question": "¿Cuántas celdas de 3,2 V 100 Ah se necesitan para una batería de 48 V 100 Ah?",
+          "answer": "Dieciséis celdas en serie (16S1P). Dieciséis celdas de 3,2 V dan 51,2 V nominales y, con celdas de 100 Ah, 5,12 kWh: la misma configuración que las baterías Oliter de rack y de pared de 51,2 V. Un paquete de 12,8 V 100 Ah usa cuatro celdas (4S1P, 1,28 kWh) y uno de 25,6 V 100 Ah usa ocho (8S1P, 2,56 kWh). Añada barras colectoras, un BMS y un bastidor de compresión."
+        }
+      ],
+      "compare": {
+        "heading": "Una celda vs paquetes ensamblados: qué construye la WLD50160120",
+        "columns": [
+          "Celda WLD50160120 Oliter",
+          "Rack 51.2 V 3U Oliter (16S1P)",
+          "Reemplazo directo 12.8 V 100 Ah Oliter (4S1P)"
+        ],
+        "rows": [
+          {
+            "label": "Tensión / capacidad",
+            "values": [
+              "3,2 V · 100 Ah",
+              "51,2 V · 100 Ah",
+              "12,8 V · 100 Ah"
+            ]
+          },
+          {
+            "label": "Energía",
+            "values": [
+              "0,32 kWh",
+              "5,12 kWh",
+              "1,28 kWh"
+            ]
+          },
+          {
+            "label": "Celdas en serie",
+            "values": [
+              "1",
+              "16",
+              "4"
+            ]
+          },
+          {
+            "label": "Peso",
+            "values": [
+              "1,9 kg",
+              "41 kg",
+              "12 kg"
+            ]
+          },
+          {
+            "label": "Ideal para",
+            "values": [
+              "Ensamblaje de paquetes OEM y módulos personalizados",
+              "Cadenas de 48 V para UPS, telecomunicaciones y solar",
+              "Reemplazo directo de plomo-ácido"
+            ]
+          }
+        ]
+      }
+    },
+    "rack-51-2v-100ah": {
+      "title": "Batería LiFePO4 para rack — 51.2V 100Ah (3U)",
+      "seoTitle": "Batería LiFePO4 de rack 51.2V 100Ah 3U | 5,12 kWh | Oliter",
+      "metaDescription": "Batería LiFePO4 de rack Oliter 51.2V 100Ah 3U: 5,12 kWh, carga 56,8 V, corte 44,8 V, 0.5C/1.0C, 41 kg, 480 × 133 × 440 mm, para UPS de 48 V y telecom.",
+      "summary": "La batería LiFePO4 para rack de Oliter es un módulo de 51,2 V 100 Ah que ocupa 3U en un gabinete estándar de 19 pulgadas y almacena 5,12 kWh. Sus tensiones de carga de 56,8 V y de corte de 44,8 V encajan con inversores de 48 V y cadenas de UPS, mientras que las tasas de 0,5C de carga y 1.0C de descarga sirven para respaldo y aplicaciones solares. Cada módulo pesa 41 kg y mide 480 × 133 × 440 mm.",
+      "highlights": [
+        "Recinto estándar de 19 pulgadas 3U para gabinetes, racks de telecomunicaciones y cadenas de UPS",
+        "5,12 kWh por módulo con carga 0.5C y descarga 1.0C",
+        "Resistencia interna de 30 mΩ para una salida estable bajo carga",
+        "Recinto con acceso frontal y huella de 480 × 133 × 440 mm",
+        "Celdas de 3,2 V 100 Ah con carcasa cuadrada de aluminio"
+      ],
+      "applications": [
+        "Cadenas de baterías para UPS de 48 V y telecomunicaciones",
+        "Estaciones base de telecomunicaciones y gabinetes interiores",
+        "Respaldo comercial y reducción de picos",
+        "Almacenamiento solar en rack",
+        "Bancos de baterías modulares para salas de equipos"
+      ],
+      "faq": [
+        {
+          "question": "¿Cuántos módulos se pueden conectar en paralelo?",
+          "answer": "Los límites de configuración en paralelo y en serie dependen de los límites de corriente del inversor o UPS y del diseño del BMS. El módulo está valorado en 51,2 V y 100 Ah con una corriente de descarga de 100 A. Envíe la capacidad objetivo y la tensión de la barra colectora y confirmaremos la cadena en paralelo permitida y los requisitos de protección."
+        },
+        {
+          "question": "¿Puede sustituir a una cadena de baterías de plomo-ácido de 48 V?",
+          "answer": "La tensión nominal de 51,2 V y el límite de carga de 56,8 V encajan con muchos sistemas de UPS y telecomunicaciones de 48 V, pero los ajustes de flotación y refuerzo del UPS pueden necesitar ajuste para LiFePO4. Compruebe los ajustes del cargador actual frente a la ficha técnica y confirme con Oliter antes de sustituir una cadena de plomo-ácido."
+        },
+        {
+          "question": "¿Cuál es la diferencia entre una batería de rack de 51,2 V y una de 48 V?",
+          "answer": "Son el mismo hardware. Dieciséis celdas LiFePO4 en serie dan 51,2 V nominales, mientras que 48 V es la tensión del sistema de plomo-ácido al que sustituye el módulo. Un módulo de 51,2 V carga a 56,8 V y corta a 44,8 V, así que ajuste el inversor o rectificador a un perfil LiFePO4 en lugar de una etapa de ecualización de plomo-ácido de 48 V."
+        }
+      ],
+      "compare": {
+        "heading": "Rack 51,2 V vs rack HV vs pared: las mismas celdas, distinta tensión de sistema",
+        "columns": [
+          "Rack 51.2 V 3U Oliter",
+          "Rack HV 204.8 V Oliter",
+          "Pared 51.2 V Oliter"
+        ],
+        "rows": [
+          {
+            "label": "Energía",
+            "values": [
+              "5,12 kWh",
+              "20,48 kWh",
+              "5,12 kWh"
+            ]
+          },
+          {
+            "label": "Tensión nominal",
+            "values": [
+              "51,2 V",
+              "204,8 V",
+              "51,2 V"
+            ]
+          },
+          {
+            "label": "Formato",
+            "values": [
+              "Módulo 3U de 19 pulgadas, 480 × 133 × 440 mm, 41 kg",
+              "Gabinete de 19 pulgadas, 600 × 600 × 1100 mm",
+              "Montaje en pared, 53 kg"
+            ]
+          },
+          {
+            "label": "Ventana de funcionamiento",
+            "values": [
+              "44,8–56,8 V",
+              "179,2–227,2 V",
+              "44,8–56,8 V"
+            ]
+          },
+          {
+            "label": "Uso típico",
+            "values": [
+              "48 V UPS, cadenas de telecomunicaciones y solar",
+              "PCS de 1.000 V DC y centros de datos",
+              "Solar en pared única y respaldo"
+            ]
+          }
+        ]
+      }
+    },
+    "slim-stackable-153-6v-100ah": {
+      "title": "Batería LiFePO4 apilable slim de alta tensión — 153.6V 100Ah",
+      "seoTitle": "Batería LiFePO4 apilable slim 153.6V 100Ah | 15,36 kWh | Oliter",
+      "metaDescription": "Batería LiFePO4 apilable slim Oliter 153.6V 100Ah: 15,36 kWh, 48S1P, 134,4–170,4 V, IP55, recinto de 200 mm de fondo, 50 A de carga y 100 A de descarga. Ver especificaciones.",
+      "summary": "La batería LiFePO4 apilable slim de Oliter es un sistema de alta tensión de 153,6 V 100 Ah que almacena 15,36 kWh en un recinto ultradelgado de 200 mm de fondo. La configuración 48S1P cubre de 134,4 V a 170,4 V con 50 A de carga y 100 A de descarga. La protección IP55 y la instalación por apilado y conexión la hacen apta para paredes con poco espacio.",
+      "highlights": [
+        "Diseño de pared ultradelgado de 200 mm de fondo que ahorra espacio de instalación",
+        "Pila de alta tensión de 153,6 V y 15,36 kWh para inversores residenciales",
+        "Recinto IP55 apto para instalación exterior",
+        "Instalación apilada sin cableado complicado entre módulos",
+        "Interfaz hombre-máquina sencilla, app de usuario y gestión de datos",
+        "Celdas de 3,2 V 100 Ah con carcasa cuadrada de aluminio"
+      ],
+      "applications": [
+        "Almacenamiento solar residencial con espacio limitado",
+        "Energía de respaldo del hogar",
+        "Instalaciones en garajes y cuartos de instalaciones",
+        "Hogares aislados de la red o con red débil",
+        "Respaldo para pequeñas tiendas u oficinas"
+      ],
+      "faq": [
+        {
+          "question": "¿Cuál es la diferencia entre la pila slim y la pila estándar?",
+          "answer": "La pila slim es de 153,6 V y 15,36 kWh en una torre de 600 × 200 × 1620 mm, de unos 200 mm de fondo, mientras que la pila estándar es de 204,8 V y 20,48 kWh en una torre de 590 × 420 × 845 mm. Elija el modelo slim cuando el espacio en la pared sea reducido y 15,36 kWh cubra la carga diaria; elija el estándar para mayor capacidad."
+        },
+        {
+          "question": "¿La pila slim necesita un inversor de alta tensión?",
+          "answer": "Sí. La batería funciona entre 134,4 V y 170,4 V DC, por lo que requiere un inversor o cargador híbrido con entrada de batería de alta tensión compatible. Comparta el modelo de su inversor y confirmaremos la ventana de tensión y los ajustes de comunicación antes del pedido."
+        },
+        {
+          "question": "¿Dónde se puede instalar la pila slim?",
+          "answer": "El recinto de 600 × 200 × 1620 mm está diseñado para instalación apilada de pie contra una pared, por ejemplo en un garaje, cuarto de instalaciones o hueco técnico. Tiene clasificación IP55 contra polvo y chorros de agua. Mantenga las holguras de ventilación indicadas en el manual de instalación y encargue el cableado DC de alta tensión a un electricista cualificado."
+        }
+      ],
+      "compare": {
+        "heading": "Pila slim vs pila estándar vs pared: elegir según el espacio en pared y la carga",
+        "columns": [
+          "Pila slim 153.6 V Oliter",
+          "Apilable 204.8 V Oliter",
+          "Pared 51.2 V Oliter"
+        ],
+        "rows": [
+          {
+            "label": "Tensión nominal / energía",
+            "values": [
+              "153,6 V · 15,36 kWh",
+              "204,8 V · 20,48 kWh",
+              "51,2 V · 5,12 kWh"
+            ]
+          },
+          {
+            "label": "Huella",
+            "values": [
+              "600 × 200 × 1620 mm (200 mm de fondo)",
+              "590 × 420 × 845 mm (420 mm de fondo)",
+              "Montaje en pared, 53 kg"
+            ]
+          },
+          {
+            "label": "Recinto",
+            "values": [
+              "IP55",
+              "IP55",
+              "IP55"
+            ]
+          },
+          {
+            "label": "Clase de inversor",
+            "values": [
+              "Alta tensión",
+              "Alta tensión",
+              "48 V baja tensión"
+            ]
+          },
+          {
+            "label": "Ideal para",
+            "values": [
+              "Paredes y pasillos estrechos",
+              "Almacenamiento de toda la vivienda",
+              "Cargas de una sola habitación o respaldo pequeño"
+            ]
+          }
+        ]
+      }
+    },
+    "stackable-204-8v-100ah": {
+      "title": "Batería LiFePO4 apilable de alta tensión — 204.8V 100Ah",
+      "seoTitle": "Batería LiFePO4 apilable 204.8V 100Ah para hogar | 20,48 kWh | Oliter",
+      "metaDescription": "Batería LiFePO4 apilable Oliter 204.8V 100Ah: torre de alta tensión de 20,48 kWh (64S1P, 179,2–227,2 V), IP55, 50 A de carga y 100 A de descarga. Para inversores domésticos.",
+      "summary": "La batería LiFePO4 apilable de Oliter es una torre de alta tensión de 204,8 V 100 Ah que almacena 20,48 kWh en un conjunto 64S1P de suelo. Su rango de funcionamiento de 179,2 V a 227,2 V, 50 A de corriente de carga y 100 A de descarga la hacen apta para inversores residenciales de alta tensión. La protección IP55, el apilado sin cableado y la gestión de datos mediante app simplifican la instalación.",
+      "highlights": [
+        "Recinto impermeable IP55 para instalación exterior",
+        "Arquitectura de alta tensión 64S1P con 50 A de carga y 100 A de descarga",
+        "Instalación apilada sin cableado entre módulos",
+        "Celdas de 3,2 V 100 Ah con carcasa cuadrada de aluminio",
+        "Interfaz hombre-máquina sencilla, app de usuario y gestión de datos",
+        "Diseño de módulo extruido para una vida útil más larga"
+      ],
+      "applications": [
+        "Autoconsumo solar residencial",
+        "Energía de respaldo del hogar y continuidad ante cortes",
+        "Casas y cabañas aisladas de la red",
+        "Almacenamiento comercial pequeño y agrícola",
+        "Rehabilitaciones que requieren una barra DC de alta tensión"
+      ],
+      "faq": [
+        {
+          "question": "¿Cómo se ensambla la pila de 204,8 V?",
+          "answer": "La batería se entrega como una pila modular y los módulos se conectan mediante la interfaz de apilado en lugar de cableado suelto entre módulos. La salida DC final es de 204,8 V nominales, por lo que debe combinarse con un inversor de alta tensión que acepte una ventana de batería de 179,2 V a 227,2 V."
+        },
+        {
+          "question": "¿Puedo empezar con una pila más pequeña y ampliar más adelante?",
+          "answer": "La pila se configura como un sistema completo de 204,8 V y no como un módulo ampliable individual. Si su carga diaria es inferior a 20,48 kWh, compare la pila slim de 15,36 kWh o la batería de pared de 5,12 kWh; envíe el perfil de carga y confirmaremos la mejor opción."
+        },
+        {
+          "question": "¿Bastan 20 kWh para una vivienda?",
+          "answer": "Para muchas viviendas cubre las cargas nocturnas y la continuidad ante cortes. Una torre de 20,48 kWh es un tamaño razonable para una vivienda de tres a cuatro dormitorios sin calefacción eléctrica; si calienta con electricidad o carga un vehículo eléctrico por la noche, prevea 30 kWh o más. Dimensione a partir de doce meses de datos de consumo y no de una regla empírica."
+        }
+      ],
+      "compare": {
+        "heading": "Apilable vs pila slim vs rack de alta tensión: tres opciones de alta tensión de Oliter",
+        "columns": [
+          "Apilable 204.8 V Oliter",
+          "Pila slim 153.6 V Oliter",
+          "Rack HV 204.8 V Oliter"
+        ],
+        "rows": [
+          {
+            "label": "Energía / configuración",
+            "values": [
+              "20,48 kWh · 64S1P",
+              "15,36 kWh · 48S1P",
+              "20,48 kWh · 64S1P"
+            ]
+          },
+          {
+            "label": "Recinto",
+            "values": [
+              "Torre de suelo, IP55",
+              "Torre de suelo slim, IP55",
+              "Gabinete de 19 pulgadas, IP20"
+            ]
+          },
+          {
+            "label": "Dimensiones (An × Pr × Al)",
+            "values": [
+              "590 × 420 × 845 mm",
+              "600 × 200 × 1620 mm",
+              "600 × 600 × 1100 mm"
+            ]
+          },
+          {
+            "label": "Rango de funcionamiento",
+            "values": [
+              "179,2–227,2 V",
+              "134,4–170,4 V",
+              "179,2–227,2 V"
+            ]
+          },
+          {
+            "label": "Instalación típica",
+            "values": [
+              "Solar residencial y respaldo",
+              "Viviendas con espacio limitado",
+              "Centros de datos, UPS y salas de equipos"
+            ]
+          }
+        ]
+      }
+    },
+    "standard-battery-pack": {
+      "title": "Paquete de baterías para vehículos comerciales — series C y H",
+      "seoTitle": "Paquete de baterías para autobuses y camiones | 31–70 kWh | Oliter",
+      "metaDescription": "Paquetes de baterías Oliter series C y H para autobuses, camiones y maquinaria: 115,2–307,2 V, 206–304 Ah, 31,6–70,7 kWh, 140–160 Wh/kg, refrigeración líquida o por aire.",
+      "summary": "Los paquetes de baterías Oliter para vehículos comerciales se ofrecen en recintos de las series C y H con ocho modelos de 31,64 kWh a 70,66 kWh. Las tensiones van de 115,2 V a 307,2 V y las capacidades de 206 Ah a 304 Ah, con una densidad energética de 140,2 a 159,5 Wh/kg. Hay disponibles opciones de refrigeración líquida, refrigeración por aire, monitorización remota y ampliación dinámica de capacidad.",
+      "highlights": [
+        "Recintos de las series C y H con ocho modelos estándar",
+        "Rango de capacidad de 31,64 kWh a 70,66 kWh y de 115,2 V a 307,2 V",
+        "Densidad energética de 140,2 a 159,5 Wh/kg en toda la gama",
+        "Opciones de refrigeración líquida/calefacción o refrigeración por aire",
+        "Comunicación del BMS con la VCU del vehículo para el control integral",
+        "Opciones de monitorización remota, FOTA de datos de batería y ampliación dinámica de capacidad"
+      ],
+      "applications": [
+        "Autobuses urbanos y autocares",
+        "Camiones pesados y vehículos logísticos",
+        "Maquinaria de construcción y equipos móviles",
+        "Vehículos portuarios, mineros e industriales",
+        "Proyectos de electrificación de flotas"
+      ],
+      "faq": [
+        {
+          "question": "¿Qué serie debo elegir, C o H?",
+          "answer": "La serie C usa un recinto de 1.060 × 630 × 240 mm con cadenas de 115,2 V o 153,6 V y de 31,6 a 35,3 kWh. La serie H usa un recinto más largo de 2.120 × 636 × 240 mm con cadenas de 230,4 V o 307,2 V y de 63,3 a 70,7 kWh. Elija la serie que encaje con el hueco del vehículo y la ventana de tensión del inversor o del motor."
+        },
+        {
+          "question": "¿Qué opciones de refrigeración y monitorización hay disponibles?",
+          "answer": "La gama estándar de paquetes ofrece opciones de refrigeración líquida/calefacción o refrigeración por aire, una opción de sistema equilibrado, plataforma de big data, FOTA de datos de batería, monitorización remota y ampliación dinámica de capacidad. El BMS se comunica con la VCU del vehículo. Confirme con nuestros ingenieros el conjunto exacto de opciones para su ciclo de trabajo y plataforma del vehículo."
+        },
+        {
+          "question": "¿Cuál es la diferencia entre los paquetes de la serie C y de la serie H?",
+          "answer": "El formato del recinto y la tensión. Los paquetes de la serie C usan un recinto de 1.060 × 630 × 240 mm con configuraciones 36S o 48S (115,2 V o 153,6 V), 31,6–35,3 kWh y 220–230 kg. Los de la serie H usan un recinto más largo de 2.120 × 636 × 240 mm con configuraciones 72S o 96S (230,4 V o 307,2 V), 63,3–70,7 kWh y 439–460 kg, aptos para autobuses, camiones pesados y trenes motrices de mayor tensión."
+        }
+      ],
+      "compare": {
+        "heading": "Serie C vs serie H de Oliter: recinto, tensión y energía",
+        "columns": [
+          "Serie C — OLT-230C",
+          "Serie H — OLT-230H",
+          "Serie H — OLT-304H"
+        ],
+        "rows": [
+          {
+            "label": "Configuración",
+            "values": [
+              "1P48S · 153,6 V · 230 Ah",
+              "1P96S · 307,2 V · 230 Ah",
+              "1P72S · 230,4 V · 304 Ah"
+            ]
+          },
+          {
+            "label": "Energía",
+            "values": [
+              "35,3 kWh",
+              "70,7 kWh",
+              "70,0 kWh"
+            ]
+          },
+          {
+            "label": "Recinto (L × An × Al)",
+            "values": [
+              "1.060 × 630 × 240 mm",
+              "2.120 × 636 × 240 mm",
+              "2.120 × 636 × 240 mm"
+            ]
+          },
+          {
+            "label": "Peso / densidad energética",
+            "values": [
+              "224 kg · 157,7 Wh/kg",
+              "460 kg · 153,6 Wh/kg",
+              "439 kg · 159,5 Wh/kg"
+            ]
+          },
+          {
+            "label": "Uso típico",
+            "values": [
+              "Vehículos comerciales ligeros, huecos de maquinaria pequeños",
+              "Autobuses urbanos, autocares y camiones pesados",
+              "Camiones pesados y flotas de largo recorrido"
+            ]
+          }
+        ]
+      }
+    },
+    "wall-mounted-51-2v-100ah": {
+      "title": "Batería LiFePO4 de pared — 51.2V 100Ah",
+      "seoTitle": "Batería LiFePO4 de pared 51.2V 100Ah | 5,12 kWh | Oliter",
+      "metaDescription": "Batería LiFePO4 de pared Oliter 51.2V 100Ah: 5,12 kWh, recinto exterior IP55, carga 0.5C y descarga 1.0C. Especificaciones completas, ficha técnica y cotización.",
+      "summary": "La batería LiFePO4 de pared de Oliter es una unidad de 51,2 V 100 Ah que almacena 5,12 kWh en un recinto IP55 para instalación exterior o en cuarto de instalaciones. Una tasa máxima de carga de 0,5C y de descarga de 1.0C sirven para el autoconsumo solar diario y las cargas de respaldo. Las celdas de 3,2 V con carcasa cuadrada de aluminio y el control inteligente del sistema favorecen una vida útil larga.",
+      "highlights": [
+        "Recinto impermeable IP55 apto para instalación exterior",
+        "Celdas LiFePO4 de 3,2 V 100 Ah con carcasa cuadrada de aluminio",
+        "Control inteligente del sistema con carga 0.5C y descarga 1.0C",
+        "Diseño de recinto extruido para una vida útil más larga",
+        "Huella compacta de 675 × 475 × 186 mm para montaje en pared"
+      ],
+      "applications": [
+        "Autoconsumo solar doméstico y respaldo",
+        "Cabañas aisladas y viviendas remotas",
+        "Respaldo para pequeños comercios",
+        "Videovigilancia, alumbrado público y estaciones de monitorización",
+        "Rehabilitaciones residenciales con poco espacio de suelo"
+      ],
+      "faq": [
+        {
+          "question": "¿Se puede instalar la batería de pared en el exterior?",
+          "answer": "El recinto tiene clasificación IP55 y la ficha técnica indica que es apto para instalación exterior. Móntelo en vertical sobre una pared capaz de soportar la unidad de 53 kg, manténgalo fuera de agua estancada e inundaciones directas, evite en lo posible la luz solar directa continua y siga las holguras de instalación del manual del producto."
+        },
+        {
+          "question": "¿Qué ventana de tensión de inversor necesita?",
+          "answer": "La batería carga hasta un corte de 56,8 V y descarga hasta 44,8 V, por lo que el inversor o cargador híbrido debe ser configurable para un paquete LiFePO4 de 51,2 V con esos límites. Envíe el modelo de su inversor y confirmaremos los ajustes compatibles de carga y descarga antes del pedido."
+        },
+        {
+          "question": "¿Cuántos kWh almacena una batería de 51,2 V 100 Ah?",
+          "answer": "Una batería de 51,2 V 100 Ah almacena 5,12 kWh, porque 51,2 V × 100 Ah = 5.120 Wh. El modelo de pared de Oliter entrega esa capacidad con dieciséis celdas de 3,2 V 100 Ah en serie, con un corte de carga de 56,8 V y un corte de descarga de 44,8 V que encajan con inversores habituales de 48 V."
+        }
+      ],
+      "compare": {
+        "heading": "Pared vs apilable vs pila slim: elegir una batería Oliter de 5–20 kWh",
+        "columns": [
+          "Pared 51.2 V Oliter",
+          "Apilable 204.8 V Oliter",
+          "Pila slim 153.6 V Oliter"
+        ],
+        "rows": [
+          {
+            "label": "Tensión nominal / energía",
+            "values": [
+              "51,2 V · 5,12 kWh",
+              "204,8 V · 20,48 kWh",
+              "153,6 V · 15,36 kWh"
+            ]
+          },
+          {
+            "label": "Formato",
+            "values": [
+              "Montaje en pared, 53 kg",
+              "Torre de suelo, 590 × 420 × 845 mm",
+              "Torre slim, 600 × 200 × 1620 mm"
+            ]
+          },
+          {
+            "label": "Recinto",
+            "values": [
+              "IP55",
+              "IP55",
+              "IP55"
+            ]
+          },
+          {
+            "label": "Clase de inversor",
+            "values": [
+              "48 V baja tensión",
+              "Alta tensión",
+              "Alta tensión"
+            ]
+          },
+          {
+            "label": "Ideal para",
+            "values": [
+              "Respaldo doméstico en una pared y cargas pequeñas",
+              "Autoconsumo solar de toda la vivienda",
+              "Paredes estrechas, garajes y cuartos de instalaciones"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

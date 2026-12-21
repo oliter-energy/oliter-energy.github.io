@@ -1,0 +1,290 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import AnswerBox from '@/components/AnswerBox.astro';
+import ProductCard from '@/components/ProductCard.astro';
+import CtaBand from '@/components/CtaBand.astro';
+import manifest from '@/data/image-manifest.json';
+import { getProducts, getFeaturedProducts, getSolutions, getCompliance, getGuides, getCategories } from '@/lib/content';
+import { absUrl } from '@/lib/seo';
+import { localeFromPath, getSite, getUi, getCopy, getAbout, localePath, localeDef } from '@/lib/i18n';
+
+const locale = localeFromPath(Astro.url.pathname);
+const site = getSite(locale);
+const ui = getUi(locale);
+const copy = getCopy(locale).home;
+const about = getAbout(locale);
+const categories = getCategories(locale);
+const lp = (href: string) => localePath(href, locale);
+const lang = localeDef(locale).htmlLang;
+const isDefault = locale === 'en';
+
+const allProducts = await getProducts(locale);
+const featured = await getFeaturedProducts(locale);
+const solutions = await getSolutions(locale);
+const compliance = isDefault ? await getCompliance() : [];
+const guides = isDefault ? await getGuides() : [];
+
+type Dims = { width: number; height: number };
+const dims = manifest as Record<string, Dims>;
+const heroDims = dims[site.heroImage.path] ?? { width: site.heroImage.width, height: site.heroImage.height };
+const solutionDims = { width: 1200, height: 800 };
+
+const facts = copy.facts;
+const title = copy.title;
+const description = copy.metaDescription;
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  canonicalPath="/"
+  includeWebsite
+  jsonLd={[
+    {
+      '@context': 'https://schema.org',
+      '@type': 'ItemList',
+      name: copy.itemListName,
+      inLanguage: lang,
+      itemListElement: categories.map((c, i) => ({
+        '@type': 'ListItem',
+        position: i + 1,
+        name: c.name,
+        url: absUrl(lp(`/products/category/${c.slug}/`)),
+      })),
+    },
+  ]}
+>
+  <!-- Hero -->
+  <section class="relative overflow-hidden border-b border-slate-100 bg-gradient-to-b from-slate-50 to-white">
+    <div class="grid-bg absolute inset-0 opacity-60" aria-hidden="true"></div>
+    <div class="wrap relative grid items-center gap-12 py-14 lg:grid-cols-12 lg:gap-10 lg:py-20">
+      <div class="lg:col-span-6">
+        <p class="eyebrow">
+          <span class="h-1.5 w-1.5 rounded-full bg-accent"></span>
+          {copy.hero.eyebrow} {ui.home.heroSince} {site.foundedYear}
+        </p>
+        <h1 class="mt-4 text-4xl font-bold leading-[1.08] text-brand-dark sm:text-5xl xl:text-[3.4rem]">
+          {copy.hero.h1}
+        </h1>
+        <p class="mt-5 max-w-xl text-lg leading-relaxed text-slate-600">
+          {copy.hero.lead}
+        </p>
+        <div class="mt-8 flex flex-col gap-3 sm:flex-row">
+          <a href={lp(ui.home.primaryCta.href)} class="btn btn-primary">{ui.home.primaryCta.label}</a>
+          <a href={lp(ui.home.secondaryCta.href)} class="btn btn-outline">{ui.home.secondaryCta.label}</a>
+        </div>
+        <ul class="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm text-slate-600">
+          {
+            copy.hero.badges.map((item) => (
+              <li class="flex items-center gap-2">
+                <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true" class="text-accent">
+                  <path d="M4.5 10.5l3.5 3.5 7.5-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                {item}
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+      <div class="lg:col-span-6">
+        <div class="relative overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-[0_30px_80px_-40px_rgba(13,43,69,0.45)]">
+          <img
+            src={site.heroImage.path}
+            width={heroDims.width}
+            height={heroDims.height}
+            alt={site.heroImage.alt}
+            fetchpriority="high"
+            decoding="async"
+            data-lcp
+            class="h-auto w-full"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Key facts -->
+  <section aria-label={ui.about.factsAria} class="border-b border-slate-100 bg-white">
+    <div class="wrap grid grid-cols-2 gap-x-6 gap-y-8 py-9 lg:grid-cols-4">
+      {
+        facts.map((fact) => (
+          <div>
+            <p class="text-2xl font-bold tracking-tight text-brand-dark sm:text-[1.7rem]">{fact.value}</p>
+            <p class="mt-1 text-sm text-slate-500">{fact.label}</p>
+          </div>
+        ))
+      }
+    </div>
+  </section>
+
+  <!-- What we make (GEO answer block + families) -->
+  <section class="py-16 lg:py-20">
+    <div class="wrap">
+      <div class="max-w-3xl">
+        <p class="eyebrow">{copy.offer.eyebrow}</p>
+        <h2 class="mt-3 text-3xl font-bold sm:text-4xl">{copy.offer.heading}</h2>
+      </div>
+      <div class="mt-6 max-w-3xl">
+        <AnswerBox
+          label={ui.home.inShortLabel}
+          text={copy.offer.answer}
+        />
+      </div>
+
+      <div class="mt-12 grid gap-10 lg:grid-cols-12">
+        <div class="lg:col-span-4">
+          <h3 class="text-xl font-semibold">{copy.offer.listHeading}</h3>
+          <p class="mt-3 text-[0.95rem] leading-relaxed text-slate-600">
+            {copy.offer.listIntro}
+          </p>
+          <ul class="mt-6 divide-y divide-slate-200 border-y border-slate-200">
+            {
+              categories.map((c) => (
+                <li>
+                  <a href={lp(`/products/category/${c.slug}/`)} class="group flex items-center justify-between gap-4 py-3.5 text-[0.95rem] font-semibold text-brand-dark hover:text-accent">
+                    <span>{c.name}</span>
+                    <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true" class="text-slate-300 transition-colors group-hover:text-accent">
+                      <path d="M4 10h11m0 0l-4.2-4.2M15 10l-4.2 4.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </a>
+                </li>
+              ))
+            }
+          </ul>
+          <a href={lp('/products/')} class="link-arrow mt-6 text-sm">
+            {copy.offer.listLinkLabel.replace('{count}', String(allProducts.length))}
+            <svg width="15" height="15" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M4 10h11m0 0l-4.2-4.2M15 10l-4.2 4.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+        </div>
+        <div class="grid gap-6 sm:grid-cols-2 lg:col-span-8">
+          {featured.map((product) => <ProductCard product={product} />)}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Solutions -->
+  <section class="border-y border-slate-100 bg-slate-50 py-16 lg:py-20">
+    <div class="wrap">
+      <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+        <div class="max-w-2xl">
+          <p class="eyebrow">{copy.solutions.eyebrow}</p>
+          <h2 class="mt-3 text-3xl font-bold sm:text-4xl">{copy.solutions.heading}</h2>
+        </div>
+        <a href={lp('/solutions/')} class="link-arrow shrink-0 text-sm">{copy.solutions.linkLabel}</a>
+      </div>
+      <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {
+          solutions.map((solution) => {
+            const slug = solution.id.split('/').pop();
+            const href = lp(`/solutions/${slug}/`);
+            return (
+              <article class="card card-hover group flex h-full flex-col overflow-hidden">
+                <a href={href} class="block overflow-hidden bg-slate-100">
+                  <img
+                    src={solution.data.image}
+                    width={solutionDims.width}
+                    height={solutionDims.height}
+                    alt={solution.data.imageAlt}
+                    loading="lazy"
+                    decoding="async"
+                    class="h-auto w-full transition-transform duration-300 group-hover:scale-[1.03]"
+                  />
+                </a>
+                <div class="flex flex-1 flex-col p-5">
+                  <h3 class="text-lg font-semibold leading-snug">
+                    <a href={href} class="hover:text-accent">{solution.data.title}</a>
+                  </h3>
+                  <p class="mt-2.5 text-sm leading-relaxed text-slate-600 line-clamp-3">{solution.data.summary}</p>
+                  <a href={href} class="link-arrow mt-auto pt-4 text-sm">
+                    {copy.solutions.cardLink}
+                  </a>
+                </div>
+              </article>
+            );
+          })
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- Capabilities -->
+  <section class="py-16 lg:py-20">
+    <div class="wrap grid gap-12 lg:grid-cols-12">
+      <div class="lg:col-span-4">
+        <p class="eyebrow">{copy.plant.eyebrow}</p>
+        <h2 class="mt-3 text-3xl font-bold sm:text-4xl">{copy.plant.heading}</h2>
+        <p class="mt-4 text-[0.98rem] leading-relaxed text-slate-600">
+          {about.summary}
+        </p>
+        <a href={lp('/about/')} class="link-arrow mt-6 text-sm">{copy.plant.linkLabel}</a>
+      </div>
+      <div class="grid gap-6 sm:grid-cols-2 lg:col-span-8">
+        {
+          about.capabilities.map((cap) => (
+            <div class="card p-6">
+              <h3 class="text-lg font-semibold">{cap.title}</h3>
+              <p class="mt-2.5 text-[0.92rem] leading-relaxed text-slate-600">{cap.description}</p>
+            </div>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <!-- Compliance + guides (English-only content in this batch) -->
+  {
+    isDefault && (
+      <section class="border-t border-slate-100 bg-slate-50 py-16 lg:py-20">
+        <div class="wrap grid gap-12 lg:grid-cols-2">
+          <div>
+            <p class="eyebrow">{copy.compliance.eyebrow}</p>
+            <h2 class="mt-3 text-3xl font-bold">{copy.compliance.heading}</h2>
+            <p class="mt-4 max-w-xl text-[0.98rem] leading-relaxed text-slate-600">
+              {copy.compliance.lead}
+            </p>
+            <ul class="mt-7 grid gap-3 sm:grid-cols-2">
+              {compliance.map((item) => (
+                <li>
+                  <a href={`/compliance/${item.id}/`} class="card card-hover flex h-full flex-col p-5">
+                    <span class="text-[0.7rem] font-bold uppercase tracking-[0.14em] text-accent">{copy.compliance.badge}</span>
+                    <span class="mt-1.5 font-semibold leading-snug text-brand-dark">{item.data.title}</span>
+                    <span class="mt-2 text-xs text-slate-500">{ui.common.numberPrefix} {item.data.certificateNumber}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+            <a href="/compliance/" class="link-arrow mt-6 text-sm">{copy.compliance.linkLabel}</a>
+          </div>
+          <div>
+            <p class="eyebrow">{copy.guides.eyebrow}</p>
+            <h2 class="mt-3 text-3xl font-bold">{copy.guides.heading}</h2>
+            <p class="mt-4 max-w-xl text-[0.98rem] leading-relaxed text-slate-600">
+              {copy.guides.lead}
+            </p>
+            <ul class="mt-7 divide-y divide-slate-200 border-y border-slate-200">
+              {guides.slice(0, 6).map((guide) => (
+                <li>
+                  <a href={`/guides/${guide.id}/`} class="group flex items-start justify-between gap-4 py-4">
+                    <span>
+                      <span class="text-[0.7rem] font-bold uppercase tracking-[0.14em] text-accent">{guide.data.category}</span>
+                      <span class="mt-1 block font-semibold leading-snug text-brand-dark group-hover:text-accent">{guide.data.title}</span>
+                    </span>
+                    <svg width="16" height="16" viewBox="0 0 20 20" fill="none" aria-hidden="true" class="mt-1 shrink-0 text-slate-300 transition-colors group-hover:text-accent">
+                      <path d="M4 10h11m0 0l-4.2-4.2M15 10l-4.2 4.2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </a>
+                </li>
+              ))}
+            </ul>
+            <a href="/guides/" class="link-arrow mt-6 text-sm">{copy.guides.linkLabel}</a>
+          </div>
+        </div>
+      </section>
+    )
+  }
+
+  <CtaBand />
+</BaseLayout>

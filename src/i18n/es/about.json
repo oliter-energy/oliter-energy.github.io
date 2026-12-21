@@ -1,0 +1,83 @@
+{
+  "title": "Sobre Oliter",
+  "h1": "Baterías de almacenamiento y sistemas de potencia fabricados en Gaoyou, China",
+  "summary": "Jiangsu Oliter Energy Technology Co., Ltd. es un fabricante con sede en Gaoyou de baterías LiFePO4 de almacenamiento, paquetes de sustitución de plomo-ácido, celdas prismáticas y paquetes de potencia para vehículos eléctricos. Fundada en 1998, Oliter opera una base de producción de 50.000 m² y suministra a clientes residenciales, comerciales, de servicios públicos y de transporte en más de 60 países, con ensamblaje propio, integración de BMS y documentación de exportación.",
+  "seoTitle": "Sobre Oliter | Fabricante de almacenamiento de energía en Gaoyou, China",
+  "metaDescription": "Oliter Energy: fundada en 1998 en Gaoyou, Jiangsu; base de producción de 50.000 m²; almacenamiento LiFePO4, baterías de sustitución de plomo-ácido y paquetes para VE.",
+  "imageAlt": "Edificio principal de oficinas y entrada ajardinada del campus de Oliter Energy en Gaoyou, Jiangsu",
+  "story": [
+    "Jiangsu Oliter Energy Technology Co., Ltd. se fundó en 1998 en Gaoyou, Yangzhou, Jiangsu, y pasó de ser un fabricante de baterías a un proveedor de baterías de almacenamiento, sistemas de microrred y paquetes de potencia. La empresa opera una base de producción moderna de 50.000 m² y atiende a más de 20 sectores.",
+    "La gama de Oliter incluye baterías LiFePO4 de pared y apilables para hogar, baterías de rack de 51,2 V y 204,8 V, BESS en contenedor de 500 kWh a 2 MWh, baterías de sustitución de plomo-ácido de 12,8 V y 25,6 V, celdas prismáticas de 3,2 V 100 Ah, paquetes para motos eléctricas y paquetes estándar para vehículos eléctricos. La ingeniería propia abarca selección de celdas, ensamblaje de paquetes, integración de BMS, pruebas de rutina y configuración de sistemas.",
+    "La compañía está reconocida como Empresa Nacional de Alta Tecnología, Empresa Nacional Especializada 'Little Giant' y Fábrica Nacional Verde, y posee 94 patentes, incluidas 31 patentes de invención. Los productos Oliter se exportan a más de 60 países y regiones, con proyectos entregados como una planta fotovoltaica conectada a red de 1 MW en Tonga, alumbrado solar en Uganda, almacenamiento doméstico en México y un reemplazo de baterías UPS para el centro de datos de Huatai Securities."
+  ],
+  "stats": [
+    {
+      "value": "1998",
+      "label": "Año de fundación en Gaoyou, Jiangsu"
+    },
+    {
+      "value": "50.000 m²",
+      "label": "Base de producción moderna"
+    },
+    {
+      "value": "94",
+      "label": "Patentes, incluidas 31 de invención"
+    },
+    {
+      "value": "60+",
+      "label": "Países y regiones abastecidos"
+    }
+  ],
+  "capabilities": [
+    {
+      "title": "Selección de celdas LiFePO4 y ensamblaje de paquetes",
+      "description": "Las celdas se clasifican y emparejan antes del ensamblaje del módulo y después se integran con barras colectoras, placas BMS y carcasas para baterías de 12,8 V a 204,8 V y pilas de mayor tensión."
+    },
+    {
+      "title": "Integración de BMS e ingeniería de sistemas",
+      "description": "Los ingenieros revisan el perfil de carga, la ventana de tensión del inversor, las horas de respaldo y el entorno del sitio, y confirman cantidad de baterías, configuración serie-paralelo y requisitos de comunicación antes de cotizar."
+    },
+    {
+      "title": "Integración de BESS en contenedor",
+      "description": "Racks de baterías, conversión de potencia, gestión de energía, refrigeración por aire forzado y distribución auxiliar se integran en contenedores exteriores de 20 a 40 pies para proyectos comerciales, de servicios públicos y microrredes."
+    },
+    {
+      "title": "Soporte OEM, ODM y de exportación",
+      "description": "Se ofrecen carcasas, etiquetas y documentación de marca privada, configuraciones de paquete personalizadas, documentación de transporte UN 38.3 y embalaje de exportación para distribuidores, instaladores e integradores."
+    }
+  ],
+  "qualityPoints": [
+    "Inspección de entrada de celdas, placas BMS, barras colectoras, carcasas y terminales según la especificación aprobada",
+    "Clasificación de celdas por capacidad y resistencia interna antes del ensamblaje del módulo, con registro de los grupos emparejados",
+    "Controles en proceso de par de apriete, aislamiento, polaridad y comunicación BMS en cada estación de ensamblaje",
+    "Cribado de tensión y aislamiento en cada módulo, más verificación de capacidad por muestreo en cada lote",
+    "Revisión final de etiqueta, embalaje y documentos contra la hoja de configuración aprobada antes del despacho"
+  ],
+  "markets": [
+    "Europa",
+    "Sudeste Asiático",
+    "África",
+    "América Latina",
+    "Oriente Medio",
+    "Asia Central",
+    "Oceanía"
+  ],
+  "storyHeading": "De fabricante de baterías en Gaoyou a proveedor internacional de almacenamiento",
+  "capabilitiesLead": "La ingeniería, el ensamblaje de paquetes, las pruebas y la preparación de exportación se realizan bajo un mismo techo. Las celdas, placas BMS, conectores y carcasas proceden de una base de proveedores cualificada y auditada según la norma de inspección de entrada de Oliter.",
+  "qualityHeading": "Calidad gestionada desde la selección de celdas hasta el despacho final",
+  "qualityLead": "Los controles de calidad se realizan en cada etapa de producción y no al final de la línea. Los pasos siguientes se ejecutan bajo el sistema de gestión de la calidad ISO 9001 y el sistema de gestión ambiental ISO 14001 de Oliter.",
+  "qualityLink": {
+    "label": "Ver el registro ISO 9001 / ISO 14001",
+    "href": "/compliance/iso-9001-iso-14001/"
+  },
+  "marketsHeading": "Al servicio de más de 60 países y regiones",
+  "marketsLead": "Los envíos de exportación se preparan con resúmenes de ensayo UN 38.3, fichas de datos de seguridad y documentación de mercancías peligrosas de clase 9. Los Incoterms, puertos de carga y etiquetas específicas de destino se confirman en cada cotización.",
+  "cta": {
+    "title": "¿Trabaja en un proyecto de almacenamiento o baterías? Deje que nuestros ingenieros revisen el requisito.",
+    "text": "Envíe el perfil de carga, la ventana de tensión o la especificación del paquete. Responderemos con una configuración de batería ajustada, fichas técnicas y una cotización consolidada.",
+    "primaryLabel": "Solicitar cotización / RFQ",
+    "primaryHref": "/contact/#rfq",
+    "secondaryLabel": "Ver productos",
+    "secondaryHref": "/products/"
+  }
+}

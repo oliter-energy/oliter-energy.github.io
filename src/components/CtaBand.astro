@@ -1,6 +1,5 @@
 ---
-import pages from '@/data/pages.json';
-import { ui } from '@/lib/ui';
+import { getCopy, getUi, localeFromPath, localePath } from '@/lib/i18n';
 
 interface Props {
   title?: string;
@@ -11,7 +10,9 @@ interface Props {
   secondaryHref?: string;
 }
 
-const cta = pages.cta;
+const locale = localeFromPath(Astro.url.pathname);
+const ui = getUi(locale);
+const cta = getCopy(locale).cta;
 const {
   title = cta.title,
   text = cta.text,
@@ -20,6 +21,9 @@ const {
   secondaryLabel = cta.secondaryLabel,
   secondaryHref = cta.secondaryHref,
 } = Astro.props;
+// Base-path hrefs (e.g. "/contact/#rfq") get the current locale prefix; absolute/external URLs pass through.
+const prefix = (href: string) => (/^\/(?!\/)/.test(href) ? localePath(href, locale) : href);
+void locale;
 ---
 
 <section class="relative overflow-hidden bg-brand text-white">
@@ -31,9 +35,9 @@ const {
       <p class="mt-3 text-base leading-relaxed text-slate-300">{text}</p>
     </div>
     <div class="flex flex-col gap-3 sm:flex-row lg:flex-col lg:items-stretch xl:flex-row">
-      <a href={primaryHref} class="btn btn-light whitespace-nowrap">{primaryLabel}</a>
+      <a href={prefix(primaryHref)} class="btn btn-light whitespace-nowrap">{primaryLabel}</a>
       <a
-        href={secondaryHref}
+        href={prefix(secondaryHref)}
         class="btn whitespace-nowrap border border-white/30 text-white hover:bg-white/10"
       >
         {secondaryLabel}

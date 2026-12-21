@@ -1,0 +1,87 @@
+{
+  "eyebrow": "Legal",
+  "seoTitle": "Política de privacidad y aviso de cookies | {wordmark}",
+  "title": "Política de privacidad y aviso de cookies",
+  "description": {
+    "consent": "Aviso de privacidad de {siteHost}: cómo {wordmark} trata los datos de RFQ, las cookies de Google Analytics basadas en consentimiento y sus derechos.",
+    "direct": "Aviso de privacidad de {siteHost}: cómo {wordmark} trata los datos de RFQ, las cookies de Google Analytics y sus derechos y opciones de exclusión.",
+    "off": "Aviso de privacidad de {siteHost}: cómo {wordmark} trata los datos de RFQ y sus derechos sobre los datos."
+  },
+  "heroLead": {
+    "consent": "Qué recopilamos a través de este sitio web, por qué lo recopilamos y las opciones que tiene, incluidas las cookies analíticas que solo se cargan tras aceptar.",
+    "direct": "Qué recopilamos a través de este sitio web, por qué lo recopilamos y las opciones que tiene, incluido cómo excluirse de las cookies analíticas.",
+    "off": "Qué recopilamos a través de este sitio web, por qué lo recopilamos y las opciones que tiene."
+  },
+  "lastUpdated": "21 de diciembre de 2026",
+  "updatedLabel": "Última actualización:",
+  "navHome": "Inicio",
+  "breadcrumb": "Política de privacidad",
+  "whoHeading": "1. Quiénes somos",
+  "whoText": "{legalName} («{wordmark}», «nosotros») opera {siteHost}, el sitio web que está leyendo. Somos el responsable del tratamiento de los datos personales descritos en este aviso. Para cualquier cuestión o solicitud de privacidad, contáctenos en {email} o escríbanos a {street}, {district}, {city} {postalCode}, {countryName}.",
+  "collectHeading": "2. Qué recopilamos",
+  "collectLead": "Datos de consulta que usted envía. Cuando envía una solicitud de cotización o una consulta técnica, recopilamos lo que introduce en el formulario: nombre, empresa, correo electrónico, teléfono o WhatsApp, país o puerto, tipo de consulta, producto de interés, cantidad, cómo nos encontró y su mensaje.",
+  "collectTech": "Datos técnicos asociados a una consulta. Para entregar y enrutar su consulta también registramos la página desde la que la envió, la etiqueta del producto seleccionado, el idioma del navegador (como indicio de país) y la hora de envío. Nuestro relé de formularios está alojado en Vercel y es accesible desde internet pública, por lo que los registros estándar del servidor (como dirección IP, agente de usuario y marca de tiempo) pueden tratarse por seguridad y prevención de abusos.",
+  "analyticsWhat": {
+    "consent": "Datos analíticos, solo con su consentimiento. Si pulsa «Aceptar analítica», {analyticsName} se ejecuta en nuestras páginas y recopila URL de página, referente, ubicación aproximada derivada de su dirección IP, tipo de dispositivo y navegador, y eventos de interacción como clics en enlaces salientes. Lo configuramos sin funciones publicitarias y nunca enviamos su nombre, correo, teléfono ni contenido del mensaje a {analyticsName}. Si rechaza, no se carga ningún script analítico.",
+    "direct": "Datos analíticos. Usamos {analyticsName} para entender qué páginas, productos y guías ayudan a los compradores. Recopila URL de página, referente, ubicación aproximada derivada de su dirección IP, tipo de dispositivo y navegador, y eventos de interacción como clics en enlaces salientes. Lo configuramos sin funciones publicitarias y nunca enviamos su nombre, correo, teléfono ni contenido del mensaje a {analyticsName}. Puede impedir su carga bloqueando las cookies de este sitio en su navegador o instalando el complemento de exclusión de Google Analytics.",
+    "off": "Este sitio web no ejecuta ningún script de analítica ni publicidad de terceros."
+  },
+  "collectTail": "No solicitamos ni recopilamos conscientemente datos personales de categorías especiales, y este sitio web B2B no está dirigido a menores.",
+  "cookiesHeading": "3. Cookies y almacenamiento local",
+  "cookiesIntro": {
+    "consent": "No usamos cookies publicitarias, complementos sociales ni píxeles de seguimiento de terceros. Las únicas cookies son las de Google Analytics que se instalan después de que acepte la analítica:",
+    "direct": "No usamos cookies publicitarias, complementos sociales ni píxeles de seguimiento de terceros. Las únicas cookies son las de Google Analytics que se instalan al visitar nuestras páginas:",
+    "off": "No usamos cookies publicitarias, complementos sociales, píxeles de seguimiento de terceros ni cookies analíticas."
+  },
+  "cookiesTable": {
+    "colName": "Nombre",
+    "colPurpose": "Finalidad",
+    "colDuration": "Duración",
+    "gaName": "_ga",
+    "gaPurpose": "Distingue navegadores para que Google Analytics pueda informar de visitas entre sesiones.",
+    "gaIdName": "_ga_{measurementId}",
+    "gaIdPurpose": "Mantiene el estado de sesión de GA4 para la propiedad {measurementId}.",
+    "twoYears": "2 años",
+    "consentName": "oe:analytics-consent",
+    "consentPurpose": "Entrada de almacenamiento local (no es una cookie) que recuerda si aceptó o rechazó la analítica.",
+    "untilClear": "Hasta que borre los datos del navegador"
+  },
+  "useHeading": "4. Cómo y por qué lo usamos",
+  "useLead": "Usamos los datos de consulta para responder a su solicitud, preparar cotizaciones, prestar soporte técnico y mantener registros de nuestra relación comercial. Este tratamiento es necesario para adoptar medidas a petición suya antes de un contrato y para nuestro interés legítimo en responder a consultas comerciales.",
+  "analyticsUse": {
+    "consent": "Usamos los datos analíticos, solo cuando usted ha dado su consentimiento, para entender qué productos, guías y páginas ayudan a los compradores y así mejorar el sitio web. Puede retirar su consentimiento en cualquier momento pulsando «Configuración de cookies» en el pie de página y rechazando, o borrando los datos del navegador para este sitio.",
+    "direct": "Usamos los datos analíticos para entender qué productos, guías y páginas ayudan a los compradores y así mejorar el sitio web. Esto se basa en nuestro interés legítimo en medir y mejorar nuestro sitio web B2B. Puede excluirse en cualquier momento bloqueando las cookies de este sitio en su navegador, borrando las cookies ya instaladas o instalando el complemento de exclusión de Google Analytics (tools.google.com/dlpage/gaoptout). Bloquear la analítica no afecta a cotizaciones ni soporte.",
+    "off": ""
+  },
+  "useTail": "No vendemos sus datos personales ni los compartimos para publicidad conductual entre contextos.",
+  "sharingHeading": "5. Quién los trata por nosotros",
+  "sharingText": "Las consultas llegan a nuestro equipo de ventas a través de nuestro grupo de WeChat Corporativo (WeCom) y nuestra bandeja de correo, y están alojadas por nuestros proveedores de servicios: {processors}. Estos proveedores tratan los datos en nuestro nombre conforme a sus términos de tratamiento. Como estamos establecidos en China, su consulta puede transferirse a China y ser tratada por nuestro equipo allí; adoptamos medidas razonables para protegerla conforme a este aviso.",
+  "processors": {
+    "github": "GitHub (alojamiento web estático)",
+    "vercel": "Vercel (relé de formularios)",
+    "ga4": "Google (Google Analytics{consent})",
+    "consentSuffix": ", solo tras el consentimiento",
+    "other": "proveedor de analítica"
+  },
+  "retentionHeading": "6. Cuánto tiempo lo conservamos",
+  "retentionText": "Los registros de consulta se conservan el tiempo necesario para responder a su solicitud y mantener nuestros registros comerciales, y después se eliminan o archivan según nuestra práctica interna de retención. {analyticsRetention} Los registros del servidor de nuestros proveedores de alojamiento se conservan durante los breves periodos que estos utilizan por seguridad y operaciones.",
+  "analyticsRetention": {
+    "consent": "Los datos de eventos de Google Analytics se conservan hasta 14 meses.",
+    "direct": "Los datos de eventos de Google Analytics se conservan hasta 14 meses."
+  },
+  "rightsHeading": "7. Sus derechos",
+  "rightsText": "Según dónde resida, puede tener derecho a acceder a los datos personales que tenemos sobre usted, corregirlos, eliminarlos, restringir u oponerse a su tratamiento, recibirlos en formato portable o {rightsMode}. También puede presentar una reclamación ante su autoridad de protección de datos local. Para ejercer un derecho, escríbanos a {email} y responderemos en el plazo exigido por la ley aplicable.",
+  "rightsMode": {
+    "consent": "retirar el consentimiento en cualquier momento",
+    "direct": "oponerse a la analítica en cualquier momento"
+  },
+  "changesHeading": "8. Cambios en este aviso",
+  "changesText": "Podemos actualizar este aviso cuando cambien nuestras herramientas o procesos. La fecha de «última actualización» de esta página muestra la revisión más reciente.",
+  "contactHeading": "¿Preguntas sobre sus datos?",
+  "contactText": "Escriba un correo o llame al {phone}. {note}",
+  "contactNote": {
+    "consent": "Puede cambiar su elección de analítica en cualquier momento con «Configuración de cookies» en el pie de página.",
+    "direct": "Puede excluirse de la analítica en cualquier momento bloqueando las cookies de este sitio o usando el complemento de exclusión de Google.",
+    "off": "Este sitio no tiene analítica de terceros activada."
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "tagline": "LiFePO4 电池、储能系统与动力电源解决方案，助力零碳未来",
+  "heroImage": {
+    "alt": "位于高邮的 Oliter 工厂园区航拍，屋顶铺设光伏阵列"
+  },
+  "ogImage": {
+    "alt": "OLITER Energy — LiFePO4 电池与储能系统"
+  },
+  "contact": {
+    "hours": "周一至周五 08:30–18:00（GMT+8）；售后 7×24 小时支持",
+    "responseTime": "一个工作日内"
+  },
+  "address": {
+    "street": "江苏省高邮市经济开发区波司登大道 88 号",
+    "district": "高邮市",
+    "city": "扬州市",
+    "region": "江苏省",
+    "countryName": "中国"
+  },
+  "nav": [
+    {
+      "label": "产品",
+      "href": "/products/"
+    },
+    {
+      "label": "解决方案",
+      "href": "/solutions/"
+    },
+    {
+      "label": "常见问题",
+      "href": "/faq/"
+    },
+    {
+      "label": "关于我们",
+      "href": "/about/"
+    }
+  ],
+  "footer": {
+    "blurb": "江苏 Oliter Energy Technology 专注 LiFePO4 户用及商用储能电池、机架与集装箱储能、铅酸替代电池、方形电芯及电动汽车动力电池包。",
+    "columns": [
+      {
+        "title": "产品",
+        "links": [
+          {
+            "label": "全部产品",
+            "href": "/products/"
+          },
+          {
+            "label": "户用储能",
+            "href": "/products/category/residential-energy-storage/"
+          },
+          {
+            "label": "工商业与公用事业储能",
+            "href": "/products/category/commercial-utility-storage/"
+          },
+          {
+            "label": "LiFePO4 电池与电芯",
+            "href": "/products/category/lifepo4-batteries/"
+          },
+          {
+            "label": "动力电池",
+            "href": "/products/category/power-batteries/"
+          }
+        ]
+      },
+      {
+        "title": "解决方案",
+        "links": [
+          {
+            "label": "数据中心与 UPS 备电",
+            "href": "/solutions/data-center-power/"
+          },
+          {
+            "label": "通信基站供电",
+            "href": "/solutions/telecom-site-power/"
+          },
+          {
+            "label": "光储微电网",
+            "href": "/solutions/solar-storage-microgrids/"
+          }
+        ]
+      },
+      {
+        "title": "公司",
+        "links": [
+          {
+            "label": "关于 Oliter",
+            "href": "/about/"
+          },
+          {
+            "label": "常见问题",
+            "href": "/faq/"
+          },
+          {
+            "label": "联系我们与询价",
+            "href": "/contact/"
+          },
+          {
+            "label": "隐私政策",
+            "href": "/privacy/"
+          }
+        ]
+      }
+    ],
+    "legal": "© 2026 江苏 Oliter Energy Technology Co., Ltd. 保留所有权利。"
+  }
+}

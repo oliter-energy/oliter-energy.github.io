@@ -1,0 +1,26 @@
+---
+import type { GetStaticPaths } from 'astro';
+import CategoryDetail from '@/views/CategoryDetail.astro';
+import { getCategories, type Category } from '@/lib/content';
+import { TRANSLATED_LOCALES, localeDef, type Locale } from '@/lib/i18n';
+
+export const getStaticPaths: GetStaticPaths = () => {
+  const paths = [];
+  for (const code of TRANSLATED_LOCALES) {
+    const categories = getCategories(code as Locale);
+    for (const category of categories) {
+      paths.push({
+        params: { lang: localeDef(code).segment, category: category.slug },
+        props: { category },
+      });
+    }
+  }
+  return paths;
+};
+
+interface Props {
+  category: Category;
+}
+const { category } = Astro.props;
+---
+<CategoryDetail category={category} />

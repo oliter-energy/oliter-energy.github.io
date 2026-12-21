@@ -1,11 +1,12 @@
 ---
-import { ui } from '@/lib/ui';
+import { getUi, localeFromPath } from '@/lib/i18n';
 
 interface Props {
   specs: { label: string; value: string }[];
   caption?: string;
 }
 
+const ui = getUi(localeFromPath(Astro.url.pathname));
 const { specs, caption = ui.productPage.specsHeading } = Astro.props;
 ---
 

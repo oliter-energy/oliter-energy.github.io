@@ -16,7 +16,8 @@
     "updatedPrefix": "Updated",
     "minRead": "min read",
     "faqHeading": "Frequently asked questions",
-    "numberPrefix": "No."
+    "numberPrefix": "No.",
+    "homeLabel": "home"
   },
   "nav": {
     "home": "Home",
@@ -35,7 +36,8 @@
     "faqLink": "FAQ",
     "primaryNavAria": "Primary",
     "mobileNavAria": "Mobile",
-    "openMenuAria": "Open navigation menu"
+    "openMenuAria": "Open navigation menu",
+    "languageAria": "Language"
   },
   "footer": {
     "sitemap": "Sitemap",
@@ -140,7 +142,10 @@
     "contactEmailLabel": "Email:",
     "contactPhoneLabel": "Phone:",
     "contactWhatsappLabel": "WhatsApp:",
-    "relatedHeading": "Related products"
+    "relatedHeading": "Related products",
+    "bylineTeam": "By the {brand} engineering team",
+    "specsCaptionSuffix": "technical specifications",
+    "compareSpecHeading": "Specification"
   },
   "solutionsIndex": {
     "readLink": "Read the solution"

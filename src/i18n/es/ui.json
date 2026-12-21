@@ -1,0 +1,319 @@
+{
+  "common": {
+    "skipToContent": "Saltar al contenido principal",
+    "demoLabel": "Demo",
+    "quickAnswer": "Respuesta rápida",
+    "getQuote": "Solicitar cotización / RFQ",
+    "browseProducts": "Ver productos",
+    "allProducts": "Todos los productos",
+    "askEngineers": "Consultar a nuestros ingenieros",
+    "viewDetails": "Ver detalles",
+    "viewDetailsAria": "Ver detalles de {title}",
+    "datasheetLink": "Ficha técnica (PDF)",
+    "downloadDatasheetAria": "Descargar ficha técnica de {title}",
+    "productImageAlt": "{title} — imagen del producto",
+    "pdfBadge": "PDF",
+    "updatedPrefix": "Actualizado",
+    "minRead": "min de lectura",
+    "faqHeading": "Preguntas frecuentes",
+    "numberPrefix": "N.º",
+    "homeLabel": "inicio"
+  },
+  "nav": {
+    "home": "Inicio",
+    "products": "Productos",
+    "solutions": "Soluciones",
+    "compliance": "Cumplimiento",
+    "guides": "Guías",
+    "about": "Nosotros",
+    "faq": "FAQ",
+    "contact": "Contacto",
+    "breadcrumbAria": "Ruta de navegación"
+  },
+  "header": {
+    "quoteCta": "Pedir cotización",
+    "mobileQuoteCta": "Pedir cotización / RFQ",
+    "faqLink": "FAQ",
+    "primaryNavAria": "Navegación principal",
+    "mobileNavAria": "Navegación móvil",
+    "openMenuAria": "Abrir menú de navegación",
+    "languageAria": "Idioma"
+  },
+  "footer": {
+    "sitemap": "Mapa del sitio",
+    "privacy": "Política de privacidad",
+    "cookieSettings": "Configuración de cookies",
+    "contact": "Contacto",
+    "whatsappPrefix": "WhatsApp: "
+  },
+  "ctaBand": {
+    "eyebrow": "Siguiente paso"
+  },
+  "home": {
+    "heroSince": "desde",
+    "inShortLabel": "En breve",
+    "primaryCta": {
+      "label": "Solicitar cotización / RFQ",
+      "href": "/contact/#rfq"
+    },
+    "secondaryCta": {
+      "label": "Ver productos",
+      "href": "/products/"
+    }
+  },
+  "about": {
+    "breadcrumb": "Nosotros",
+    "eyebrow": "Sobre {brand}",
+    "primaryCta": {
+      "label": "Iniciar una conversación",
+      "href": "/contact/#rfq"
+    },
+    "secondaryCta": {
+      "label": "Certificaciones",
+      "href": "/compliance/"
+    },
+    "factsAria": "Datos de la empresa",
+    "storyEyebrow": "Nuestra historia",
+    "capabilitiesEyebrow": "Capacidades",
+    "capabilitiesHeading": "Lo que hacemos internamente",
+    "qualityEyebrow": "Calidad",
+    "marketsEyebrow": "Mercados de exportación",
+    "visitHeading": "Visítenos o contáctenos",
+    "contactLabels": {
+      "address": "Dirección",
+      "email": "Correo",
+      "phone": "Teléfono",
+      "hours": "Horario",
+      "whatsapp": "WhatsApp"
+    }
+  },
+  "notFound": {
+    "errorCode": "Error 404",
+    "homeCta": {
+      "label": "Volver al inicio",
+      "href": "/"
+    },
+    "productsCta": {
+      "label": "Ver productos",
+      "href": "/products/"
+    },
+    "contactCta": {
+      "label": "Contáctenos",
+      "href": "/contact/"
+    },
+    "guidesLink": "Guías",
+    "faqLink": "FAQ"
+  },
+  "faq": {
+    "breadcrumb": "FAQ",
+    "topicsAria": "Temas de preguntas frecuentes",
+    "primaryCta": {
+      "label": "Consultar a nuestros ingenieros",
+      "href": "/contact/#rfq"
+    },
+    "secondaryCta": {
+      "label": "Leer las guías",
+      "href": "/guides/"
+    }
+  },
+  "productsIndex": {
+    "categoriesAria": "Categorías de productos",
+    "modelSingular": "modelo",
+    "modelPlural": "modelos"
+  },
+  "categoryPage": {
+    "seeTheModel": "Ver el modelo",
+    "seeModels": "Ver {count} modelos"
+  },
+  "productPage": {
+    "requestDatasheet": "Solicitar ficha técnica",
+    "downloadsLabel": "Descargas:",
+    "featuresHeading": "Características principales",
+    "specsHeading": "Especificaciones técnicas",
+    "specsIntro": "Se muestra la configuración estándar. Los valores están sujetos al plano aprobado y a la tabla de presión-temperatura del material seleccionado.",
+    "applicationsHeading": "Aplicaciones típicas",
+    "certificationsHeading": "Certificaciones y normas",
+    "certificationsTextPrefix": "Las siguientes marcas y normas aplican a la configuración estándar. Consulte la",
+    "certificationsLinkLabel": "página de cumplimiento",
+    "certificationsTextSuffix": "para números de certificado y alcance.",
+    "documentsHeading": "Documentos",
+    "docMeta": "Documento PDF — se abre en una nueva pestaña o se descarga",
+    "downloadLabel": "Descargar",
+    "contactEmailLabel": "Correo:",
+    "contactPhoneLabel": "Teléfono:",
+    "contactWhatsappLabel": "WhatsApp:",
+    "relatedHeading": "Productos relacionados",
+    "bylineTeam": "Por el equipo de ingeniería de {brand}",
+    "specsCaptionSuffix": "especificaciones técnicas",
+    "compareSpecHeading": "Especificación"
+  },
+  "solutionsIndex": {
+    "readLink": "Leer la solución"
+  },
+  "solutionPage": {
+    "eyebrow": "Solución por sector",
+    "industriesAria": "Sectores atendidos",
+    "statsHeading": "El paquete en resumen",
+    "productsHeading": "Productos recomendados"
+  },
+  "complianceIndex": {
+    "recordBadge": "Registro",
+    "certificateNumber": "Número de certificado",
+    "validUntil": "Válido hasta",
+    "issuedBy": "Emitido por",
+    "viewRecord": "Ver registro de certificación",
+    "pdfCopy": "Copia PDF"
+  },
+  "complianceDetail": {
+    "eyebrow": "Registro de certificación",
+    "cardTitle": "Registro de certificación",
+    "downloadPrefix": "Descargar",
+    "lastReviewedPrefix": "Última revisión",
+    "documentReferenceLabel": "Referencia del documento",
+    "recordLabels": {
+      "certificate": "Certificado",
+      "certificateNumber": "Número de certificado",
+      "issuedBy": "Emitido por",
+      "validFrom": "Válido desde",
+      "validUntil": "Válido hasta",
+      "scope": "Alcance"
+    },
+    "documentsHeading": "Documentos",
+    "coveredHeading": "Productos cubiertos",
+    "promo": {
+      "title": "¿Necesita este certificado para una licitación?",
+      "text": "Envíenos el nombre del proyecto y la lista de documentos requeridos. Prepararemos las copias del certificado y muestras de informes de ensayo.",
+      "buttonLabel": "Solicitar documentos",
+      "buttonHref": "/contact/#rfq",
+      "secondaryLabel": "Todos los registros",
+      "secondaryHref": "/compliance/"
+    }
+  },
+  "guidesIndex": {
+    "readLink": "Leer la guía"
+  },
+  "guidePage": {
+    "byline": "Por el equipo de ingeniería de {brand}",
+    "topicsAria": "Temas",
+    "backLink": "Volver a todas las guías",
+    "productsHeading": "Productos mencionados en esta guía"
+  },
+  "contact": {
+    "breadcrumb": "Contacto",
+    "formHeading": "Enviar una consulta",
+    "formIntro": "Solo su correo electrónico es necesario para empezar; todo lo demás es opcional. Los archivos adjuntos, como listas de materiales o planos, pueden enviarse por correo después de enviar el formulario.",
+    "labels": {
+      "name": "Nombre completo",
+      "company": "Empresa",
+      "email": "Correo corporativo",
+      "phone": "Teléfono / WhatsApp",
+      "country": "País o puerto de destino",
+      "intent": "Tipo de consulta",
+      "product": "Producto de interés",
+      "quantity": "Cantidad",
+      "message": "Su requerimiento",
+      "messageOptional": "(opcional)",
+      "source": "¿Cómo nos encontró?"
+    },
+    "placeholders": {
+      "name": "María García",
+      "company": "Empresa o nombre del proyecto",
+      "email": "usted@empresa.com",
+      "phone": "+34 600 000 000",
+      "country": "p. ej. Alemania, Hamburgo",
+      "quantity": "p. ej. 20 uds., 1 partida",
+      "message": "Indique capacidad, voltaje, aplicación, cantidad o cualquier otro dato relevante; unas pocas palabras bastan.",
+      "productEmpty": "Aún no lo sé — ayúdenme a elegir"
+    },
+    "intents": [
+      {
+        "value": "rfq",
+        "label": "Solicitar cotización / RFQ"
+      },
+      {
+        "value": "datasheet",
+        "label": "Solicitar ficha técnica"
+      },
+      {
+        "value": "technical",
+        "label": "Consulta técnica"
+      },
+      {
+        "value": "other",
+        "label": "Otro"
+      }
+    ],
+    "honeypotLabel": "Deje este campo vacío",
+    "consent": "Acepto que {brand} utilice estos datos para responder a mi consulta.",
+    "submitLabel": "Enviar consulta",
+    "preferEmail": "¿Prefiere correo? Escriba a",
+    "fallbackTitle": "Su consulta está lista para enviar por correo",
+    "fallbackBody": "Si el formulario en línea no pudo entregarse, sus respuestas se han preparado como borrador de correo a {email}. Abra el borrador y pulse enviar: no se pierde nada.",
+    "fallbackOpenLabel": "Abrir borrador de correo",
+    "fallbackCopyLabel": "Copiar texto de la consulta",
+    "fallbackCopiedLabel": "Copiado al portapapeles",
+    "fallbackCopyFailedLabel": "Seleccione el texto de arriba y cópielo manualmente",
+    "fallbackDirectWrite": "También puede escribirnos directamente a {email}.",
+    "detailsHeading": "Datos de contacto",
+    "detailsTags": {
+      "email": "Correo",
+      "phone": "Teléfono",
+      "whatsapp": "WhatsApp",
+      "factory": "Fábrica"
+    },
+    "detailsEmailNote": "Mesa de ventas y RFQ",
+    "whatsappButton": "Escríbanos por WhatsApp",
+    "nextStepsHeading": "Qué sucede después",
+    "usefulPagesHeading": "Páginas útiles antes de enviar",
+    "messages": {
+      "emailRequired": "Introduzca su correo electrónico para que podamos responderle.",
+      "emailInvalid": "Este correo no parece válido. Revíselo e inténtelo de nuevo.",
+      "notConfigured": "El formulario en línea aún no está configurado. Su consulta se ha preparado como borrador de correo abajo.",
+      "sending": "Enviando su consulta...",
+      "success": "Gracias. Su consulta ha sido enviada y le responderemos en un día hábil.",
+      "failed": "No pudimos entregar el formulario automáticamente. Su consulta se ha preparado como borrador de correo abajo, o escríbanos a {email}."
+    },
+    "sourceOptions": [
+      {
+        "value": "",
+        "label": "Seleccione una opción (opcional)"
+      },
+      {
+        "value": "Google search",
+        "label": "Búsqueda en Google"
+      },
+      {
+        "value": "Bing or other search engine",
+        "label": "Bing u otro buscador"
+      },
+      {
+        "value": "AI assistant (ChatGPT, Perplexity, Gemini)",
+        "label": "Asistente de IA (ChatGPT, Perplexity, Gemini)"
+      },
+      {
+        "value": "LinkedIn",
+        "label": "LinkedIn"
+      },
+      {
+        "value": "YouTube",
+        "label": "YouTube"
+      },
+      {
+        "value": "B2B marketplace (Alibaba, Made-in-China)",
+        "label": "Marketplace B2B (Alibaba, Made-in-China)"
+      },
+      {
+        "value": "Referral or existing customer",
+        "label": "Recomendación o cliente existente"
+      },
+      {
+        "value": "Trade show or exhibition",
+        "label": "Feria o exposición"
+      },
+      {
+        "value": "Other",
+        "label": "Otro"
+      }
+    ]
+  }
+}

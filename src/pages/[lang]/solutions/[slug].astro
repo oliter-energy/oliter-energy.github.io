@@ -1,0 +1,26 @@
+---
+import type { GetStaticPaths } from 'astro';
+import SolutionDetail from '@/views/SolutionDetail.astro';
+import { getSolutions, solutionSlug, type SolutionEntry } from '@/lib/content';
+import { TRANSLATED_LOCALES, localeDef, type Locale } from '@/lib/i18n';
+
+export const getStaticPaths: GetStaticPaths = async () => {
+  const paths = [];
+  for (const code of TRANSLATED_LOCALES) {
+    const solutions = await getSolutions(code as Locale);
+    for (const solution of solutions) {
+      paths.push({
+        params: { lang: localeDef(code).segment, slug: solutionSlug(solution) },
+        props: { solution },
+      });
+    }
+  }
+  return paths;
+};
+
+interface Props {
+  solution: SolutionEntry;
+}
+const { solution } = Astro.props;
+---
+<SolutionDetail solution={solution} />

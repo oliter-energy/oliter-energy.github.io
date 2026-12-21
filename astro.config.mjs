@@ -13,12 +13,12 @@ export default defineConfig({
     format: 'directory',
     inlineStylesheets: 'auto',
   },
-  // Default locale 'en' is served at the root. Additional locales (de, es) are
-  // reserved for future sub-directory expansions (e.g. /de/...) without
-  // changing existing English URLs.
+  // Default locale 'en' is served at the root. Active translations are generated as
+  // sub-directories by src/pages/[lang]/... (es -> /es/, zh-CN -> /zh/).
+  // Reserved for later batches: de (/de/), ru (/ru/), ar (/ar/, RTL).
   i18n: {
     defaultLocale: 'en',
-    locales: ['en', 'de', 'es'],
+    locales: ['en', 'es', 'zh-CN', 'de', 'ru', 'ar'],
   },
   vite: {
     plugins: [tailwindcss()],

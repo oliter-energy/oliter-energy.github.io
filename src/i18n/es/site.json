@@ -1,0 +1,107 @@
+{
+  "tagline": "Baterías LiFePO4, sistemas de almacenamiento de energía y soluciones de potencia para un futuro cero emisiones",
+  "heroImage": {
+    "alt": "Vista aérea del campus industrial de Oliter en Gaoyou con paneles solares en las cubiertas"
+  },
+  "ogImage": {
+    "alt": "OLITER Energy — baterías LiFePO4 y sistemas de almacenamiento de energía"
+  },
+  "contact": {
+    "hours": "Lun–Vie, 08:30–18:00 (GMT+8); soporte posventa 7×24",
+    "responseTime": "en un día hábil"
+  },
+  "address": {
+    "street": "No. 88 Bosideng Avenue, Zona de Desarrollo Económico de Gaoyou",
+    "district": "Gaoyou",
+    "city": "Yangzhou",
+    "region": "Jiangsu",
+    "countryName": "China"
+  },
+  "nav": [
+    {
+      "label": "Productos",
+      "href": "/products/"
+    },
+    {
+      "label": "Soluciones",
+      "href": "/solutions/"
+    },
+    {
+      "label": "Preguntas frecuentes",
+      "href": "/faq/"
+    },
+    {
+      "label": "Nosotros",
+      "href": "/about/"
+    }
+  ],
+  "footer": {
+    "blurb": "Baterías LiFePO4 para uso residencial y comercial, almacenamiento en rack y contenedor, baterías de sustitución de plomo-ácido, celdas prismáticas y paquetes de potencia para vehículos eléctricos de Jiangsu Oliter Energy Technology.",
+    "columns": [
+      {
+        "title": "Productos",
+        "links": [
+          {
+            "label": "Todos los productos",
+            "href": "/products/"
+          },
+          {
+            "label": "Almacenamiento residencial",
+            "href": "/products/category/residential-energy-storage/"
+          },
+          {
+            "label": "Almacenamiento comercial y de servicios públicos",
+            "href": "/products/category/commercial-utility-storage/"
+          },
+          {
+            "label": "Baterías y celdas LiFePO4",
+            "href": "/products/category/lifepo4-batteries/"
+          },
+          {
+            "label": "Baterías de potencia",
+            "href": "/products/category/power-batteries/"
+          }
+        ]
+      },
+      {
+        "title": "Soluciones",
+        "links": [
+          {
+            "label": "Centros de datos y respaldo UPS",
+            "href": "/solutions/data-center-power/"
+          },
+          {
+            "label": "Alimentación para sitios de telecomunicaciones",
+            "href": "/solutions/telecom-site-power/"
+          },
+          {
+            "label": "Microredes solares con almacenamiento",
+            "href": "/solutions/solar-storage-microgrids/"
+          }
+        ]
+      },
+      {
+        "title": "Empresa",
+        "links": [
+          {
+            "label": "Sobre Oliter",
+            "href": "/about/"
+          },
+          {
+            "label": "Preguntas frecuentes",
+            "href": "/faq/"
+          },
+          {
+            "label": "Contacto y RFQ",
+            "href": "/contact/"
+          },
+          {
+            "label": "Política de privacidad",
+            "href": "/privacy/"
+          }
+        ]
+      }
+    ],
+    "legal": "© 2026 Jiangsu Oliter Energy Technology Co., Ltd. Todos los derechos reservados."
+  }
+}

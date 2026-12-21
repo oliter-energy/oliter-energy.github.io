@@ -1,0 +1,1239 @@
+{
+  "specLabels": {
+    "Energy-type Configurations": "能量型配置",
+    "Power-type Configurations": "功率型配置",
+    "Rated Grid Voltage": "额定电网电压",
+    "Allowed Grid Voltage Range": "允许电网电压范围",
+    "Rated Grid Frequency": "额定电网频率",
+    "Allowed Frequency Range": "允许频率范围",
+    "Output Connection": "输出接线方式",
+    "Voltage Total Harmonic Distortion": "电压总谐波畸变率",
+    "Current Total Harmonic Distortion": "电流总谐波畸变率",
+    "Energy Conversion Efficiency": "能量转换效率",
+    "Cooling Method": "冷却方式",
+    "Operating Temperature": "工作温度",
+    "Recommended Storage Temperature": "建议存储温度",
+    "Relative Humidity": "相对湿度",
+    "Installation": "安装方式",
+    "Cycle Life": "循环寿命",
+    "Battery Type": "电池类型",
+    "Model Reference": "型号参考",
+    "Nominal Voltage": "标称电压",
+    "Rated Capacity": "额定容量",
+    "Rated Energy": "额定能量",
+    "Charge Cut-off Voltage": "充电截止电压",
+    "Discharge Cut-off Voltage": "放电截止电压",
+    "Max. Charge / Discharge Rate": "最大充放电倍率",
+    "Internal Resistance": "内阻",
+    "Dimensions (L × W × H)": "尺寸（长 × 宽 × 高）",
+    "Weight": "重量",
+    "Nominal Capacity": "标称容量",
+    "Energy": "电量",
+    "Internal Resistance (AC)": "内阻（交流）",
+    "Self-discharge": "自放电",
+    "Charge Voltage": "充电电压",
+    "Charge Mode": "充电模式",
+    "Charge Current": "充电电流",
+    "Continuous Discharge Current": "连续放电电流",
+    "Max. Pulse Current": "最大脉冲电流",
+    "Temperature Range": "温度范围",
+    "IP Class / Case": "防护等级 / 外壳",
+    "Dimensions": "尺寸",
+    "Weight / Terminal": "重量 / 端子",
+    "Fast Charging": "快充",
+    "Monitoring": "监测",
+    "Protection": "保护",
+    "Pack Formats": "电池组形态",
+    "Model": "型号",
+    "Rated Output Power": "额定输出功率",
+    "Rated Energy Capacity": "额定能量容量",
+    "AC Output Frequency / Voltage": "交流输出频率 / 电压",
+    "Grid Type": "电网类型",
+    "Battery Operating Voltage": "电池工作电压",
+    "Maximum Cycle Efficiency": "最高循环效率",
+    "System Communication": "系统通信",
+    "Ambient Temperature": "环境温度",
+    "Operating Altitude": "工作海拔",
+    "IP Rating": "防护等级",
+    "Corrosion Protection Level": "防腐等级",
+    "Dimensions (W × D × H)": "尺寸（宽 × 深 × 高）",
+    "PCS Rated Output Current": "PCS 额定输出电流",
+    "PCS Maximum Output Current": "PCS 最大输出电流",
+    "PCS Maximum Parallel Units": "PCS 最大并联台数",
+    "PCS Peak Power": "PCS 峰值功率",
+    "PCS Power Factor": "PCS 功率因数",
+    "PCS Current Harmonics": "PCS 电流谐波",
+    "PCS Operating Temperature": "PCS 工作温度",
+    "PCS Operating Humidity": "PCS 工作湿度",
+    "PCS Communication": "PCS 通信方式",
+    "PCS Maximum Efficiency": "PCS 最高效率",
+    "Cell Type": "电芯类型",
+    "Module Nominal Voltage": "模块标称电压",
+    "Module Capacity": "模块容量",
+    "Module Communication": "模块通信",
+    "Module Dimensions (W × D × H)": "模块尺寸（宽 × 深 × 高）",
+    "Module Weight": "模块重量",
+    "Battery Operating Temperature": "电池工作温度",
+    "Module Format": "模块形态",
+    "Configuration": "配置",
+    "Operating Voltage Range": "工作电压范围",
+    "Max. Charge Current": "最大充电电流",
+    "Max. Discharge Current": "最大放电电流",
+    "Discharge Temperature": "放电温度",
+    "Charge Temperature": "充电温度",
+    "System Voltage Range": "系统电压范围",
+    "Cell Construction": "电芯结构",
+    "Energy Density": "能量密度",
+    "C-series Enclosure": "C 系列外壳",
+    "H-series Enclosure": "H 系列外壳",
+    "Thermal Options": "热管理选项",
+    "Monitoring and Expansion": "监控与扩展",
+    "Vehicle Integration": "整车集成",
+    "Enclosure Protection": "外壳防护"
+  },
+  "specValues": {
+    "85% to 110% of rated voltage": "额定电压的 85% 至 110%",
+    "Three-phase four-wire": "三相四线",
+    "≥ 90% (total system efficiency)": "≥ 90%（系统总效率）",
+    "Forced air cooling": "强制风冷",
+    "< 90%, non-condensing": "< 90%，无凝露",
+    "Outdoor, 20 to 40 ft container, customised": "户外，20 至 40 英尺集装箱，可定制",
+    "≥ 3,000 cycles at 70% capacity": "70% 容量下 ≥ 3,000 次循环",
+    "LiFePO4 (lithium-ion)": "磷酸铁锂（锂离子）",
+    "> 4,500 cycles at 0.5C and 80% DOD": "0.5C、80% 放电深度下 > 4,500 次循环",
+    "< 3% per month": "每月 < 3%",
+    "0.5C to 28.8 V, then 28.8 V at decreasing current to 0.02C (CC/CV)": "0.5C 恒流至 28.8 V，再以 28.8 V 恒压充电至电流降至 0.02C（CC/CV）",
+    "100 A maximum": "最大 100 A",
+    "200 A for less than 5 seconds": "200 A（持续不超过 5 秒）",
+    "Charge 0 to +55 °C; discharge -20 to +60 °C; storage -20 to +45 °C": "充电 0 至 +55 °C；放电 -20 至 +60 °C；存储 -20 至 +45 °C",
+    "IP65, ABS plastic case": "IP65，ABS 塑料壳体",
+    "25 kg, M8 terminal": "25 kg，M8 端子",
+    "1.23 kWh · 265 × 170 × 150 mm · 8.5 kg · city e-moped and short commuting": "1.23 kWh · 265 × 170 × 150 mm · 8.5 kg · 城市轻便电摩与短途通勤",
+    "1.54 kWh · 300 × 180 × 155 mm · 10.8 kg · short delivery trips and extended range": "1.54 kWh · 300 × 180 × 155 mm · 10.8 kg · 短途配送与增程",
+    "1.92 kWh · 320 × 190 × 170 mm · 13.2 kg · standard e-motorcycle and daily delivery": "1.92 kWh · 320 × 190 × 170 mm · 13.2 kg · 标准电动摩托车与日常配送",
+    "2.56 kWh · 360 × 210 × 175 mm · 17 kg · long-range delivery": "2.56 kWh · 360 × 210 × 175 mm · 17 kg · 长距离配送",
+    "2.3 kWh · 330 × 200 × 180 mm · 15.5 kg · entry high-speed e-motorcycle": "2.3 kWh · 330 × 200 × 180 mm · 15.5 kg · 入门级高速电动摩托车",
+    "3.1 kWh · 360 × 220 × 190 mm · 20 kg · high-speed, long-range delivery": "3.1 kWh · 360 × 220 × 190 mm · 20 kg · 高速长续航配送",
+    "4 kWh · 450 × 230 × 200 mm · 24.5 kg · high-power high-speed and long-distance riding": "4 kWh · 450 × 230 × 200 mm · 24.5 kg · 高功率高速与长途骑行",
+    "4.6 kWh · 450 × 240 × 210 mm · 29 kg · high-performance modified motorcycles": "4.6 kWh · 450 × 240 × 210 mm · 29 kg · 高性能改装摩托车",
+    "2C fast charge; about 1 hour to full (per manufacturer datasheet)": "2C 快充；约 1 小时充满（按厂家数据表）",
+    "Bluetooth app for state of charge, mileage and battery health status": "蓝牙 App 查看电量、里程与电池健康状态",
+    "BMS over-charge, over-discharge, over-current and temperature protection": "BMS 过充、过放、过流与温度保护",
+    "Built-in or swappable pack options": "内置式或可换电式电池组选项",
+    "Liquid cooling with low-temperature heating": "液冷，带低温加热",
+    "Ground mounted": "地面安装",
+    "1.1× rated power (110 kW)": "1.1× 额定功率（110 kW）",
+    "-20 °C to +65 °C (derating above 45 °C)": "-20 °C 至 +65 °C（45 °C 以上降额）",
+    "15% to 85%, non-condensing": "15% 至 85%，无凝露",
+    "Charge 0 °C to +55 °C; discharge -20 °C to +55 °C": "充电 0 °C 至 +55 °C；放电 -20 °C 至 +55 °C",
+    "≥ 6,000 cycles at 25 ± 2 °C, 0.5C/0.5C, 70% EOL": "25 ± 2 °C、0.5C/0.5C、70% EOL 下 ≥ 6,000 次循环",
+    "19-inch standard rack modules, 3U height": "19 英寸标准机架模块，3U 高度",
+    "Up to 1000 V DC system design": "系统设计最高 1000 V DC",
+    "3.2 V 100 Ah square aluminium-cased cells": "3.2 V 100 Ah 方形铝壳电芯",
+    "≥ 160 Wh/kg (datasheet rating)": "≥ 160 Wh/kg（数据表标称值）",
+    "4,000 cycles at 100% SOC (laboratory condition)": "100% SOC 下 4,000 次循环（实验室条件）",
+    "19-inch standard rack, 3U height": "19 英寸标准机架，3U 高度",
+    "Liquid cooling/heating or air cooling; balanced system option": "液冷/加热或风冷；可选均衡系统",
+    "Big-data backend, battery data FOTA, remote monitoring and dynamic capacity expansion": "大数据后台、电池数据 FOTA、远程监控与动态扩容",
+    "BMS communicates with the vehicle VCU for whole-vehicle control and safety protection": "BMS 与整车 VCU 通信，实现整车控制与安全保护",
+    "LiFePO4 (lithium-ion), 16S LiFePO4": "磷酸铁锂（锂离子），16S 磷酸铁锂",
+    "IP55, suitable for outdoor placement": "IP55，适合户外放置"
+  },
+  "certifications": {
+    "CE / TUV certification per model": "逐型号 CE / TUV 认证",
+    "IEC 62619 test documentation on request": "可按需提供 IEC 62619 测试文件",
+    "UN 38.3 transport documentation": "UN 38.3 运输文件",
+    "IEC 62133 test documentation on request": "可按需提供 IEC 62133 测试文件"
+  },
+  "attachments": {
+    "Datasheet (PDF)": "数据表（PDF）"
+  },
+  "items": {
+    "containerized-bess-mw": {
+      "title": "集装箱式电池储能系统（BESS）— 500 kWh 至 2 MWh",
+      "seoTitle": "集装箱式 BESS 500 kWh–2 MWh | 20 英尺 / 40 英尺 | Oliter",
+      "metaDescription": "Oliter 集装箱式 BESS：能量型 500 kWh–2 MWh 或功率型 250 kWh–1 MWh 模块，20–40 英尺集装箱，380/220 V 输出，系统效率 ≥90%。查看规格并询价。",
+      "summary": "Oliter 集装箱式电池储能系统（BESS）将电池架、变流、能量管理与强制风冷集成于户外 20 至 40 英尺集装箱内。能量型模块覆盖 50 kW / 500 kWh 至 250 kW / 2 MWh；功率型模块覆盖 250 kW / 250 kWh 至 1 MW / 1 MWh。三相输出、系统效率不低于 90%、循环寿命 3,000 次，适用于公用事业级及工商业项目。",
+      "highlights": [
+        "能量型与功率型配置，容量覆盖 250 kWh 至 2 MWh",
+        "户外 20 至 40 英尺集装箱，可按场地定制",
+        "三相四线输出，380/220 V 或 480/220 V，50/60 Hz",
+        "电压 THD 低于 3%，电流 THD 低于 4.5%",
+        "强制风冷，支持 -20 °C 至 +60 °C 运行",
+        "容量保持率 70% 时循环寿命不低于 3,000 次"
+      ],
+      "applications": [
+        "公用事业级光伏与风电平滑并网",
+        "工商业削峰",
+        "微电网及弱电网或海岛站点",
+        "工业园区备用电源",
+        "数据中心园区储能"
+      ],
+      "faq": [
+        {
+          "question": "能量型与功率型配置有什么区别？",
+          "answer": "能量型配置以较低的功率额定值搭配更大的能量容量，适合 1 至 4 小时放电工况，如削峰和光伏电量搬移，例如 250 kW / 2 MWh。功率型配置以更高功率搭配更短时长，如 1 MW / 1 MWh，适合高功率备电、频率支撑和快速负载变化。"
+        },
+        {
+          "question": "集装箱能否按场地和电网定制？",
+          "answer": "数据表标明为户外安装，采用定制的 20 至 40 英尺集装箱，输出 380/220 V 或 480/220 V，电网频率 50 Hz 或 60 Hz。请提供现场环境温度、海拔、电网电压和所需容量，Oliter 将据此确认集装箱布局与冷却设计。"
+        },
+        {
+          "question": "20 英尺或 40 英尺 BESS 集装箱能装多少电量？",
+          "answer": "Oliter 集装箱式 BESS 在 20 至 40 英尺集装箱内，能量型工况可配置 500 kWh 至 2 MWh，功率型工况可配置 250 kWh 至 1 MWh。能量型模块（50 kW / 500 kWh 起至 250 kW / 2 MWh）适合 2 至 4 小时电量搬移；功率型模块（250 kW / 250 kWh 起至 1 MW / 1 MWh）适合短时高功率事件，如需量尖峰。"
+        }
+      ],
+      "compare": {
+        "heading": "集装箱式 BESS vs FH-241 储能柜 vs 高压机架：从 20 kWh 扩展到 2 MWh",
+        "columns": [
+          "Oliter 集装箱式 BESS",
+          "Oliter FH-241 储能柜",
+          "Oliter 高压机架 204.8 V"
+        ],
+        "rows": [
+          {
+            "label": "能量",
+            "values": [
+              "500 kWh–2 MWh（能量型）；250 kWh–1 MWh（功率型）",
+              "每柜 241 kWh",
+              "每柜 20.48 kWh"
+            ]
+          },
+          {
+            "label": "功率",
+            "values": [
+              "50 kW–1 MW",
+              "100 kW（含 PCS）",
+              "外接 PCS 或 UPS"
+            ]
+          },
+          {
+            "label": "形态",
+            "values": [
+              "户外 20–40 英尺集装箱",
+              "储能柜，1554 × 1315 × 2394 mm",
+              "19 英寸机柜，600 × 600 × 1100 mm"
+            ]
+          },
+          {
+            "label": "冷却方式",
+            "values": [
+              "强制风冷",
+              "液冷",
+              "自然散热 / 机房制冷"
+            ]
+          },
+          {
+            "label": "典型场景",
+            "values": [
+              "公用事业级光伏、风电与微电网",
+              "工商业站点",
+              "数据中心与设备机房"
+            ]
+          }
+        ]
+      }
+    },
+    "drop-in-12-8v-100ah": {
+      "title": "12.8V 100Ah 铅酸替代型磷酸铁锂电池",
+      "seoTitle": "12.8V 100Ah 磷酸铁锂铅酸替代电池 | Oliter",
+      "metaDescription": "Oliter 12.8V 100Ah 磷酸铁锂即换即用电池：1,280 Wh，12 kg，330×171×214 mm，充电电压 14.2 V，截止电压 11.2 V，1.0C 充放。查看规格。",
+      "summary": "Oliter 12.8 V 100 Ah 磷酸铁锂即换即用电池可替换标准铅酸蓄电池，在 330 × 171 × 214 mm 的壳体内提供 1,280 Wh 储能，重量 12 kg。支持 1.0C 充电电流与 1.0C 放电，充电限压 14.2 V，放电截止 11.2 V。典型应用包括房车、光伏、小型 UPS 及高尔夫球车系统。",
+      "highlights": [
+        "可直接替换 12 V 100 Ah 铅酸蓄电池",
+        "1.0C 充电与 1.0C 放电额定",
+        "0.7 mΩ 低内阻，带载时电压跌落更小",
+        "12 kg 壳体，标准接线端子布局",
+        "BMS 提供过充、过放与过流保护"
+      ],
+      "applications": [
+        "房车与露营车生活电池",
+        "光伏与风电离网储能",
+        "小型 UPS 与备用电源",
+        "高尔夫球车与多用途车辆",
+        "船用与休闲电池"
+      ],
+      "faq": [
+        {
+          "question": "可以继续使用现有的铅酸充电器给这款电池充电吗？",
+          "answer": "仅当充电器具备磷酸铁锂模式，可将充电电压限制在 14.2 V 并在电流衰减时停止充电时才可。传统的铅酸浮充或均充电压可能超出电池限值。请先检查充电器设置；若充电器不可配置，请使用兼容磷酸铁锂的充电器。"
+        },
+        {
+          "question": "电池可以任意方向安装吗？",
+          "answer": "该电池采用密封壳体，可按产品手册及当地规范允许的方向安装。请固定牢靠防止移动，保护接线端子，并避开壳体可能被浸没或长期受热的场所。请遵循手册中的力矩和线缆规格要求。"
+        },
+        {
+          "question": "100 Ah 磷酸铁锂电池真的等同于 100 Ah 铅酸电池吗？",
+          "answer": "可用电量并非一一对应。100 Ah 铅酸电池通常只应放电至约 50% 放电深度，实际可用容量约 50 Ah；而 Oliter 12.8 V 100 Ah 磷酸铁锂电池可释放接近 100 Ah（1,280 Wh）的全部电量。其重量仅 12 kg，不到同等 12 V AGM 电池的一半。"
+        }
+      ],
+      "compare": {
+        "heading": "12.8 V 100 Ah vs 25.6 V 100 Ah vs 25.6 V 120 Ah：三款 Oliter 即换即用电池",
+        "columns": [
+          "Oliter 12.8 V 100 Ah",
+          "Oliter 25.6 V 100 Ah",
+          "Oliter 25.6 V 120 Ah"
+        ],
+        "rows": [
+          {
+            "label": "电量",
+            "values": [
+              "1,280 Wh",
+              "2,560 Wh",
+              "3,072 Wh"
+            ]
+          },
+          {
+            "label": "替代对象",
+            "values": [
+              "一只 12 V 铅酸蓄电池",
+              "24 V 电池组中的两只 12 V 蓄电池",
+              "一组 24 V 深循环电池"
+            ]
+          },
+          {
+            "label": "充放电倍率",
+            "values": [
+              "1.0C / 1.0C",
+              "1.0C / 1.0C",
+              "最大充电 100 A；连续放电 100 A，脉冲 200 A（≤5 s）"
+            ]
+          },
+          {
+            "label": "重量",
+            "values": [
+              "12 kg",
+              "24 kg",
+              "25 kg（IP65 ABS 壳体）"
+            ]
+          },
+          {
+            "label": "典型用途",
+            "values": [
+              "房车、小型 UPS、高尔夫球车",
+              "房车与光伏 24 V 电池组",
+              "轮椅、代步车、高尔夫手推车"
+            ]
+          }
+        ]
+      }
+    },
+    "drop-in-25-6v-100ah": {
+      "title": "25.6V 100Ah 铅酸替代型磷酸铁锂电池",
+      "seoTitle": "25.6V 100Ah 磷酸铁锂电池（24V 铅酸替代）| Oliter",
+      "metaDescription": "Oliter 25.6V 100Ah 磷酸铁锂电池：2.56 kWh 24V 铅酸替代，530×207×215 mm，24 kg，充电 28.4 V，截止 22.4 V，1.0C 充放。",
+      "summary": "Oliter 25.6 V 100 Ah 磷酸铁锂电池在 530 × 207 × 215 mm 的壳体内提供 2,560 Wh 电量，重 24 kg，可直接替代 24 V 铅酸电池。支持 1.0C 充电与 1.0C 放电，充电限压 28.4 V，放电截止 22.4 V。房车、光伏、小型 UPS 及高尔夫球车用户无需改变系统电压即可升级。",
+      "highlights": [
+        "24 V 铅酸替代壳体，提供 2,560 Wh 电量",
+        "1.0C 充电与 1.0C 放电额定",
+        "0.7 mΩ 内阻，供电更稳定",
+        "24 kg 壳体，占地 530 × 207 × 215 mm",
+        "BMS 提供过充、过放与过流保护"
+      ],
+      "applications": [
+        "房车与露营车电池组",
+        "光伏与风电储能",
+        "小型 UPS 备用系统",
+        "高尔夫球车与手推车",
+        "船用与离网休闲系统"
+      ],
+      "faq": [
+        {
+          "question": "为什么选 25.6 V 100 Ah 而不选 120 Ah 型号？",
+          "answer": "100 Ah 型号是更轻的 24 kg 电池组，适合持续放电不超过 100 A 的负载。120 Ah 型号容量更大，具备 200 A 脉冲额定和 IP65 壳体。当壳体尺寸、重量或预算更关键且峰值负载不高时，选 100 Ah 版本更合适。"
+        },
+        {
+          "question": "在 24 V 系统中如何连接这款电池？",
+          "answer": "它是单只 25.6 V 电池组，用于替换同标称电压的 24 V 铅酸蓄电池或电池串。未经 Oliter 确认配置前，请勿与另一只 25.6 V 电池组串联组成 48 V。请对照 28.4 V 充电与 22.4 V 截止限值，检查充电器的磷酸铁锂模式设置。"
+        },
+        {
+          "question": "24 V 与 25.6 V 磷酸铁锂电池有什么区别？",
+          "answer": "实际没有区别：两种叫法指的是同一款 8 串磷酸铁锂电池组。8 只 3.2 V 电芯串联的标称电压为 25.6 V，而 24 V 是指它所替代的铅酸系统电压。请以 28.4 V 充电、22.4 V 放电截止，并使用磷酸铁锂充电模式，而非 24 V 铅酸的均充阶段。"
+        }
+      ],
+      "compare": {
+        "heading": "25.6 V 100 Ah vs 25.6 V 120 Ah vs 12.8 V 100 Ah：哪款即换即用电池更合适",
+        "columns": [
+          "Oliter 25.6 V 100 Ah",
+          "Oliter 25.6 V 120 Ah",
+          "Oliter 12.8 V 100 Ah"
+        ],
+        "rows": [
+          {
+            "label": "电量",
+            "values": [
+              "2,560 Wh",
+              "3,072 Wh",
+              "1,280 Wh"
+            ]
+          },
+          {
+            "label": "放电倍率",
+            "values": [
+              "1.0C（100 A）连续",
+              "连续 100 A，脉冲 200 A（≤5 s）",
+              "1.0C（100 A）连续"
+            ]
+          },
+          {
+            "label": "重量",
+            "values": [
+              "24 kg",
+              "25 kg（IP65 ABS 壳体）",
+              "12 kg"
+            ]
+          },
+          {
+            "label": "典型用途",
+            "values": [
+              "房车与光伏 24 V 电池组",
+              "轮椅、代步车、高尔夫手推车",
+              "房车、高尔夫球车、小型 UPS"
+            ]
+          }
+        ]
+      }
+    },
+    "drop-in-25-6v-120ah": {
+      "title": "25.6V 120Ah 铅酸替代型磷酸铁锂电池",
+      "seoTitle": "25.6V 120Ah 磷酸铁锂电池 | 3.07 kWh，200A 脉冲 | Oliter",
+      "metaDescription": "Oliter 25.6V 120Ah 磷酸铁锂电池，适用于轮椅与代步车：3,072 Wh，连续放电 100 A、脉冲放电 200 A，循环 4,500 次以上，IP65 ABS 壳体。",
+      "summary": "Oliter 25.6 V 120 Ah 磷酸铁锂电池采用 IP65 ABS 壳体，作为 24 V 铅酸替代电池可提供 3,072 Wh 电量。额定连续放电 100 A，脉冲放电 200 A（持续不超过 5 秒），在 0.5C、80% 放电深度下循环寿命超过 4,500 次。典型应用包括轮椅、代步车、光伏储能、小型 UPS 系统及高尔夫手推车。",
+      "highlights": [
+        "24 V 铅酸替代尺寸下提供 3.07 kWh 电量",
+        "连续放电 100 A，脉冲放电 200 A（持续不超过 5 秒）",
+        "0.5C、80% 放电深度下循环超过 4,500 次",
+        "IP65 ABS 壳体，适用于户外、船用及车载安装",
+        "集成 BMS，提供过充、过放、过流与温度保护"
+      ],
+      "applications": [
+        "轮椅与电动代步车",
+        "光伏与风电储能",
+        "小型 UPS 备用电源",
+        "高尔夫手推车与球车",
+        "房车与船用生活电池"
+      ],
+      "faq": [
+        {
+          "question": "25.6 V 120 Ah 型号与 100 Ah 版本有何不同？",
+          "answer": "120 Ah 型号储能 3,072 Wh，具备 200 A 脉冲额定（持续不超过 5 秒），采用带 M8 端子的 IP65 ABS 壳体。25.6 V 100 Ah 型号储能 2,560 Wh，充放电倍率为 1.0C。若负载启动冲击较大，例如代步设备或带启动浪涌的逆变器，建议选 120 Ah 版本。"
+        },
+        {
+          "question": "可以用普通 24 V 铅酸充电器充电吗？",
+          "answer": "充电器必须遵循磷酸铁锂模式：恒流充至 28.8 V，再以 28.8 V 恒压充电直至电流衰减。许多铅酸充电器的浮充或均充电压不同，请核实其设置，或使用获准用于 8 串磷酸铁锂电池的充电器。最大充电电流为 100 A。"
+        },
+        {
+          "question": "电动轮椅或代步车需要多大容量的电池？",
+          "answer": "大多数 24 V 代步车和许多电动轮椅使用一只 24 V 电池组或两只 12 V 50–120 Ah 电池，上坡起步时的短时电流会明显高于连续额定值。应选择连续放电不低于 100 A、脉冲额定 200 A、带 BMS 保护且壳体防潮的电池。Oliter 25.6 V 120 Ah 提供 100 A 连续、200 A（≤5 s）脉冲与 IP65 ABS 壳体，重 25 kg。"
+        }
+      ],
+      "compare": {
+        "heading": "25.6 V 120 Ah vs 25.6 V 100 Ah vs 12.8 V 100 Ah：按负载匹配电池",
+        "columns": [
+          "Oliter 25.6 V 120 Ah",
+          "Oliter 25.6 V 100 Ah",
+          "Oliter 12.8 V 100 Ah"
+        ],
+        "rows": [
+          {
+            "label": "电量",
+            "values": [
+              "3,072 Wh",
+              "2,560 Wh",
+              "1,280 Wh"
+            ]
+          },
+          {
+            "label": "放电倍率",
+            "values": [
+              "连续 100 A，脉冲 200 A（≤5 s）",
+              "1.0C（100 A）连续",
+              "1.0C（100 A）连续"
+            ]
+          },
+          {
+            "label": "壳体与重量",
+            "values": [
+              "IP65 ABS，25 kg",
+              "24 kg",
+              "12 kg"
+            ]
+          },
+          {
+            "label": "典型用途",
+            "values": [
+              "轮椅、代步车、高尔夫手推车",
+              "房车与光伏 24 V 电池组",
+              "房车、高尔夫球车、小型 UPS"
+            ]
+          }
+        ]
+      }
+    },
+    "e-motorcycle-battery": {
+      "title": "电动摩托车电池组",
+      "seoTitle": "72V 电动摩托车电池组 | 51.2V–76.8V | Oliter",
+      "metaDescription": "Oliter 电动摩托车电池组：51.2V 24Ah 至 76.8V 60Ah，1.23–4.6 kWh，2C 快充，蓝牙 App 监测，可换电设计，适合配送车队。",
+      "summary": "Oliter 电动摩托车电池组共八款型号，覆盖 51.2 V 24 Ah（1.23 kWh）至 76.8 V 60 Ah（4.6 kWh），重量 8.5 kg 至 29 kg。电池组支持 2C 快充、蓝牙 App 监测，并由 BMS 提供过充、过放与过流保护。内置式与可换电式两种形态适合城市轻便电摩、配送车队及高速电动摩托车。",
+      "highlights": [
+        "八款型号，覆盖 51.2 V 24 Ah 至 76.8 V 60 Ah",
+        "2C 快充，按数据表约 1 小时充满",
+        "蓝牙 App 查看电量、里程与电池健康状态",
+        "BMS 提供过充、过放、过流与温度故障保护",
+        "内置式与可换电式两种形态，适配配送与车队运营",
+        "防水防尘结构"
+      ],
+      "applications": [
+        "城市轻便电摩与日常通勤",
+        "外卖配送与快递车队",
+        "长距离通勤",
+        "高速电动摩托车",
+        "换电车队运营"
+      ],
+      "faq": [
+        {
+          "question": "如何为我的踏板车选择合适的电压与容量？",
+          "answer": "先让电池组电压与控制器和电机额定匹配：城市轻便电摩选 51.2 V，标准电动摩托车选 64 V，高速车型选 76.8 V。再根据每日续航和充电时间选择容量。规格表列出每款电池组的尺寸与重量，可据此确认电池仓空间。"
+        },
+        {
+          "question": "2C 快充在实际使用中意味着什么？",
+          "answer": "按厂家数据表，在搭配兼容充电器且电芯散热充分时，2C 充电约 1 小时可充满。快充应保持在 BMS 温度限值以内，日常以较低倍率充电通常有助于延长使用寿命。请仅使用获准用于该电池组电压与化学体系的充电器。"
+        },
+        {
+          "question": "76.8 V 60 Ah 电池组能跑多远？",
+          "answer": "续航取决于车速、骑行者体重和路况。作为规划参考，4.6 kWh 电池组（76.8 V × 60 Ah）在城市综合工况、45–60 km/h 下通常约 60–90 km，持续高速时更短。51.2 V 24 Ah（1.23 kWh）电池组适合约 20–30 km 的短途通勤。请按目标车速索取 Wh/km 数据，并预留 20% 余量。"
+        }
+      ],
+      "compare": {
+        "heading": "Oliter 电动摩托车电池组：入门、配送与高速车型",
+        "columns": [
+          "51.2 V 24 Ah（入门）",
+          "64 V 40 Ah（配送）",
+          "76.8 V 60 Ah（高速）"
+        ],
+        "rows": [
+          {
+            "label": "能量",
+            "values": [
+              "1.23 kWh",
+              "2.56 kWh",
+              "4.6 kWh"
+            ]
+          },
+          {
+            "label": "尺寸（长 × 宽 × 高）",
+            "values": [
+              "265 × 170 × 150 mm",
+              "360 × 210 × 175 mm",
+              "450 × 240 × 210 mm"
+            ]
+          },
+          {
+            "label": "重量",
+            "values": [
+              "8.5 kg",
+              "17 kg",
+              "29 kg"
+            ]
+          },
+          {
+            "label": "典型用途",
+            "values": [
+              "城市轻便电摩、短途通勤",
+              "长距离配送",
+              "高性能改装摩托车"
+            ]
+          },
+          {
+            "label": "形态",
+            "values": [
+              "内置式或可换电",
+              "内置式或可换电",
+              "内置式或可换电"
+            ]
+          }
+        ]
+      }
+    },
+    "fh-241-liquid-cooled-cabinet": {
+      "title": "FH-241 液冷储能柜 — 100 kW / 241 kWh",
+      "seoTitle": "100kW 241kWh 液冷储能柜 | FH-241 | Oliter",
+      "metaDescription": "Oliter FH-241 液冷储能柜：100 kW / 241 kWh，672–864 V 磷酸铁锂（314 Ah），IP55、C4 防腐，8 柜并联，6,000 次循环。查看完整规格。",
+      "summary": "Oliter FH-241 是一款 100 kW / 241 kWh 液冷储能柜，内置 EMS、PCS 与 BMS。其 672–864 V 磷酸铁锂电池采用 3.2 V 314 Ah 电芯与 51.2 V / 16.1 kWh 模块，额定输出电流 152 A，最多支持 8 柜并联。液冷加低温加热、IP55、C4 防腐与气溶胶消防，适用于地面安装的工商业站点。",
+      "highlights": [
+        "内置 EMS、PCS 与 BMS，辅助电源冗余",
+        "液冷加低温加热；满功率下电池温度低于 38 °C，温差小于 3 °C",
+        "0.5C/0.5C、寿命终止 70% 条件下循环寿命不低于 6,000 次",
+        "磷酸铁锂电芯，电池包与系统均配气溶胶灭火，5 cm 防火岩棉，耐火 1 小时",
+        "整机防爆设计；交流侧二级防雷，带故障告警与漏电流检测",
+        "IP55 防护与 C4 防腐，适用于户外地面安装",
+        "一站式集群管理，云边协同，实时监测与故障预警",
+        "集成 EMS 可参与虚拟电厂（VPP）与需求响应市场；最多 8 台并联"
+      ],
+      "applications": [
+        "削峰填谷，降低电费",
+        "需量控制与需求响应",
+        "富余光伏与风电存储、平滑出力",
+        "微电网及海岛或弱电网供电",
+        "配电容量不足时的虚拟扩容",
+        "停电与限电期间的备用电源",
+        "工业园区与商业综合体"
+      ],
+      "faq": [
+        {
+          "question": "FH-241 储能柜内部包含哪些部件？",
+          "answer": "FH-241 是工厂一体化集成的户外储能柜，内置 EMS、PCS 与 BMS，并具备辅助电源冗余。变流器额定 100 kW，三相四线输出 380/400 Vac、50/60 Hz，额定电流 152 A，最大电流 167 A。电池采用 3.2 V 314 Ah 磷酸铁锂电芯，组成 51.2 V / 16.1 kWh 模块，整柜额定 241 kWh，工作电压范围 672 V 至 864 V。"
+        },
+        {
+          "question": "液冷如何工作？多柜可以并联吗？",
+          "answer": "液冷温控系统支持低温加热，满功率下可将电池温度保持在 38 °C 以下，温差小于 3 °C。最多 8 台 FH-241 可并联运行，内置 EMS 支持一站式集群管理、云边协同、实时监测与故障预警。IP55、C4 防腐与地面安装设计适用于户外工商业站点。"
+        },
+        {
+          "question": "100 kW / 241 kWh 储能柜能带多大负载？",
+          "answer": "一台 FH-241 储能柜可带约 100 kW 负载运行约两小时（已考虑变流损耗与余量）。例如，100 kW 的工厂负载可平稳度过两小时的电价高峰，或 60–80 kW 的晚间负载可运行 2.5 至 3 小时。最多 8 柜并联可达约 800 kW 与 1.9 MWh。"
+        }
+      ],
+      "compare": {
+        "heading": "FH-241 储能柜 vs 集装箱式 BESS vs 高压机架：按场地匹配形态",
+        "columns": [
+          "Oliter FH-241 储能柜",
+          "Oliter 集装箱式 BESS",
+          "Oliter 高压机架 204.8 V"
+        ],
+        "rows": [
+          {
+            "label": "能量 / 功率",
+            "values": [
+              "241 kWh · 100 kW（含 PCS）",
+              "能量型 500 kWh–2 MWh；功率型 250 kWh–1 MWh",
+              "每柜 20.48 kWh，配外接 PCS 或 UPS"
+            ]
+          },
+          {
+            "label": "形态",
+            "values": [
+              "地面安装储能柜，1554 × 1315 × 2394 mm，≤2,600 kg",
+              "户外 20–40 英尺集装箱",
+              "19 英寸机柜，600 × 600 × 1100 mm"
+            ]
+          },
+          {
+            "label": "冷却方式",
+            "values": [
+              "液冷，带低温加热",
+              "强制风冷",
+              "自然散热 / 机房制冷"
+            ]
+          },
+          {
+            "label": "防护",
+            "values": [
+              "IP55，C4 防腐",
+              "集装箱外壳，按项目定制",
+              "IP20"
+            ]
+          },
+          {
+            "label": "典型场景",
+            "values": [
+              "工商业站点、微电网",
+              "公用事业级光伏、风电与微电网",
+              "数据中心与设备机房"
+            ]
+          }
+        ]
+      }
+    },
+    "hv-rack-204-8v-100ah": {
+      "title": "高压机架式磷酸铁锂电池 — 204.8V 100Ah",
+      "seoTitle": "204.8V 100Ah 高压机架电池 | 19 英寸 3U | Oliter",
+      "metaDescription": "Oliter 204.8V 100Ah 高压机架电池，适用于 19 英寸机柜：3U 模块，20.48 kWh（64S1P），179.2–227.2 V，IP20，系统设计最高 1000 V DC。",
+      "summary": "Oliter 高压机架电池是一套 204.8 V 100 Ah 磷酸铁锂系统，由 19 英寸 3U 模块组成，64S1P 电芯在 600 × 600 × 1100 mm 机柜内存储 20.48 kWh。其 179.2 V 至 227.2 V 的工作范围适配 1,000 V DC 系统架构，充电电流 50 A、放电电流 100 A。IP20 防护、正面维护与紧凑占地适合设备机房、数据中心及商业储能。",
+      "highlights": [
+        "19 英寸标准机架，3U 模块，正面维护",
+        "204.8 V 标称高压串降低直流电流与线缆截面",
+        "IP20 防护，适用于设备机房与数据中心机房区",
+        "搭配兼容 PCS 时系统电压范围最高可达 1,000 V DC",
+        "挤压铝壳 3.2 V 100 Ah 电芯，性能稳定"
+      ],
+      "applications": [
+        "数据中心 UPS 与电池备电电源架",
+        "配高压 PCS 的商业光伏自发自用",
+        "工厂与冷库削峰系统",
+        "电信局站与网络设备机房",
+        "医疗与园区建筑中的微电网电池组"
+      ],
+      "faq": [
+        {
+          "question": "这款电池是单个模块还是一整套机柜？",
+          "answer": "它以完整的 204.8 V 电池机柜配置供货，额定 100 Ah、20.48 kWh，由 19 英寸 3U 模块组成。每个模块采用 3.2 V 100 Ah 铝壳电芯。600 × 600 × 1,100 mm 机柜适用于通风良好的室内设备机房。"
+        },
+        {
+          "question": "可以接入 1,000 V DC 的 PCS 吗？",
+          "answer": "数据表列出的系统电压范围最高为 1,000 V DC。电池自身工作电压区间为 179.2 V 至 227.2 V，因此 PCS 必须可配置到该区间。请提供 PCS 型号与直流输入范围，我们将确认兼容性及串并联配置。"
+        },
+        {
+          "question": "为什么选高压机架电池而不是 51.2 V 机架？",
+          "answer": "一台 204.8 V 机架即可在充电 50 A、放电 100 A 下提供 20.48 kWh，而同样的电量需要四只 51.2 V、5.12 kWh 模块。并联支路更少意味着母线电流更低、接线更简单，且 179.2–227.2 V 区间与 1,000 V 级 PCS 和 UPS 整流器相匹配。逆变器、PCS 或整流器必须支持该电压区间。"
+        }
+      ],
+      "compare": {
+        "heading": "高压机架 vs 堆叠式 vs 51.2 V 机架：构建 20 kWh 储能的三种方式",
+        "columns": [
+          "Oliter 高压机架 204.8 V",
+          "Oliter 堆叠式 204.8 V",
+          "Oliter 51.2 V 机架 3U"
+        ],
+        "rows": [
+          {
+            "label": "能量 / 配置",
+            "values": [
+              "20.48 kWh · 64S1P",
+              "20.48 kWh · 64S1P",
+              "每个 3U 模块 5.12 kWh（×4 达 20.48 kWh）"
+            ]
+          },
+          {
+            "label": "外壳",
+            "values": [
+              "19 英寸机柜，IP20，600 × 600 × 1100 mm",
+              "落地式塔柜，IP55，590 × 420 × 845 mm",
+              "3U 模块，480 × 133 × 440 mm，41 kg"
+            ]
+          },
+          {
+            "label": "工作范围",
+            "values": [
+              "179.2–227.2 V",
+              "179.2–227.2 V",
+              "44.8–56.8 V"
+            ]
+          },
+          {
+            "label": "电流",
+            "values": [
+              "充电 50 A / 放电 100 A",
+              "充电 50 A / 放电 100 A",
+              "充电 0.5C（50 A）/ 放电 1.0C（100 A）"
+            ]
+          },
+          {
+            "label": "典型场景",
+            "values": [
+              "数据中心、UPS 与设备机房",
+              "住宅光伏与备电",
+              "48 V UPS、通信与光伏组串"
+            ]
+          }
+        ]
+      }
+    },
+    "prismatic-cell-3-2v-100ah": {
+      "title": "3.2V 100Ah 方形磷酸铁锂电芯",
+      "seoTitle": "3.2V 100Ah 方形磷酸铁锂电芯 WLD50160120 | Oliter",
+      "metaDescription": "Oliter WLD50160120 3.2V 100Ah 方形磷酸铁锂电芯：50×160×120 mm，1.9 kg，能量密度 ≥160 Wh/kg，内阻 0.3 mΩ，循环 4,000 次。适用于 OEM 电池组组装。",
+      "summary": "Oliter WLD50160120 是一款 3.2 V 100 Ah 方形磷酸铁锂电芯，尺寸 50 × 160 × 120 mm，重 1.9 kg。能量密度不低于 160 Wh/kg，典型内阻 0.3 mΩ，100% 荷电状态下循环寿命 4,000 次。面向 OEM 电池组组装与定制电池模组。",
+      "highlights": [
+        "实验室条件下 100% 荷电状态循环寿命 4,000 次",
+        "能量密度不低于 160 Wh/kg",
+        "交流内阻不高于 0.35 mΩ",
+        "方形铝壳，便于紧凑的电池组成组布局",
+        "1.0C 充电与 1.0C 放电额定"
+      ],
+      "applications": [
+        "OEM 电池组组装",
+        "住宅与商业储能模组",
+        "轻型电动车与摩托车电池组",
+        "通信与 UPS 电池串",
+        "定制外壳的替换电芯"
+      ],
+      "faq": [
+        {
+          "question": "电芯是否附带汇流排和 BMS？",
+          "answer": "本产品是面向成组厂商的裸 3.2 V 100 Ah 方形电芯。汇流排、电芯支架、BMS 板与温度传感器需根据串并联方式和外壳选配。请告知电池组配置，我们可为您报价相应配件，或讨论整组定制。"
+        },
+        {
+          "question": "成组时存储与充电限值是多少？",
+          "answer": "最高充电至 3.65 V，放电截止 2.5 V，最大连续充放电倍率 1.0C。BMS 必须在充放电过程中限制电芯电压与温度。该电芯在实验室条件下 100% 荷电状态循环寿命为 4,000 次；实际电池组寿命取决于放电深度、温度和倍率。"
+        },
+        {
+          "question": "组装 48 V 100 Ah 电池需要多少只 3.2 V 100 Ah 电芯？",
+          "answer": "16 只串联（16S1P）。16 只 3.2 V 电芯标称 51.2 V，配 100 Ah 电芯即 5.12 kWh，与 Oliter 51.2 V 机架式和壁挂式电池配置相同。12.8 V 100 Ah 电池组用 4 只（4S1P，1.28 kWh），25.6 V 100 Ah 电池组用 8 只（8S1P，2.56 kWh）。另需汇流排、BMS 和压紧支架。"
+        }
+      ],
+      "compare": {
+        "heading": "单只电芯 vs 成品电池组：WLD50160120 能组成什么",
+        "columns": [
+          "Oliter WLD50160120 电芯",
+          "Oliter 51.2 V 机架 3U（16S1P）",
+          "Oliter 12.8 V 100 Ah 即换即用（4S1P）"
+        ],
+        "rows": [
+          {
+            "label": "电压 / 容量",
+            "values": [
+              "3.2 V · 100 Ah",
+              "51.2 V · 100 Ah",
+              "12.8 V · 100 Ah"
+            ]
+          },
+          {
+            "label": "能量",
+            "values": [
+              "0.32 kWh",
+              "5.12 kWh",
+              "1.28 kWh"
+            ]
+          },
+          {
+            "label": "串联电芯数",
+            "values": [
+              "1",
+              "16",
+              "4"
+            ]
+          },
+          {
+            "label": "重量",
+            "values": [
+              "1.9 kg",
+              "41 kg",
+              "12 kg"
+            ]
+          },
+          {
+            "label": "最适合",
+            "values": [
+              "OEM 电池组组装与定制模组",
+              "48 V UPS、通信与光伏电池串",
+              "铅酸即换即用替代"
+            ]
+          }
+        ]
+      }
+    },
+    "rack-51-2v-100ah": {
+      "title": "机架式磷酸铁锂电池 — 51.2V 100Ah（3U）",
+      "seoTitle": "51.2V 100Ah 3U 机架式磷酸铁锂电池 | 5.12 kWh | Oliter",
+      "metaDescription": "Oliter 51.2V 100Ah 3U 机架式磷酸铁锂电池：5.12 kWh，充电 56.8 V，截止 44.8 V，0.5C/1.0C，41 kg，480 × 133 × 440 mm，适合 48 V UPS、通信与光伏电池串。",
+      "summary": "Oliter 机架式磷酸铁锂电池是一款 51.2 V 100 Ah 模块，3U 高度可装入标准 19 英寸机柜，储能 5.12 kWh。充电 56.8 V、截止 44.8 V 的电压设置匹配 48 V 逆变器与 UPS 电池串，0.5C 充电、1.0C 放电适合备电与光伏工况。单模块重 41 kg，尺寸 480 × 133 × 440 mm。",
+      "highlights": [
+        "标准 19 英寸 3U 外壳，适配机柜、通信机架与 UPS 电池串",
+        "单模块 5.12 kWh，0.5C 充电、1.0C 放电",
+        "30 mΩ 内阻，带载输出稳定",
+        "正面维护外壳，占地 480 × 133 × 440 mm",
+        "3.2 V 100 Ah 方形铝壳电芯"
+      ],
+      "applications": [
+        "48 V UPS 与通信电池串",
+        "通信基站与室内机柜",
+        "商业备电与削峰",
+        "机架式光伏储能",
+        "设备机房模块化电池组"
+      ],
+      "faq": [
+        {
+          "question": "最多可以并联多少个模块？",
+          "answer": "并联与串联配置的限制取决于逆变器或 UPS 的电流限值以及 BMS 设计。该模块额定 51.2 V、100 Ah，放电电流 100 A。请告知目标容量与母线电压，我们将确认允许的并联支路与保护要求。"
+        },
+        {
+          "question": "可以替代 48 V 铅酸电池串吗？",
+          "answer": "51.2 V 标称电压与 56.8 V 充电限值适配许多 48 V UPS 和通信系统，但 UPS 的浮充与均充设置可能需要针对磷酸铁锂调整。替换铅酸电池串前，请对照数据表检查现有充电器设置并向 Oliter 确认。"
+        },
+        {
+          "question": "51.2 V 机架电池与 48 V 机架电池有什么区别？",
+          "answer": "它们是同一硬件。16 只磷酸铁锂电芯串联的标称电压为 51.2 V，而 48 V 是它所替代的铅酸系统电压。51.2 V 模块充电至 56.8 V、截止 44.8 V，因此请将逆变器或整流器设为磷酸铁锂模式，而非 48 V 铅酸的均充阶段。"
+        }
+      ],
+      "compare": {
+        "heading": "51.2 V 机架 vs 高压机架 vs 壁挂式：相同电芯，不同系统电压",
+        "columns": [
+          "Oliter 51.2 V 机架 3U",
+          "Oliter 高压机架 204.8 V",
+          "Oliter 壁挂式 51.2 V"
+        ],
+        "rows": [
+          {
+            "label": "能量",
+            "values": [
+              "5.12 kWh",
+              "20.48 kWh",
+              "5.12 kWh"
+            ]
+          },
+          {
+            "label": "标称电压",
+            "values": [
+              "51.2 V",
+              "204.8 V",
+              "51.2 V"
+            ]
+          },
+          {
+            "label": "形态",
+            "values": [
+              "3U 19 英寸模块，480 × 133 × 440 mm，41 kg",
+              "19 英寸机柜，600 × 600 × 1100 mm",
+              "壁挂式，53 kg"
+            ]
+          },
+          {
+            "label": "工作电压区间",
+            "values": [
+              "44.8–56.8 V",
+              "179.2–227.2 V",
+              "44.8–56.8 V"
+            ]
+          },
+          {
+            "label": "典型用途",
+            "values": [
+              "48 V UPS、通信与光伏电池串",
+              "1,000 V DC PCS 与数据中心",
+              "单面墙光伏与备电"
+            ]
+          }
+        ]
+      }
+    },
+    "slim-stackable-153-6v-100ah": {
+      "title": "超薄堆叠式高压磷酸铁锂电池 — 153.6V 100Ah",
+      "seoTitle": "153.6V 100Ah 超薄堆叠式磷酸铁锂电池 | 15.36 kWh | Oliter",
+      "metaDescription": "Oliter 153.6V 100Ah 超薄堆叠式磷酸铁锂电池：15.36 kWh，48S1P，134.4–170.4 V，IP55，200 mm 深外壳，充电 50 A、放电 100 A。查看规格。",
+      "summary": "Oliter 超薄堆叠式磷酸铁锂电池是一套 153.6 V 100 Ah 高压系统，在仅 200 mm 深的超薄外壳中存储 15.36 kWh。48S1P 配置工作电压 134.4 V 至 170.4 V，充电电流 50 A、放电电流 100 A。IP55 防护与堆叠即连安装适合空间受限的墙面。",
+      "highlights": [
+        "200 mm 超薄机身，节省安装空间",
+        "153.6 V、15.36 kWh 高压堆叠，适配住宅逆变器",
+        "IP55 外壳，适合户外安装",
+        "堆叠安装，无需复杂的模块间布线",
+        "友好人机界面、用户 App 与数据管理",
+        "3.2 V 100 Ah 方形铝壳电芯"
+      ],
+      "applications": [
+        "空间受限的住宅光伏储能",
+        "家庭备用电源",
+        "车库与杂物间安装",
+        "离网与弱电网家庭",
+        "小型商铺或办公室备电"
+      ],
+      "faq": [
+        {
+          "question": "超薄堆叠与标准堆叠有什么区别？",
+          "answer": "超薄堆叠为 153.6 V、15.36 kWh，塔身 600 × 200 × 1620 mm，深约 200 mm；标准堆叠为 204.8 V、20.48 kWh，塔身 590 × 420 × 845 mm。墙面空间紧张且 15.36 kWh 可满足日常负载时选超薄款；需要更大容量时选标准款。"
+        },
+        {
+          "question": "超薄堆叠需要高压逆变器吗？",
+          "answer": "需要。该电池工作电压为 134.4 V 至 170.4 V DC，因此需要具备兼容高压电池输入的逆变器或混合充电器。请提供您的逆变器型号，我们将在下单前确认电压区间与通信设置。"
+        },
+        {
+          "question": "超薄堆叠可以安装在哪里？",
+          "answer": "600 × 200 × 1620 mm 外壳为靠墙落地堆叠安装设计，例如车库、杂物间或设备凹间。防护等级为 IP55，可防尘与防喷水。请保持安装手册规定的通风间距，并由持证电工完成高压直流接线。"
+        }
+      ],
+      "compare": {
+        "heading": "超薄堆叠 vs 标准堆叠 vs 壁挂式：按墙面空间与负载选择",
+        "columns": [
+          "Oliter 超薄堆叠 153.6 V",
+          "Oliter 堆叠式 204.8 V",
+          "Oliter 壁挂式 51.2 V"
+        ],
+        "rows": [
+          {
+            "label": "标称电压 / 电量",
+            "values": [
+              "153.6 V · 15.36 kWh",
+              "204.8 V · 20.48 kWh",
+              "51.2 V · 5.12 kWh"
+            ]
+          },
+          {
+            "label": "占地",
+            "values": [
+              "600 × 200 × 1620 mm（深 200 mm）",
+              "590 × 420 × 845 mm（深 420 mm）",
+              "壁挂式，53 kg"
+            ]
+          },
+          {
+            "label": "外壳",
+            "values": [
+              "IP55",
+              "IP55",
+              "IP55"
+            ]
+          },
+          {
+            "label": "逆变器类型",
+            "values": [
+              "高压",
+              "高压",
+              "48 V 低压"
+            ]
+          },
+          {
+            "label": "最适合",
+            "values": [
+              "狭窄墙面与过道",
+              "全屋储能",
+              "单房间或小负载备电"
+            ]
+          }
+        ]
+      }
+    },
+    "stackable-204-8v-100ah": {
+      "title": "堆叠式高压磷酸铁锂电池 — 204.8V 100Ah",
+      "seoTitle": "204.8V 100Ah 堆叠式家用磷酸铁锂电池 | 20.48 kWh | Oliter",
+      "metaDescription": "Oliter 204.8V 100Ah 堆叠式磷酸铁锂电池：20.48 kWh 高压塔柜（64S1P，179.2–227.2 V），IP55，充电 50 A、放电 100 A。适用于家用逆变器。",
+      "summary": "Oliter 堆叠式磷酸铁锂电池是一款 204.8 V 100 Ah 高压塔柜，采用落地式 64S1P 结构，储能 20.48 kWh。179.2 V 至 227.2 V 的工作范围、50 A 充电电流与 100 A 放电电流适配高压住宅逆变器。IP55 防护、免布线堆叠与 App 数据管理简化安装。",
+      "highlights": [
+        "IP55 防水外壳，适合户外安装",
+        "64S1P 高压架构，充电 50 A、放电 100 A",
+        "堆叠安装，模块间无需布线",
+        "3.2 V 100 Ah 方形铝壳电芯",
+        "友好人机界面、用户 App 与数据管理",
+        "挤压成型模块设计，使用寿命更长"
+      ],
+      "applications": [
+        "住宅光伏自发自用",
+        "家庭备电与停电续航",
+        "离网住宅与木屋",
+        "小型商业与农场储能",
+        "需高压直流母线的改造项目"
+      ],
+      "faq": [
+        {
+          "question": "204.8 V 堆叠如何组装？",
+          "answer": "电池以模块化堆叠形式交付，模块之间通过堆叠接口连接，无需散乱的模块间线缆。最终直流输出标称 204.8 V，因此必须搭配支持 179.2 V 至 227.2 V 电池电压区间的高压逆变器。"
+        },
+        {
+          "question": "可以先装较小堆叠、以后再扩容吗？",
+          "answer": "该堆叠按完整的 204.8 V 系统配置，而非单个可扩展模块。如果您的日常负载低于 20.48 kWh，可对比 15.36 kWh 超薄堆叠或 5.12 kWh 壁挂式电池；请提供负载曲线，我们将确认更合适的匹配。"
+        },
+        {
+          "question": "20 kWh 够一户家庭使用吗？",
+          "answer": "对许多家庭而言，它可以覆盖晚间负载并支撑停电期间的用电。对于无电采暖的三至四居室住宅，20.48 kWh 塔柜是合理容量；若使用电采暖或夜间给电动车充电，建议规划 30 kWh 以上。请根据 12 个月的用电数据确定容量，而非凭经验估算。"
+        }
+      ],
+      "compare": {
+        "heading": "堆叠式 vs 超薄堆叠 vs 高压机架：Oliter 三款高压选择",
+        "columns": [
+          "Oliter 堆叠式 204.8 V",
+          "Oliter 超薄堆叠 153.6 V",
+          "Oliter 高压机架 204.8 V"
+        ],
+        "rows": [
+          {
+            "label": "能量 / 配置",
+            "values": [
+              "20.48 kWh · 64S1P",
+              "15.36 kWh · 48S1P",
+              "20.48 kWh · 64S1P"
+            ]
+          },
+          {
+            "label": "外壳",
+            "values": [
+              "落地式塔柜，IP55",
+              "超薄落地式塔柜，IP55",
+              "19 英寸机柜，IP20"
+            ]
+          },
+          {
+            "label": "尺寸（宽 × 深 × 高）",
+            "values": [
+              "590 × 420 × 845 mm",
+              "600 × 200 × 1620 mm",
+              "600 × 600 × 1100 mm"
+            ]
+          },
+          {
+            "label": "工作范围",
+            "values": [
+              "179.2–227.2 V",
+              "134.4–170.4 V",
+              "179.2–227.2 V"
+            ]
+          },
+          {
+            "label": "典型场景",
+            "values": [
+              "住宅光伏与备电",
+              "空间受限的住宅",
+              "数据中心、UPS 与设备机房"
+            ]
+          }
+        ]
+      }
+    },
+    "standard-battery-pack": {
+      "title": "商用车辆动力电池包 — C 系列与 H 系列",
+      "seoTitle": "客车与卡车动力电池包 | 31–70 kWh | Oliter",
+      "metaDescription": "Oliter C 系列与 H 系列客车、卡车及工程机械动力电池包：115.2–307.2 V，206–304 Ah，31.6–70.7 kWh，140–160 Wh/kg，液冷或风冷。",
+      "summary": "Oliter 商用车辆动力电池包提供 C 系列与 H 系列外壳，共八款型号，电量从 31.64 kWh 至 70.66 kWh。电压覆盖 115.2 V 至 307.2 V，容量 206 Ah 至 304 Ah，能量密度 140.2 至 159.5 Wh/kg。可选液冷/加热、风冷、远程监控与动态扩容。",
+      "highlights": [
+        "C 系列与 H 系列外壳，八款标准型号",
+        "电量 31.64 kWh 至 70.66 kWh，电压 115.2 V 至 307.2 V",
+        "全系能量密度 140.2 至 159.5 Wh/kg",
+        "可选液冷/加热或风冷",
+        "BMS 与整车 VCU 通信，实现整车控制",
+        "可选远程监控、电池数据 FOTA 与动态扩容"
+      ],
+      "applications": [
+        "城市公交与长途客车",
+        "重型卡车与物流车辆",
+        "工程机械与移动设备",
+        "港口、矿山与工业车辆",
+        "车队电动化项目"
+      ],
+      "faq": [
+        {
+          "question": "应该选 C 系列还是 H 系列？",
+          "answer": "C 系列采用 1,060 × 630 × 240 mm 外壳，115.2 V 或 153.6 V 电池串，电量 31.6 至 35.3 kWh。H 系列采用更长的 2,120 × 636 × 240 mm 外壳，230.4 V 或 307.2 V 电池串，电量 63.3 至 70.7 kWh。请根据车辆电池舱空间以及逆变器或电机电压范围选择系列。"
+        },
+        {
+          "question": "有哪些冷却与监控选项？",
+          "answer": "标准电池包系列提供液冷/加热或风冷选项、均衡系统选项、大数据后台、电池数据 FOTA、远程监控与动态扩容。BMS 与整车 VCU 通信。请与我们的工程师确认适合您工况与车型平台的具体选项组合。"
+        },
+        {
+          "question": "C 系列与 H 系列电池包有什么区别？",
+          "answer": "外壳形态与电压不同。C 系列电池包采用 1,060 × 630 × 240 mm 外壳，36S 或 48S 配置（115.2 V 或 153.6 V），电量 31.6–35.3 kWh，重量 220–230 kg。H 系列采用更长的 2,120 × 636 × 240 mm 外壳，72S 或 96S 配置（230.4 V 或 307.2 V），电量 63.3–70.7 kWh，重量 439–460 kg，适合客车、重型卡车及更高电压的驱动系统。"
+        }
+      ],
+      "compare": {
+        "heading": "Oliter C 系列 vs H 系列：外壳、电压与电量",
+        "columns": [
+          "C 系列 — OLT-230C",
+          "H 系列 — OLT-230H",
+          "H 系列 — OLT-304H"
+        ],
+        "rows": [
+          {
+            "label": "配置",
+            "values": [
+              "1P48S · 153.6 V · 230 Ah",
+              "1P96S · 307.2 V · 230 Ah",
+              "1P72S · 230.4 V · 304 Ah"
+            ]
+          },
+          {
+            "label": "电量",
+            "values": [
+              "35.3 kWh",
+              "70.7 kWh",
+              "70.0 kWh"
+            ]
+          },
+          {
+            "label": "外壳尺寸（长 × 宽 × 高）",
+            "values": [
+              "1,060 × 630 × 240 mm",
+              "2,120 × 636 × 240 mm",
+              "2,120 × 636 × 240 mm"
+            ]
+          },
+          {
+            "label": "重量 / 能量密度",
+            "values": [
+              "224 kg · 157.7 Wh/kg",
+              "460 kg · 153.6 Wh/kg",
+              "439 kg · 159.5 Wh/kg"
+            ]
+          },
+          {
+            "label": "典型用途",
+            "values": [
+              "轻型商用车、较小机械舱位",
+              "城市公交、客车与重型卡车",
+              "重型卡车与长途车队"
+            ]
+          }
+        ]
+      }
+    },
+    "wall-mounted-51-2v-100ah": {
+      "title": "壁挂式磷酸铁锂电池 — 51.2V 100Ah",
+      "seoTitle": "51.2V 100Ah 壁挂式磷酸铁锂电池 | 5.12 kWh | Oliter",
+      "metaDescription": "Oliter 51.2V 100Ah 壁挂式磷酸铁锂电池：5.12 kWh，IP55 户外外壳，0.5C 充电、1.0C 放电。查看完整规格、数据表并询价。",
+      "summary": "Oliter 壁挂式磷酸铁锂电池是一款 51.2 V 100 Ah 电池，在 IP55 外壳中存储 5.12 kWh，适用于户外或杂物间安装。最大 0.5C 充电倍率与 1.0C 放电倍率适合日常光伏自发自用与备电负载。方形铝壳 3.2 V 电芯与智能系统控制保障长使用寿命。",
+      "highlights": [
+        "IP55 防水外壳，适合户外安装",
+        "3.2 V 100 Ah 方形铝壳磷酸铁锂电芯",
+        "智能系统控制，0.5C 充电、1.0C 放电",
+        "挤压成型外壳设计，使用寿命更长",
+        "675 × 475 × 186 mm 紧凑壁挂占地"
+      ],
+      "applications": [
+        "家庭光伏自发自用与备电",
+        "离网木屋与偏远住宅",
+        "小型商业备用电源",
+        "监控、路灯与监测站点",
+        "地面空间有限的住宅改造"
+      ],
+      "faq": [
+        {
+          "question": "壁挂式电池可以安装在户外吗？",
+          "answer": "外壳防护等级为 IP55，数据表标注可用于户外安装。请垂直安装在能承受 53 kg 重量的墙面上，避开积水与直接水淹区域，尽量远离持续阳光直射，并遵循产品手册中的安装间距要求。"
+        },
+        {
+          "question": "需要什么样的逆变器电压范围？",
+          "answer": "电池充电截止 56.8 V、放电截止 44.8 V，因此逆变器或混合充电器必须可配置为 51.2 V 磷酸铁锂电池并支持上述限值。请提供您的逆变器型号，我们将在下单前确认兼容的充放电设置。"
+        },
+        {
+          "question": "51.2 V 100 Ah 电池能存储多少度电？",
+          "answer": "51.2 V 100 Ah 电池存储 5.12 kWh，因为 51.2 V × 100 Ah = 5,120 Wh。Oliter 壁挂式型号由 16 只 3.2 V 100 Ah 电芯串联提供该容量，充电截止 56.8 V、放电截止 44.8 V，匹配常见 48 V 逆变器。"
+        }
+      ],
+      "compare": {
+        "heading": "壁挂式 vs 堆叠式 vs 超薄堆叠：如何选择 5–20 kWh 的 Oliter 电池",
+        "columns": [
+          "Oliter 壁挂式 51.2 V",
+          "Oliter 堆叠式 204.8 V",
+          "Oliter 超薄堆叠 153.6 V"
+        ],
+        "rows": [
+          {
+            "label": "标称电压 / 电量",
+            "values": [
+              "51.2 V · 5.12 kWh",
+              "204.8 V · 20.48 kWh",
+              "153.6 V · 15.36 kWh"
+            ]
+          },
+          {
+            "label": "形态",
+            "values": [
+              "壁挂式，53 kg",
+              "落地式塔柜，590 × 420 × 845 mm",
+              "超薄塔柜，600 × 200 × 1620 mm"
+            ]
+          },
+          {
+            "label": "外壳",
+            "values": [
+              "IP55",
+              "IP55",
+              "IP55"
+            ]
+          },
+          {
+            "label": "逆变器类型",
+            "values": [
+              "48 V 低压",
+              "高压",
+              "高压"
+            ]
+          },
+          {
+            "label": "最适合",
+            "values": [
+              "单面墙家庭备电与小负载",
+              "全屋光伏自发自用",
+              "狭窄墙面、车库与杂物间"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

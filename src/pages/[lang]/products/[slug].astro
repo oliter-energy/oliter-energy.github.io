@@ -1,0 +1,26 @@
+---
+import type { GetStaticPaths } from 'astro';
+import ProductDetail from '@/views/ProductDetail.astro';
+import { getProducts, type ProductEntry } from '@/lib/content';
+import { TRANSLATED_LOCALES, localeDef, type Locale } from '@/lib/i18n';
+
+export const getStaticPaths: GetStaticPaths = async () => {
+  const paths = [];
+  for (const code of TRANSLATED_LOCALES) {
+    const products = await getProducts(code as Locale);
+    for (const product of products) {
+      paths.push({
+        params: { lang: localeDef(code).segment, slug: product.data.slug },
+        props: { product },
+      });
+    }
+  }
+  return paths;
+};
+
+interface Props {
+  product: ProductEntry;
+}
+const { product } = Astro.props;
+---
+<ProductDetail product={product} />

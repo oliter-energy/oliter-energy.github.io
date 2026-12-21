@@ -97,7 +97,87 @@ const wellFormedUrl = (value) => {
   }
 };
 
-const PLACEHOLDER_RE = /\b(TBD|TODO|XXX|FIXME)\b|lorem ipsum/i;
+const PLACEHOLDER_RE = /\b(?:TBD|TODO|XXX|FIXME)\b/;
+const PLACEHOLDER_LOREM_RE = /lorem ipsum/i;
+const findPlaceholder = (text) => {
+  const value = String(text ?? '');
+  const upper = value.match(PLACEHOLDER_RE);
+  if (upper) return upper[0];
+  const lorem = value.match(PLACEHOLDER_LOREM_RE);
+  return lorem ? lorem[0] : null;
+};
+
+/* ------------------------------------------------------------------ */
+/* i18n model (mirror of src/lib/i18n.ts — keep both in sync)          */
+/* ------------------------------------------------------------------ */
+
+const I18N_LOCALES = [
+  { code: 'en', segment: '', htmlLang: 'en', hreflang: 'en', ogLocale: 'en_US', dir: 'ltr' },
+  { code: 'es', segment: 'es', htmlLang: 'es', hreflang: 'es', ogLocale: 'es_ES', dir: 'ltr' },
+  { code: 'zh-CN', segment: 'zh', htmlLang: 'zh-CN', hreflang: 'zh-Hans', ogLocale: 'zh_CN', dir: 'ltr' },
+];
+const TRANSLATED_LOCALE_DEFS = I18N_LOCALES.filter((l) => l.code !== 'en');
+const LOCALE_BY_SEGMENT = Object.fromEntries(I18N_LOCALES.filter((l) => l.segment).map((l) => [l.segment, l]));
+const LOCALE_BY_CODE = Object.fromEntries(I18N_LOCALES.map((l) => [l.code, l]));
+
+/** Core commercial pages that exist in every active locale (same rule as isTranslatedBase in i18n.ts). */
+const isTranslatedBase = (basePath) =>
+  basePath === '/' ||
+  ['/products/', '/solutions/', '/about/', '/contact/', '/faq/', '/privacy/'].includes(basePath) ||
+  /^\/products\/category\/[a-z0-9-]+\/$/.test(basePath) ||
+  /^\/products\/[a-z0-9-]+\/$/.test(basePath) ||
+  /^\/solutions\/[a-z0-9-]+\/$/.test(basePath);
+
+/** URL pathname (no trailing-slash surprises) of basePath in a locale. */
+const localeUrlFor = (basePath, def) => {
+  if (!def.segment) return basePath;
+  return basePath === '/' ? `/${def.segment}/` : `/${def.segment}${basePath}`;
+};
+const slugify = (value) =>
+  String(value ?? '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+
+const deepLeafPaths = (value, prefix = '', acc = []) => {
+  if (Array.isArray(value)) {
+    if (value.length === 0 && prefix) acc.push(prefix);
+    value.forEach((item, i) => {
+      if (item && typeof item === 'object') deepLeafPaths(item, `${prefix}[${i}]`, acc);
+      else acc.push(`${prefix}[${i}]`);
+    });
+  } else if (value && typeof value === 'object') {
+    for (const [k, v] of Object.entries(value)) deepLeafPaths(v, prefix ? `${prefix}.${k}` : k, acc);
+  } else if (prefix) {
+    acc.push(prefix);
+  }
+  return acc;
+};
+const valueAtPath = (obj, keyPath) => {
+  const parts = keyPath.replace(/\[(\d+)\]/g, '.$1').split('.');
+  let cur = obj;
+  for (const part of parts) {
+    if (cur == null) return undefined;
+    cur = cur[part];
+  }
+  return cur;
+};
+const isBlank = (v) =>
+  v === undefined || v === null || (typeof v === 'string' && v.trim() === '') || (Array.isArray(v) && v.length === 0);
+/** Returns [{ key, path, value }] for every leaf in the reference that is missing/blank in the translation. */
+const missingTranslations = (reference, translation) => {
+  const out = [];
+  for (const keyPath of deepLeafPaths(reference)) {
+    let value;
+    try {
+      value = valueAtPath(translation, keyPath);
+    } catch {
+      value = undefined;
+    }
+    if (isBlank(value)) out.push({ key: keyPath, value: valueAtPath(reference, keyPath) });
+  }
+  return out;
+};
 
 /* ------------------------------------------------------------------ */
 /* Phase A — content checks                                            */
@@ -409,11 +489,28 @@ for (const { name } of MD_COLLECTIONS) {
 registerSeo('about.json', about.seoTitle, about.metaDescription);
 
 // Placeholder scan in source content
+const listFilesRecursive = (dir) =>
+  fs.readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
+    const full = path.join(dir, entry.name);
+    return entry.isDirectory() ? listFilesRecursive(full) : [full];
+  });
 const scanTargets = [
   ...productFiles.map((f) => `src/content/products/${f}`),
-  ...['solutions', 'compliance', 'guides'].flatMap((name) =>
-    fs.readdirSync(path.join(ROOT, 'src/content', name)).filter((f) => f.endsWith('.md')).map((f) => `src/content/${name}/${f}`),
-  ),
+  ...['solutions', 'compliance', 'guides']
+    .filter((name) => fs.existsSync(path.join(ROOT, 'src/content', name)))
+    .flatMap((name) =>
+      listFilesRecursive(path.join(ROOT, 'src/content', name))
+        .filter((f) => f.endsWith('.md'))
+        .map((f) => path.relative(ROOT, f).split(path.sep).join('/')),
+    ),
+  ...TRANSLATED_LOCALE_DEFS.flatMap((def) => {
+    const packDir = path.join(ROOT, 'src/i18n', def.code);
+    if (!fs.existsSync(packDir)) return [];
+    return fs
+      .readdirSync(packDir)
+      .filter((f) => f.endsWith('.json'))
+      .map((f) => `src/i18n/${def.code}/${f}`);
+  }),
   'src/data/site.json',
   'src/data/categories.json',
   'src/data/faq.json',
@@ -421,10 +518,350 @@ const scanTargets = [
 ];
 for (const rel of scanTargets) {
   const text = readText(path.join(ROOT, rel));
-  const hit = text.match(PLACEHOLDER_RE);
-  if (hit) err(rel, `placeholder token "${hit[0]}" found in content`);
+  const hit = findPlaceholder(text);
+  if (hit) err(rel, `placeholder token "${hit}" found in content`);
 }
 
+/* ------------------------------------------------------------------ */
+/* Phase A (continued) — multilingual completeness                     */
+/* ------------------------------------------------------------------ */
+
+const PLACEHOLDER_KEY = /\{[a-zA-Z][a-zA-Z0-9]*\}/g;
+const tokensOf = (value) => [...String(value).matchAll(PLACEHOLDER_KEY)].map((m) => m[0]).sort().join(',');
+const i18nStats = { locales: 0, packs: 0, solutionTranslations: 0 };
+const uiDefaults = readJson('src/data/ui-defaults.json');
+const pagesDefaults = readJson('src/data/pages.json');
+
+if (!Array.isArray(site.locales) || site.locales.length < 2) {
+  err('site.json', 'site.locales must list the active locales (at least the default "en" and one translation)');
+} else {
+  if (site.locales[0] !== 'en') err('site.json', 'site.locales must start with the default locale "en"');
+  for (const code of site.locales) {
+    if (!LOCALE_BY_CODE[code]) err('site.json', `site.locales contains "${code}" which is not defined in the i18n model (src/lib/i18n.ts / verify-seo.mjs)`);
+  }
+  for (const def of TRANSLATED_LOCALE_DEFS) {
+    if (!site.locales.includes(def.code)) err('site.json', `translated locale "${def.code}" is implemented but missing from site.locales`);
+  }
+}
+if (site.reservedLocales !== undefined) {
+  if (!Array.isArray(site.reservedLocales)) err('site.json', 'site.reservedLocales must be an array');
+  else {
+    for (const code of site.reservedLocales) {
+      if (site.locales?.includes(code)) err('site.json', `reserved locale "${code}" is also listed in site.locales`);
+      if (!/^[a-z]{2}(-[A-Z]{2})?$/.test(code)) err('site.json', `site.reservedLocales entry "${code}" is not a valid language tag`);
+    }
+  }
+}
+
+const MODEL_LABEL_RE = /^(51\.2V|64V|76\.8V) \d+Ah$|^OLT-\d+[CH]$/;
+const UNIT_STRIP_RE = /Wh\/kg|kWh|MWh|Hz|Vac|IP\d+|mm|kg|mΩ|°C|Ah|kW|PCS|BMS|EMS|RS485|CAN|LAN|ETH|USB|LFP|UN|IEC|CE|TUV|APP|WiFi|±|≤|≥|×/g;
+
+for (const def of TRANSLATED_LOCALE_DEFS) {
+  const locale = def.code;
+  const dir = path.join(ROOT, 'src/i18n', locale);
+  if (!fs.existsSync(dir)) {
+    err(`i18n/${locale}`, 'translation pack directory is missing');
+    continue;
+  }
+  i18nStats.locales += 1;
+  const pack = (name) => {
+    const file = path.join(dir, `${name}.json`);
+    if (!fs.existsSync(file)) {
+      err(`i18n/${locale}/${name}.json`, 'translation pack is missing');
+      return null;
+    }
+    try {
+      i18nStats.packs += 1;
+      return JSON.parse(readText(file));
+    } catch (e) {
+      err(`i18n/${locale}/${name}.json`, `invalid JSON: ${e.message}`);
+      return null;
+    }
+  };
+
+  // ui.json — every UI string used by the templates must be translated.
+  const uiPack = pack('ui');
+  if (uiPack) {
+    // Form option values stay English (they are submitted/parsed as stable identifiers); only labels translate.
+    const missing = missingTranslations(uiDefaults, uiPack).filter((m) => !/^contact\.sourceOptions\[\d+\]\.value$/.test(m.key));
+    for (const m of missing.slice(0, 15)) err(`i18n/${locale}/ui.json`, `missing UI string "${m.key}"`);
+    if (missing.length > 15) err(`i18n/${locale}/ui.json`, `...and ${missing.length - 15} more missing UI strings`);
+    for (const key of ['common.quickAnswer', 'common.getQuote', 'common.faqHeading', 'header.languageAria', 'footer.privacy']) {
+      const enVal = valueAtPath(uiDefaults, key);
+      const trVal = valueAtPath(uiPack, key);
+      if (trVal && enVal && trVal === enVal) err(`i18n/${locale}/ui.json`, `"${key}" is identical to the English default`);
+    }
+    // Placeholder tokens ({title}, {count}, …) must survive translation.
+    for (const keyPath of deepLeafPaths(uiDefaults)) {
+      const enVal = valueAtPath(uiDefaults, keyPath);
+      const trVal = valueAtPath(uiPack, keyPath);
+      if (typeof enVal !== 'string' || typeof trVal !== 'string') continue;
+      if (tokensOf(enVal) !== tokensOf(trVal)) {
+        err(`i18n/${locale}/ui.json`, `placeholder mismatch at "${keyPath}" (expected ${tokensOf(enVal) || 'none'}, got ${tokensOf(trVal) || 'none'})`);
+      }
+    }
+  }
+
+  // pages.json — page-level copy (headings, leads, resources).
+  const pagesPack = pack('pages');
+  if (pagesPack) {
+    // productPage.resources points at English-only guides and is intentionally emptied in translations;
+    // complianceIndex / guidesIndex describe English-only sections and are not translated.
+    // `ui` lives in ui.json (checked above), productPage.resources points at English-only guides,
+    // usefulPages may be shorter (English-only guides/compliance are dropped), and complianceIndex /
+    // guidesIndex describe English-only sections.
+    const pagesMissing = missingTranslations(pagesDefaults, pagesPack).filter(
+      (m) => !/^(ui\.|productPage\.resources|complianceIndex|guidesIndex|contactPage\.usefulPages)/.test(m.key),
+    );
+    for (const m of pagesMissing.slice(0, 15)) {
+      err(`i18n/${locale}/pages.json`, `missing page copy "${m.key}"`);
+    }
+    const useful = pagesPack.contactPage?.usefulPages;
+    if (!Array.isArray(useful) || useful.length < 2) {
+      err(`i18n/${locale}/pages.json`, 'contactPage.usefulPages must keep at least 2 localized links');
+    } else {
+      for (const item of useful) {
+        if (isBlank(item?.label) || isBlank(item?.href)) err(`i18n/${locale}/pages.json`, 'contactPage.usefulPages entry missing label or href');
+      }
+    }
+  }
+
+  // site.json — tagline, nav, footer columns, contact wording, address.
+  const sitePack = pack('site');
+  if (sitePack) {
+    for (const key of ['tagline', 'nav', 'footer', 'contact', 'address']) {
+      if (isBlank(sitePack[key])) err(`i18n/${locale}/site.json`, `missing "${key}"`);
+    }
+    if (Array.isArray(sitePack.nav)) {
+      // Translations may drop links to English-only sections (compliance, guides) but must keep
+      // at least 3 of the English nav destinations and translate only the visible label.
+      const enNav = new Map((site.nav ?? []).map((item) => [item.href, item.label]));
+      // FAQ / Contact exist in every locale even though the English header links them elsewhere.
+      if (!enNav.has('/faq/')) enNav.set('/faq/', uiDefaults.nav.faq);
+      if (!enNav.has('/contact/')) enNav.set('/contact/', uiDefaults.nav.contact);
+      // FAQ / Contact exist in every locale even though the English header links them elsewhere.
+      if (!enNav.has('/faq/')) enNav.set('/faq/', uiDefaults.nav.faq);
+      if (!enNav.has('/contact/')) enNav.set('/contact/', uiDefaults.nav.contact);
+      if (sitePack.nav.length < 3) err(`i18n/${locale}/site.json`, `nav needs at least 3 links (got ${sitePack.nav.length})`);
+      const seenHrefs = new Set();
+      sitePack.nav.forEach((item, i) => {
+        if (!item?.href || !enNav.has(item.href)) {
+          err(`i18n/${locale}/site.json`, `nav[${i}] href "${item?.href ?? ''}" is not one of the English nav links`);
+        } else if (seenHrefs.has(item.href)) {
+          err(`i18n/${locale}/site.json`, `nav[${i}] repeats href "${item.href}"`);
+        } else if (isBlank(item.label) || item.label === enNav.get(item.href)) {
+          err(`i18n/${locale}/site.json`, `nav[${i}] (${item.href}) label is empty or still English`);
+        }
+        seenHrefs.add(item?.href);
+      });
+    }
+    const cols = sitePack.footer?.columns;
+    if (!Array.isArray(cols) || cols.length < 2) err(`i18n/${locale}/site.json`, 'footer.columns must contain at least 2 translated columns');
+  }
+
+  // about.json — About page text.
+  const aboutPack = pack('about');
+  if (aboutPack) {
+    // Structural fields (lastmod, image, order, flags) stay in the English source; only text is translated.
+    const aboutTextRef = Object.fromEntries(
+      Object.entries(about).filter(([k]) => !['lastmod', 'image', 'published', 'noindex', 'order'].includes(k)),
+    );
+    for (const m of missingTranslations(aboutTextRef, aboutPack)) err(`i18n/${locale}/about.json`, `missing "${m.key}"`);
+    for (const key of ['title', 'h1', 'summary', 'seoTitle', 'metaDescription', 'imageAlt']) {
+      if (aboutPack[key] === about[key]) err(`i18n/${locale}/about.json`, `"${key}" is identical to the English source`);
+    }
+    for (const key of ['story', 'stats', 'capabilities', 'qualityPoints', 'markets']) {
+      if (Array.isArray(about[key]) && Array.isArray(aboutPack[key]) && aboutPack[key].length !== about[key].length) {
+        err(`i18n/${locale}/about.json`, `"${key}" has ${aboutPack[key].length} items, English has ${about[key].length}`);
+      }
+    }
+  }
+
+  // faq.json — same groups and item counts as the English FAQ, every Q/A translated.
+  const faqPack = pack('faq');
+  if (faqPack) {
+    if (!Array.isArray(faqPack) || faqPack.length !== faqData.length) {
+      err(`i18n/${locale}/faq.json`, `expected ${faqData.length} FAQ groups, got ${Array.isArray(faqPack) ? faqPack.length : typeof faqPack}`);
+    } else {
+      faqPack.forEach((group, gi) => {
+        const en = faqData[gi];
+        if (!group.category || isBlank(group.category) || group.category === en.category) {
+          err(`i18n/${locale}/faq.json`, `group ${gi + 1} needs a translated category`);
+        }
+        if (!Array.isArray(group.items) || group.items.length !== en.items.length) {
+          err(`i18n/${locale}/faq.json`, `group ${gi + 1} has ${group.items?.length ?? 0} items, English has ${en.items.length}`);
+          return;
+        }
+        group.items.forEach((item, ii) => {
+          if (isBlank(item.question) || isBlank(item.answer)) err(`i18n/${locale}/faq.json`, `group ${gi + 1} item ${ii + 1} missing question/answer`);
+          else if (item.question === en.items[ii].question || item.answer === en.items[ii].answer) {
+            err(`i18n/${locale}/faq.json`, `group ${gi + 1} item ${ii + 1} is still English`);
+          }
+        });
+      });
+    }
+  }
+
+  // categories.json — same four category pages, keyed by slug.
+  const catPack = pack('categories');
+  if (catPack) {
+    for (const c of categories) {
+      const tr = catPack[c.slug];
+      if (!tr) {
+        err(`i18n/${locale}/categories.json`, `missing category translation "${c.slug}"`);
+        continue;
+      }
+      for (const field of ['name', 'h1', 'seoTitle', 'metaDescription', 'summary', 'imageAlt']) {
+        if (isBlank(tr[field])) err(`i18n/${locale}/categories.json`, `"${c.slug}" missing "${field}"`);
+        else if (tr[field] === c[field]) err(`i18n/${locale}/categories.json`, `"${c.slug}.${field}" is identical to English`);
+      }
+      for (const field of ['intro', 'highlights']) {
+        if (!Array.isArray(tr[field]) || tr[field].length < 2) err(`i18n/${locale}/categories.json`, `"${c.slug}.${field}" needs at least 2 translated items`);
+      }
+      if (Array.isArray(c.faq) && (!Array.isArray(tr.faq) || tr.faq.length !== c.faq.length)) {
+        err(`i18n/${locale}/categories.json`, `"${c.slug}.faq" must have ${c.faq.length} translated items`);
+      }
+    }
+  }
+
+  // privacy.json — copy keys consumed by views/Privacy.astro.
+  const privacyPack = pack('privacy');
+  if (privacyPack) {
+    const required = [
+      'eyebrow', 'seoTitle', 'title', 'description', 'heroLead', 'lastUpdated', 'updatedLabel', 'navHome', 'breadcrumb',
+      'whoHeading', 'whoText', 'collectHeading', 'collectLead', 'collectTech', 'analyticsWhat', 'collectTail',
+      'cookiesHeading', 'cookiesIntro', 'cookiesTable', 'useHeading', 'useLead', 'analyticsUse', 'useTail',
+      'sharingHeading', 'sharingText', 'processors', 'retentionHeading', 'retentionText', 'analyticsRetention',
+      'rightsHeading', 'rightsText', 'rightsMode', 'changesHeading', 'changesText', 'contactHeading', 'contactText', 'contactNote',
+    ];
+    for (const key of required) if (isBlank(privacyPack[key])) err(`i18n/${locale}/privacy.json`, `missing "${key}"`);
+    for (const variant of ['consent', 'direct', 'off']) {
+      for (const field of ['description', 'heroLead', 'analyticsWhat', 'cookiesIntro', 'contactNote']) {
+        if (isBlank(privacyPack[field]?.[variant])) err(`i18n/${locale}/privacy.json`, `"${field}.${variant}" is missing`);
+      }
+    }
+    for (const variant of ['consent', 'direct']) {
+      for (const field of ['analyticsRetention', 'rightsMode', 'analyticsUse']) {
+        if (isBlank(privacyPack[field]?.[variant])) err(`i18n/${locale}/privacy.json`, `"${field}.${variant}" is missing`);
+      }
+    }
+    for (const key of ['gaName', 'colName', 'colPurpose', 'colDuration', 'consentName']) {
+      if (isBlank(privacyPack.cookiesTable?.[key])) err(`i18n/${locale}/privacy.json`, `"cookiesTable.${key}" is missing`);
+    }
+  }
+
+  // products.json — items and spec dictionaries for every product.
+  const prodPack = pack('products');
+  if (prodPack) {
+    const labels = new Set();
+    const values = new Set();
+    const certs = new Set();
+    const atts = new Set();
+    for (const p of products) {
+      for (const s of p.specs ?? []) {
+        labels.add(s.label);
+        if (/[A-Za-z]{4,}/.test(String(s.value).replace(UNIT_STRIP_RE, ''))) values.add(s.value);
+      }
+      for (const c of p.certifications ?? []) certs.add(c);
+      for (const a of p.attachments ?? []) atts.add(a.label);
+    }
+    for (const label of labels) {
+      if (!MODEL_LABEL_RE.test(label) && isBlank(prodPack.specLabels?.[label])) {
+        err(`i18n/${locale}/products.json`, `specLabels missing "${label}"`);
+      }
+    }
+    for (const value of values) {
+      if (isBlank(prodPack.specValues?.[value])) err(`i18n/${locale}/products.json`, `specValues missing "${value}"`);
+    }
+    for (const c of certs) if (isBlank(prodPack.certifications?.[c])) err(`i18n/${locale}/products.json`, `certifications missing "${c}"`);
+    for (const a of atts) if (isBlank(prodPack.attachments?.[a])) err(`i18n/${locale}/products.json`, `attachments missing "${a}"`);
+    for (const p of products) {
+      const tr = prodPack.items?.[p.slug];
+      if (!tr) {
+        err(`i18n/${locale}/products.json`, `missing product translation "${p.slug}"`);
+        continue;
+      }
+      for (const field of ['title', 'seoTitle', 'metaDescription', 'summary']) {
+        if (isBlank(tr[field])) err(`i18n/${locale}/products.json`, `${p.slug}: missing "${field}"`);
+        else if (tr[field] === p[field]) err(`i18n/${locale}/products.json`, `${p.slug}: "${field}" is identical to English`);
+      }
+      for (const field of ['highlights', 'applications']) {
+        if (!Array.isArray(tr[field]) || tr[field].length !== (p[field]?.length ?? 0)) {
+          err(`i18n/${locale}/products.json`, `${p.slug}: "${field}" must have ${p[field]?.length ?? 0} translated items`);
+        } else if (tr[field].some((x, i) => isBlank(x) || x === p[field][i])) {
+          err(`i18n/${locale}/products.json`, `${p.slug}: "${field}" contains an untranslated item`);
+        }
+      }
+      if (!Array.isArray(tr.faq) || tr.faq.length !== (p.faq?.length ?? 0)) {
+        err(`i18n/${locale}/products.json`, `${p.slug}: "faq" must have ${p.faq?.length ?? 0} translated items`);
+      } else {
+        tr.faq.forEach((f, i) => {
+          if (isBlank(f.question) || isBlank(f.answer)) err(`i18n/${locale}/products.json`, `${p.slug}: faq[${i}] missing question/answer`);
+          else if (f.question === p.faq[i].question || f.answer === p.faq[i].answer) err(`i18n/${locale}/products.json`, `${p.slug}: faq[${i}] is still English`);
+        });
+      }
+      if (p.compare) {
+        const c = tr.compare;
+        if (!c || isBlank(c.heading) || c.heading === p.compare.heading) {
+          err(`i18n/${locale}/products.json`, `${p.slug}: compare.heading is missing or untranslated`);
+        } else if (!Array.isArray(c.columns) || c.columns.length !== p.compare.columns.length || !Array.isArray(c.rows) || c.rows.length !== p.compare.rows.length) {
+          err(`i18n/${locale}/products.json`, `${p.slug}: compare must keep ${p.compare.columns.length} columns and ${p.compare.rows.length} rows`);
+        } else {
+          c.rows.forEach((row, i) => {
+            if (isBlank(row.label) || !Array.isArray(row.values) || row.values.length !== p.compare.rows[i].values.length) {
+              err(`i18n/${locale}/products.json`, `${p.slug}: compare row ${i + 1} is malformed`);
+            }
+          });
+        }
+        if (Array.isArray(c?.columns)) {
+          for (const col of c.columns) {
+            if (isBlank(col)) err(`i18n/${locale}/products.json`, `${p.slug}: compare column label is empty`);
+          }
+        }
+      }
+    }
+  }
+
+  // solutions/<segment>/*.md — translated Markdown with locale-aware internal links.
+  const solRoot = path.join(ROOT, 'src/content/solutions');
+  const enSolutions = fs.readdirSync(solRoot).filter((f) => f.endsWith('.md'));
+  const solDir = path.join(solRoot, def.segment);
+  for (const file of enSolutions) {
+    const target = path.join(solDir, file);
+    if (!fs.existsSync(target)) {
+      err(`solutions/${def.segment}/${file}`, 'translated solution entry is missing');
+      continue;
+    }
+    const enText = readText(path.join(solRoot, file));
+    const trText = readText(target);
+    const enFm = readFrontmatter(enText) ?? {};
+    const trFm = readFrontmatter(trText);
+    if (!trFm) {
+      err(`solutions/${def.segment}/${file}`, 'missing YAML frontmatter');
+      continue;
+    }
+    i18nStats.solutionTranslations += 1;
+    for (const field of ['title', 'summary', 'seoTitle', 'metaDescription', 'lastmod', 'image', 'imageAlt', 'published', 'order']) {
+      if (isBlank(trFm[field])) err(`solutions/${def.segment}/${file}`, `missing frontmatter field "${field}"`);
+    }
+    for (const field of ['title', 'summary', 'seoTitle', 'metaDescription', 'imageAlt']) {
+      if (trFm[field] && trFm[field] === enFm[field]) err(`solutions/${def.segment}/${file}`, `"${field}" is identical to English`);
+    }
+    if (trFm.image !== enFm.image) err(`solutions/${def.segment}/${file}`, `"image" must match English (${enFm.image})`);
+    if (trFm.lastmod !== enFm.lastmod) err(`solutions/${def.segment}/${file}`, `"lastmod" must match English (${enFm.lastmod})`);
+    const body = trText.replace(/^---\r?\n[\s\S]*?\r?\n---/, '');
+    if (body.replace(/[#*|>`\-|\s]/g, '').length < 400) err(`solutions/${def.segment}/${file}`, 'translated body looks too short');
+    if ((body.match(/^##\s+/gm) ?? []).length < 3) err(`solutions/${def.segment}/${file}`, 'translated body needs at least 3 section headings');
+    const linksInBody = [...body.matchAll(/\]\((\/[^)\s]*)\)/g)].map((m) => m[1]);
+    if (linksInBody.length === 0) err(`solutions/${def.segment}/${file}`, 'translated body lost its internal links');
+    for (const href of linksInBody) {
+      if (/^\/(guides|compliance|sitemap\.xml|images|docs)\//.test(href)) continue; // English-only sections stay at the root
+      if (!href.startsWith(`/${def.segment}/`)) {
+        err(`solutions/${def.segment}/${file}`, `internal link "${href}" must point inside /${def.segment}/ (or be an English-only guide/compliance URL)`);
+      }
+    }
+  }
+}
 /* ------------------------------------------------------------------ */
 /* Content report (short-circuit if --content-only)                    */
 /* ------------------------------------------------------------------ */
@@ -515,6 +952,7 @@ function runDistChecks() {
     String(site.tracking?.endpoint ?? '').trim() !== '';
   let trackerPages = 0;
   let analyticsPages = 0;
+  let switcherPages = 0;
   let secretScannedFiles = 0;
 
   for (const file of htmlFiles) {
@@ -523,6 +961,16 @@ function runDistChecks() {
     const is404 = rel === '404.html';
     const html = readText(file);
     const scope = `dist/${rel}`;
+
+    // ---- locale of this page (path prefix decides; independent of <html lang>) ----
+    const firstSeg = pagePath.split('/').filter(Boolean)[0] ?? '';
+    const pageLocale = LOCALE_BY_SEGMENT[firstSeg] ?? LOCALE_BY_CODE.en;
+    const basePath = pageLocale.segment
+      ? pagePath === `/${pageLocale.segment}/`
+        ? '/'
+        : pagePath.slice(pageLocale.segment.length + 1)
+      : pagePath;
+    const translatedBase = !is404 && isTranslatedBase(basePath);
 
     // ---- security: no robot webhook / key may ever reach the public bundle ----
     if (/qyapi\.weixin\.qq\.com\/cgi-bin\/webhook/i.test(html)) {
@@ -566,7 +1014,19 @@ function runDistChecks() {
     }
 
     // ---- enquiry form wiring (contact page must reflect site.json#forms) ----
-    if (pagePath === '/contact/') {
+    if (basePath === '/contact/') {
+      const localeField = html.match(/<input\b[^>]*name="locale"[^>]*>/i);
+      if (!localeField) err(scope, 'contact form is missing the hidden "locale" field');
+      else {
+        const value = parseAttrs(localeField[0]).value;
+        if (value !== pageLocale.htmlLang) err(scope, `contact hidden locale="${value}" should be "${pageLocale.htmlLang}"`);
+      }
+      const langField = html.match(/<input\b[^>]*name="page_language"[^>]*>/i);
+      if (!langField) err(scope, 'contact form is missing the hidden "page_language" field');
+      else {
+        const value = parseAttrs(langField[0]).value;
+        if (value !== pageLocale.htmlLang) err(scope, `contact hidden page_language="${value}" should be "${pageLocale.htmlLang}"`);
+      }
       const providerMatch = html.match(/data-provider="([^"]*)"/);
       const renderedProvider = providerMatch ? providerMatch[1] : '';
       if (renderedProvider !== site.forms.provider) {
@@ -639,10 +1099,59 @@ function runDistChecks() {
       }
     }
 
+    // ---- html lang / dir, hreflang alternates, og:locale ----
+    if (!is404) {
+      const htmlTag = (html.match(/<html\b[^>]*>/i) ?? [''])[0];
+      const htmlAttrs = parseAttrs(htmlTag);
+      if ((htmlAttrs.lang ?? '') !== pageLocale.htmlLang) {
+        err(scope, `<html lang> must be "${pageLocale.htmlLang}" for this URL, got "${htmlAttrs.lang ?? ''}"`);
+      }
+      if ((htmlAttrs.dir ?? '') !== pageLocale.dir) {
+        err(scope, `<html dir> must be "${pageLocale.dir}" for this URL, got "${htmlAttrs.dir ?? ''}"`);
+      }
+      const altLinks = links.filter((a) => (a.rel ?? '').toLowerCase().split(/\s+/).includes('alternate') && a.hreflang);
+      const actualAlts = new Map();
+      for (const a of altLinks) {
+        if (actualAlts.has(a.hreflang)) err(scope, `duplicate hreflang="${a.hreflang}" alternate link`);
+        actualAlts.set(a.hreflang, a.href ?? '');
+      }
+      const expectedAlts = new Map();
+      if (translatedBase) {
+        for (const def of I18N_LOCALES) {
+          expectedAlts.set(def.hreflang, SITE_URL + localeUrlFor(basePath, def));
+        }
+        expectedAlts.set('x-default', SITE_URL + basePath);
+      } else {
+        expectedAlts.set(pageLocale.hreflang, SITE_URL + pagePath);
+        expectedAlts.set('x-default', SITE_URL + pagePath);
+      }
+      for (const [hreflang, href] of expectedAlts) {
+        if (!actualAlts.has(hreflang)) err(scope, `missing hreflang="${hreflang}" alternate (expected ${href})`);
+        else if (actualAlts.get(hreflang) !== href) err(scope, `hreflang="${hreflang}" points to "${actualAlts.get(hreflang)}", expected "${href}"`);
+      }
+      for (const hreflang of actualAlts.keys()) {
+        if (!expectedAlts.has(hreflang)) {
+          err(scope, `unexpected hreflang="${hreflang}" alternate on ${translatedBase ? 'this core page' : 'an English-only page'}`);
+        }
+      }
+      const ogLocales = metas.filter((a) => (a.property ?? '') === 'og:locale').map((a) => a.content ?? '');
+      if (ogLocales.length !== 1 || ogLocales[0] !== pageLocale.ogLocale) {
+        err(scope, `og:locale must be a single "${pageLocale.ogLocale}", got ${JSON.stringify(ogLocales)}`);
+      }
+      const ogAltActual = metas
+        .filter((a) => (a.property ?? '') === 'og:locale:alternate')
+        .map((a) => a.content ?? '')
+        .sort();
+      const ogAltExpected = (translatedBase ? I18N_LOCALES.filter((d) => d.code !== pageLocale.code).map((d) => d.ogLocale) : []).sort();
+      if (JSON.stringify(ogAltActual) !== JSON.stringify(ogAltExpected)) {
+        err(scope, `og:locale:alternate must be ${JSON.stringify(ogAltExpected)}, got ${JSON.stringify(ogAltActual)}`);
+      }
+    }
+
     // ---- robots / noindex ----
     if (noindex && !is404 && !site.demoMode) {
       // indexable-by-default pages should not silently be noindex; only explicit content noindex is expected
-      const plannedNoindex = [...products].some((p) => p.noindex && pagePath === `/products/${p.slug}/`);
+      const plannedNoindex = basePath !== pagePath ? false : [...products].some((p) => p.noindex && pagePath === `/products/${p.slug}/`);
       if (!plannedNoindex) warn(scope, 'page is marked noindex');
     }
 
@@ -653,6 +1162,7 @@ function runDistChecks() {
 
     // ---- JSON-LD ----
     const jsonLdTypes = [];
+    const jsonLdLanguages = [];
     for (const m of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)) {
       const attrs = parseAttrs('<script ' + m[1] + '>');
       if ((attrs.type ?? '').toLowerCase() !== 'application/ld+json') continue;
@@ -669,6 +1179,7 @@ function runDistChecks() {
           const t = item?.['@type'];
           if (typeof t === 'string') jsonLdTypes.push(t);
           else if (Array.isArray(t)) jsonLdTypes.push(...t);
+          if (item && typeof item === 'object' && typeof item.inLanguage === 'string') jsonLdLanguages.push(item.inLanguage);
         }
       } catch (e) {
         err(scope, `invalid JSON-LD: ${e.message}`);
@@ -678,8 +1189,16 @@ function runDistChecks() {
       if (jsonLdBlocks === 0 || !jsonLdTypes.includes('Organization')) err(scope, 'missing Organization JSON-LD');
       if (jsonLdTypes.length < 2) err(scope, 'expected at least one page-level JSON-LD entity besides Organization');
       if (!noindex && !/index,\s*follow/.test(robots?.content ?? '')) warn(scope, 'robots meta does not explicitly allow indexing');
-      // Language attribute
-      if (!/<html\b[^>]*\blang="en"/i.test(html)) warn(scope, '<html lang="en"> missing');
+      // Structured data must declare the page language: translated pages need at least one
+      // block carrying their htmlLang; every declared inLanguage must match the page locale.
+      if (pageLocale.code !== 'en' && jsonLdBlocks > 0 && !jsonLdLanguages.includes(pageLocale.htmlLang)) {
+        err(scope, `JSON-LD is missing inLanguage="${pageLocale.htmlLang}" on a translated page`);
+      }
+      for (const declared of jsonLdLanguages) {
+        if (declared !== pageLocale.htmlLang) {
+          err(scope, `JSON-LD inLanguage="${declared}" does not match <html lang="${pageLocale.htmlLang}">`);
+        }
+      }
     }
 
     // ---- visible text placeholders ----
@@ -694,20 +1213,42 @@ function runDistChecks() {
     )
       .replace(/\s+/g, ' ')
       .trim();
-    const placeholder = visible.match(PLACEHOLDER_RE);
+    const placeholder = findPlaceholder(visible);
     if (placeholder) {
-      const idx = visible.search(PLACEHOLDER_RE);
+      const idx = Math.max(0, visible.indexOf(placeholder));
       const snippet = visible.slice(Math.max(0, idx - 40), idx + 50);
-      err(scope, `placeholder text "${placeholder[0]}" rendered in page: ...${snippet}...`);
+      err(scope, `placeholder text "${placeholder}" rendered in page: ...${snippet}...`);
     }
 
-    // ---- anchors: internal links + PDFs ----
+    // ---- anchors: internal links + PDFs + language switcher ----
+    const switchCounts = new Map();
+    let switcherLinks = 0;
     for (const m of html.matchAll(/<a\b[^>]*>/gi)) {
       const attrs = parseAttrs(m[0]);
       const href = (attrs.href ?? '').trim();
       if (!href) continue;
       if (/^(mailto:|tel:|javascript:|data:)/i.test(href)) continue;
       if (href.startsWith('#')) continue;
+
+      const isSwitch = 'data-locale-switch' in attrs;
+      if (isSwitch) {
+        const targetCode = attrs['data-locale-switch'];
+        const targetDef = LOCALE_BY_CODE[targetCode];
+        switcherLinks += 1;
+        switchCounts.set(targetCode, (switchCounts.get(targetCode) ?? 0) + 1);
+        if (!targetDef) {
+          err(scope, `language switcher has unknown locale "${targetCode}"`);
+        } else {
+          const expectedSwitch = translatedBase ? localeUrlFor(basePath, targetDef) : targetDef.code === 'en' ? '/' : `/${targetDef.segment}/`;
+          if (href !== expectedSwitch) {
+            err(scope, `language switcher (${targetCode}) points to "${href}", expected "${expectedSwitch}"`);
+          }
+          if ((attrs.hreflang ?? '') !== targetDef.hreflang) {
+            err(scope, `language switcher (${targetCode}) hreflang should be "${targetDef.hreflang}", got "${attrs.hreflang ?? ''}"`);
+          }
+        }
+        continue; // switcher links intentionally cross locales and are verified above
+      }
 
       let urlPath;
       if (/^https?:\/\//i.test(href) || href.startsWith('//')) {
@@ -729,6 +1270,26 @@ function runDistChecks() {
         }
       }
 
+      // Locale discipline: a translated page must not leak into the default (or another)
+      // locale for core pages that exist under a prefix. English-only sections (guides,
+      // compliance, PDFs, sitemap.xml) stay un-prefixed and are allowed from any locale.
+      {
+        const seg = urlPath.split('/').filter(Boolean)[0] ?? '';
+        const pathLocale = LOCALE_BY_SEGMENT[seg] ?? LOCALE_BY_CODE.en;
+        const targetBase = pathLocale.segment
+          ? urlPath === `/${pathLocale.segment}/`
+            ? '/'
+            : urlPath.slice(pathLocale.segment.length + 1)
+          : urlPath;
+        if (pageLocale.code !== 'en') {
+          if (pathLocale.code !== pageLocale.code && isTranslatedBase(targetBase)) {
+            err(scope, `link "${href}" leaves the ${pageLocale.code} locale for a page that exists in ${pathLocale.code} (use the locale-prefixed URL or the language switcher)`);
+          }
+        } else if (pathLocale.code !== 'en' && !is404) {
+          err(scope, `English page links to "${href}" which belongs to the ${pathLocale.code} locale`);
+        }
+      }
+
       linkCount += 1;
       const hasExtension = /\.[a-z0-9]{2,5}$/i.test(urlPath);
       if (!hasExtension && !urlPath.endsWith('/')) {
@@ -741,6 +1302,15 @@ function runDistChecks() {
       if (/\.pdf$/i.test(urlPath)) {
         pdfLinkCount += 1;
         if (target && fs.statSync(target).size < 500) err(scope, `PDF attachment looks empty: ${href}`);
+      }
+    }
+
+    if (!is404) {
+      if (switcherLinks > 0) switcherPages += 1;
+      for (const def of I18N_LOCALES) {
+        if (!switchCounts.get(def.code)) {
+          err(scope, `language switcher is missing a link to "${def.label}" (${def.code})`);
+        }
       }
     }
 
@@ -789,6 +1359,7 @@ function runDistChecks() {
     const blocks = [...xml.matchAll(/<url>([\s\S]*?)<\/url>/g)].map((m) => m[1]);
     if (blocks.length === 0) err('sitemap.xml', 'contains no <url> entries');
     const sitemapPaths = new Set();
+    const sitemapAlternates = new Map();
     for (const block of blocks) {
       const loc = (block.match(/<loc>\s*([^<]+?)\s*<\/loc>/) ?? [])[1];
       const lastmod = (block.match(/<lastmod>\s*([^<]+?)\s*<\/lastmod>/) ?? [])[1];
@@ -811,6 +1382,53 @@ function runDistChecks() {
       if (!page) err('sitemap.xml', `lists a URL that was not built: ${loc}`);
       else if (page.noindex) err('sitemap.xml', `noindex page must not be listed: ${loc}`);
       if (pathname === '/404/' || pathname === '/404.html') err('sitemap.xml', '404 page must not be listed');
+
+      // hreflang alternates declared inside the sitemap entry
+      const altTags = [...block.matchAll(/<xhtml:link\b[^>]*>/g)].map((m) => parseAttrs(m[0]));
+      const altActual = new Map();
+      for (const a of altTags) {
+        if (!a.hreflang || !a.href) {
+          err('sitemap.xml', `malformed xhtml:link alternate for ${loc}`);
+          continue;
+        }
+        if (altActual.has(a.hreflang)) err('sitemap.xml', `duplicate xhtml:link hreflang="${a.hreflang}" for ${loc}`);
+        altActual.set(a.hreflang, a.href);
+      }
+      const firstSeg = pathname.split('/').filter(Boolean)[0] ?? '';
+      const locDef = LOCALE_BY_SEGMENT[firstSeg] ?? LOCALE_BY_CODE.en;
+      const locBase = locDef.segment ? (pathname === `/${locDef.segment}/` ? '/' : pathname.slice(locDef.segment.length + 1)) : pathname;
+      const expectedAlt = new Map();
+      if (isTranslatedBase(locBase)) {
+        for (const def of I18N_LOCALES) expectedAlt.set(def.hreflang, SITE_URL + localeUrlFor(locBase, def));
+        expectedAlt.set('x-default', SITE_URL + locBase);
+      }
+      for (const [hreflang, href] of expectedAlt) {
+        if (!altActual.has(hreflang)) err('sitemap.xml', `${pathname}: missing xhtml:link hreflang="${hreflang}"`);
+        else if (altActual.get(hreflang) !== href) err('sitemap.xml', `${pathname}: xhtml:link hreflang="${hreflang}" points to "${altActual.get(hreflang)}", expected "${href}"`);
+      }
+      for (const hreflang of altActual.keys()) {
+        if (!expectedAlt.has(hreflang)) err('sitemap.xml', `${pathname}: xhtml:link hreflang="${hreflang}" listed on a page that has no translation set`);
+      }
+      sitemapAlternates.set(pathname, { altActual, expectedAlt });
+    }
+    // hreflang sets must be reciprocal and every alternate must itself be in the sitemap.
+    for (const [pathname, { altActual }] of sitemapAlternates) {
+      for (const href of altActual.values()) {
+        let targetPath;
+        try {
+          targetPath = new URL(href).pathname;
+        } catch {
+          err('sitemap.xml', `${pathname}: invalid xhtml:link href "${href}"`);
+          continue;
+        }
+        if (!sitemapPaths.has(targetPath)) err('sitemap.xml', `${pathname}: alternate "${href}" is not listed in the sitemap`);
+        else if (targetPath !== pathname) {
+          const target = sitemapAlternates.get(targetPath);
+          if (!target || JSON.stringify([...target.altActual.entries()].sort()) !== JSON.stringify([...altActual.entries()].sort())) {
+            err('sitemap.xml', `${pathname}: alternate set is not reciprocal with ${targetPath}`);
+          }
+        }
+      }
     }
     // Every indexable page must be in the sitemap; noindex pages must not be.
     for (const page of pages) {
@@ -870,6 +1488,7 @@ function runDistChecks() {
   stats.images = imageCount;
   stats.trackerPages = trackerPages;
   stats.analyticsPages = analyticsPages;
+  stats.switcherPages = switcherPages;
   stats.securityFiles = secretScannedFiles;
   stats.faqItems = faqCount;
   stats.products = products.length;
@@ -901,6 +1520,9 @@ function report({ contentOnly = false } = {}) {
         `  web analytics: ${stats.analyticsPages} pages (provider: ${analyticsConfig.provider}, id: ${analyticsConfig.id}, consent: ${analyticsConfig.consentRequired ? 'required — cookie banner' : 'not required'})`,
       );
     }
+    console.log(
+      `  languages: ${I18N_LOCALES.map((l) => (l.segment ? `${l.code} -> /${l.segment}/` : `${l.code} -> /`)).join(', ')} | pages with language switcher: ${stats.switcherPages}`,
+    );
     if (site.forms?.provider && site.forms.provider !== 'none') {
       let endpointHost = String(site.forms.relayEndpoint || site.forms.endpoint || '');
       try {
@@ -912,6 +1534,9 @@ function report({ contentOnly = false } = {}) {
     }
   }
   console.log(`  content: ${products.length} products, ${mdEntries.solutions.length} solutions, ${mdEntries.compliance.length} compliance records, ${mdEntries.guides.length} guides, ${faqCount} FAQ items`);
+  console.log(
+    `  translations: ${i18nStats.locales} locales, ${i18nStats.packs} packs, ${i18nStats.solutionTranslations} solution documents`,
+  );
 
   if (warnings.length) {
     console.log(`\nWarnings (${warnings.length}):`);

@@ -1,0 +1,87 @@
+{
+  "eyebrow": "法律信息",
+  "seoTitle": "隐私政策与 Cookie 说明 | {wordmark}",
+  "title": "隐私政策与 Cookie 说明",
+  "description": {
+    "consent": "{siteHost} 隐私声明：{wordmark} 如何处理询价信息、基于同意的 Google Analytics Cookie 以及您的数据权利。",
+    "direct": "{siteHost} 隐私声明：{wordmark} 如何处理询价信息、Google Analytics Cookie 以及您的数据权利与退出方式。",
+    "off": "{siteHost} 隐私声明：{wordmark} 如何处理询价信息以及您的数据权利。"
+  },
+  "heroLead": {
+    "consent": "本页面说明我们通过网站收集哪些信息、为何收集，以及您享有的选择权，包括仅在您同意后才加载的分析 Cookie。",
+    "direct": "本页面说明我们通过网站收集哪些信息、为何收集，以及您享有的选择权，包括如何退出分析 Cookie。",
+    "off": "本页面说明我们通过网站收集哪些信息、为何收集，以及您享有的选择权。"
+  },
+  "lastUpdated": "2026年12月21日",
+  "updatedLabel": "最后更新：",
+  "navHome": "首页",
+  "breadcrumb": "隐私政策",
+  "whoHeading": "1. 我们是谁",
+  "whoText": "{legalName}（“{wordmark}”，即“我们”）运营您正在访问的网站 {siteHost}。我们是我们在本声明中所述个人数据的控制者。如有任何隐私问题或请求，请发送邮件至 {email}，或写信至 {street}，{district}，{city} {postalCode}，{countryName}。",
+  "collectHeading": "2. 我们收集哪些信息",
+  "collectLead": "您提交的询价信息。当您发送报价请求或技术问题时，我们会收集您在表单中填写的内容：姓名、公司、邮箱地址、电话或 WhatsApp 号码、国家或港口、询价类型、意向产品、数量、了解渠道以及留言内容。",
+  "collectTech": "随询价附带的技术数据。为送达并分派您的询价，我们还会记录您提交时所处的页面、所选产品名称、浏览器语言（作为国家提示）以及提交时间。我们的表单中继托管于 Vercel 并可公开访问，因此为安全和防滥用目的，服务器可能会处理标准日志（如 IP 地址、User-Agent 和时间戳）。",
+  "analyticsWhat": {
+    "consent": "分析数据——仅在您同意后收集。如果您点击“接受分析”，{analyticsName} 将在我们的页面运行，并收集页面 URL、来源页面、根据 IP 地址推定的粗略位置、设备与浏览器类型，以及外链点击等交互事件。我们不启用广告功能，也不会将您的姓名、邮箱、电话或留言内容发送给 {analyticsName}。如果您拒绝，则完全不会加载分析脚本。",
+    "direct": "分析数据。我们使用 {analyticsName} 了解哪些页面、产品与指南对采购者有帮助。它会收集页面 URL、来源页面、根据 IP 地址推定的粗略位置、设备与浏览器类型，以及外链点击等交互事件。我们不启用广告功能，也不会将您的姓名、邮箱、电话或留言内容发送给 {analyticsName}。您可以通过在浏览器中屏蔽本站 Cookie 或安装 Google Analytics 退出插件来阻止其加载。",
+    "off": "本网站不运行任何第三方分析或广告脚本。"
+  },
+  "collectTail": "我们不会主动索取或有意收集特殊类别个人数据，本 B2B 网站也不面向儿童。",
+  "cookiesHeading": "3. Cookie 与本地存储",
+  "cookiesIntro": {
+    "consent": "我们不使用广告 Cookie、社交插件或第三方追踪像素。唯一使用的 Cookie 是您接受分析后设置的 Google Analytics Cookie：",
+    "direct": "我们不使用广告 Cookie、社交插件或第三方追踪像素。唯一使用的 Cookie 是您访问本页面时设置的 Google Analytics Cookie：",
+    "off": "我们不使用广告 Cookie、社交插件、第三方追踪像素或分析 Cookie。"
+  },
+  "cookiesTable": {
+    "colName": "名称",
+    "colPurpose": "用途",
+    "colDuration": "有效期",
+    "gaName": "_ga",
+    "gaPurpose": "区分浏览器，以便 Google Analytics 跨会话统计访问。",
+    "gaIdName": "_ga_{measurementId}",
+    "gaIdPurpose": "为媒体资源 {measurementId} 保存 GA4 会话状态。",
+    "twoYears": "2 年",
+    "consentName": "oe:analytics-consent",
+    "consentPurpose": "本地存储条目（非 Cookie），记住您接受或拒绝分析的选择。",
+    "untilClear": "直至您清除浏览器数据"
+  },
+  "useHeading": "4. 我们如何使用及依据",
+  "useLead": "我们使用询价信息回复您的请求、准备报价、提供技术支持并保存业务往来记录。该处理是为应您请求采取合同前措施所必需，也基于我们回复商业询价的正当利益。",
+  "analyticsUse": {
+    "consent": "我们仅在您同意的情况下使用分析数据，了解哪些产品、指南与页面有助于采购者，从而改进网站。您可随时点击页脚“Cookie 设置”并拒绝来撤回同意，或清除本站浏览器数据。",
+    "direct": "我们使用分析数据了解哪些产品、指南与页面有助于采购者，以改进网站。该处理基于我们衡量和改进 B2B 网站的正当利益。您可随时通过在浏览器中屏蔽本站 Cookie、清除已设置的 Cookie，或安装 Google Analytics 退出浏览器插件（tools.google.com/dlpage/gaoptout）来退出。屏蔽分析不影响报价或售后支持。",
+    "off": ""
+  },
+  "useTail": "我们不会出售您的个人数据，也不会将其用于跨上下文行为广告。",
+  "sharingHeading": "5. 由谁为我们处理数据",
+  "sharingText": "询价通过我们的企业微信（WeCom）群聊和邮箱送达销售团队，并由以下服务商托管：{processors}。这些服务商依据其数据处理条款代表我们处理数据。由于我们位于中国，您的询价可能会被传输至中国并由我们的团队处理；我们会采取合理措施按本声明保护相关数据。",
+  "processors": {
+    "github": "GitHub（静态网站托管）",
+    "vercel": "Vercel（表单中继）",
+    "ga4": "Google（Google Analytics{consent}）",
+    "consentSuffix": "，仅在同意后",
+    "other": "分析服务商"
+  },
+  "retentionHeading": "6. 我们保存多久",
+  "retentionText": "询价记录仅在回复您的请求及维护业务记录所需期间内保存，随后按内部留存惯例删除或归档。{analyticsRetention}托管服务商的服务器日志按其用于安全和运维的较短期限保存。",
+  "analyticsRetention": {
+    "consent": "Google Analytics 事件数据保存最长 14 个月。",
+    "direct": "Google Analytics 事件数据保存最长 14 个月。"
+  },
+  "rightsHeading": "7. 您的权利",
+  "rightsText": "根据您所在地区的法律，您可能有权访问我们持有的您的个人数据、更正、删除、限制或反对处理、以可携带格式获取数据，或{rightsMode}。您也可以向当地数据保护机构投诉。行使权利请发送邮件至 {email}，我们将在适用法律要求的期限内回复。",
+  "rightsMode": {
+    "consent": "随时撤回同意",
+    "direct": "随时反对分析处理"
+  },
+  "changesHeading": "8. 本声明的变更",
+  "changesText": "当我们的工具或流程发生变化时，我们可能更新本声明。页面顶部的“最后更新”日期表示最新修订时间。",
+  "contactHeading": "对您的数据有疑问？",
+  "contactText": "请发送邮件，或致电 {phone}。{note}",
+  "contactNote": {
+    "consent": "您可以随时通过页脚“Cookie 设置”更改分析选择。",
+    "direct": "您可以随时通过屏蔽本站 Cookie 或使用 Google 退出插件来退出分析。",
+    "off": "本网站未启用第三方分析。"
+  }
+}

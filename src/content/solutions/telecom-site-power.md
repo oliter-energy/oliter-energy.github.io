@@ -1,9 +1,9 @@
 ---
 title: "Battery Backup for Telecom Base Stations and Remote Sites"
-summary: "Telecom base stations need compact, long-life batteries that tolerate heat, wide temperature swings and frequent partial discharge. Oliter supplies 51.2 V 3U rack batteries, 51.2 V wall-mounted batteries and LiFePO4 drop-in packs for 48 V DC cabinets, solar-powered sites and remote micro-base stations. For off-grid sites, containerized storage with solar can replace or reduce diesel runtime."
+summary: "Telecom base stations need compact, long-life batteries that tolerate heat, wide temperature swings and frequent partial discharge. Oliter supplies 51.2 V 100 Ah 3U rack batteries, IP55 51.2 V 100 Ah wall-mounted batteries and 12.8 V 100 Ah drop-in packs for 48 V DC cabinets, solar-powered sites and remote micro-base stations. Off-grid sites can add containerized storage with solar to reduce diesel runtime."
 seoTitle: "Telecom Base Station Battery Backup & Remote Site Power | Oliter"
 metaDescription: "Telecom battery backup: Oliter 51.2V rack and wall-mounted LiFePO4 batteries plus drop-in packs for 48V DC cabinets, solar sites and remote base stations."
-lastmod: "2026-12-19"
+lastmod: "2026-12-21"
 published: true
 noindex: false
 order: 2
@@ -32,6 +32,8 @@ faq:
     answer: "For outdoor cabinets and poles, choose a battery with an appropriate IP rating and confirm the site's maximum ambient temperature against the datasheet. The wall-mounted 51.2 V 100 Ah battery is rated IP55 with discharge from -20 °C to +55 °C and charge from 0 °C to +45 °C. Where summer temperatures stay above the charge window, ventilate or shade the cabinet and use a BMS with charge inhibition outside the allowed range."
   - question: "How do solar-powered base stations extend backup time?"
     answer: "A solar array plus battery stores daytime generation for evening and cloudy-period load. Size the battery for the required autonomy in hours and the site's daily energy use, then size the PV array to recharge the battery within the available sun hours. For remote sites with loads above the capacity of a single cabinet, a containerized system with solar input can carry the site through longer outages."
+  - question: "How long will a 5.12 kWh battery run a telecom base station?"
+    answer: "Runtime depends on the average DC load in watts. A 5.12 kWh battery with 90% usable depth of discharge and 95% converter efficiency delivers about 4.4 kWh to the load, so a 400 W site runs for roughly 11 hours, a 600 W site about 7.3 hours and an 800 W site about 5.5 hours. High ambient temperature, ageing and a conservative depth-of-discharge setting reduce that figure, so size from the site’s load log and required autonomy."
 ---
 
 ## What telecom sites need from a battery

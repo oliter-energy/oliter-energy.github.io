@@ -1,9 +1,9 @@
 ---
 title: "IEC 62619 Battery Safety Testing"
-summary: "IEC 62619 is the product safety standard for lithium cells and batteries used in industrial and stationary applications. Oliter provides IEC 62619 test documentation for its LiFePO4 storage batteries, covering over-charge, short circuit, impact, thermal abuse and BMS protection functions. Report numbers, issuing laboratories, scope and dates are supplied on request for the exact models ordered."
+summary: "IEC 62619 is the product safety standard for lithium cells and batteries used in industrial and stationary applications such as energy storage, UPS and telecom cabinets. Oliter provides IEC 62619 test documentation for its LiFePO4 storage batteries, covering over-charge, external short circuit, impact, thermal abuse, over-discharge and BMS protection functions. Report numbers, issuing laboratories, scope and dates are supplied on request for the exact models ordered."
 seoTitle: "IEC 62619 Battery Safety Testing | Oliter Compliance"
 metaDescription: "IEC 62619 battery safety testing for Oliter LiFePO4 storage batteries: what the standard covers, how Oliter applies it and what reports are available."
-lastmod: "2026-12-19"
+lastmod: "2026-12-21"
 published: true
 noindex: false
 order: 2
@@ -29,6 +29,8 @@ faq:
     answer: "No. IEC 62619 is a product safety standard that examines how a cell or battery behaves under electrical, mechanical and thermal abuse. UN 38.3 is a transport test requirement confirming that a lithium battery can be shipped safely. Both are commonly requested for export storage projects, but they answer different questions and cannot substitute for each other."
   - question: "Does an IEC 62619 report cover my finished battery system?"
     answer: "A report normally applies to the specific cell, module or battery construction evaluated by the laboratory. If you integrate cells into a different enclosure, BMS, series-parallel arrangement or inverter system, the final assembly may need its own assessment. Send the intended configuration so Oliter can confirm which reports apply and where additional testing may be needed."
+  - question: "How long does IEC 62619 testing take for a new battery design?"
+    answer: "A full IEC 62619 test programme on a new cell or battery construction typically takes several weeks to a few months, depending on laboratory queues and whether re-tests are needed after a failed case. Buyers should therefore request existing reports during supplier qualification rather than after the purchase order. Oliter supplies the IEC 62619 documentation that applies to the ordered models with the quotation, including report number, laboratory, scope and date."
 ---
 
 ## Why IEC 62619 matters for storage buyers

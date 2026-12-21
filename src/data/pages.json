@@ -197,12 +197,12 @@
     }
   },
   "faqPage": {
-    "title": "Energy Storage Ordering, Technical & Shipping FAQ | Oliter",
-    "metaDescription": "Answers on Oliter battery MOQ, lead times, payment terms, battery selection, BMS integration, certifications, UN 38.3 shipping, warranty and technical support.",
+    "title": "LiFePO4 Battery & Energy Storage FAQ | Sizing, Ordering, Shipping | Oliter",
+    "metaDescription": "Answers on LiFePO4 battery sizing, kWh per 51.2V 100Ah battery, stackable vs rack batteries, ordering, lead time, certifications, UN 38.3 shipping and warranty.",
     "eyebrow": "Help centre",
     "h1": "Energy storage and battery ordering FAQ",
     "lead": "Straight answers on ordering, technical selection, quality documents and shipping. If your question is not here, send it to our engineers and we will reply with the reasoning.",
-    "answer": "Minimum order quantities, lead times and payment terms depend on the model, configuration and destination, so they are confirmed in each quotation. Standard packs are typically quoted in pallet quantities, while custom battery packs and containerized projects are priced from the specification. Technical selection, compliance documents and shipping requirements are covered in the sections below.",
+    "answer": "A 51.2 V 100 Ah LiFePO4 battery stores 5.12 kWh, a 204.8 V 100 Ah battery stores 20.48 kWh, and the FH-241 cabinet delivers 100 kW / 241 kWh. Minimum order quantities, lead times and payment terms depend on the model, configuration and destination, so they are confirmed in each quotation. Sizing, technical selection, compliance documents and shipping requirements are covered in the sections below.",
     "stillHeading": "Still have a question?",
     "stillText": "Send your load profile, battery voltage, capacity, quantity and destination. Our engineers will answer with a specific recommendation instead of a generic reply."
   },
@@ -459,7 +459,8 @@
         "product": "Product of interest",
         "quantity": "Quantity",
         "message": "Your requirement",
-        "messageOptional": "(optional)"
+        "messageOptional": "(optional)",
+        "source": "How did you find us?"
       },
       "placeholders": {
         "name": "Jane Miller",
@@ -518,7 +519,49 @@
         "sending": "Sending your enquiry...",
         "success": "Thank you. Your enquiry has been sent and we will reply within one business day.",
         "failed": "We could not deliver the form automatically. Your enquiry has been prepared as an email draft below, or email us directly at {email}."
-      }
+      },
+      "sourceOptions": [
+        {
+          "value": "",
+          "label": "Select an option (optional)"
+        },
+        {
+          "value": "Google search",
+          "label": "Google search"
+        },
+        {
+          "value": "Bing or other search engine",
+          "label": "Bing or other search engine"
+        },
+        {
+          "value": "AI assistant (ChatGPT, Perplexity, Gemini)",
+          "label": "AI assistant (ChatGPT, Perplexity, Gemini)"
+        },
+        {
+          "value": "LinkedIn",
+          "label": "LinkedIn"
+        },
+        {
+          "value": "YouTube",
+          "label": "YouTube"
+        },
+        {
+          "value": "B2B marketplace (Alibaba, Made-in-China)",
+          "label": "B2B marketplace (Alibaba, Made-in-China)"
+        },
+        {
+          "value": "Referral or existing customer",
+          "label": "Referral or existing customer"
+        },
+        {
+          "value": "Trade show or exhibition",
+          "label": "Trade show or exhibition"
+        },
+        {
+          "value": "Other",
+          "label": "Other"
+        }
+      ]
     }
   }
 }

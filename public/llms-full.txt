@@ -15,7 +15,7 @@ PRODUCTS
 
 ## Wall-Mounted LiFePO4 Battery — 51.2V 100Ah
 URL: https://oliter-energy.github.io/products/wall-mounted-51-2v-100ah/
-Category: Residential Energy Storage: Wall-Mounted and Stackable LiFePO4 Batteries
+Category: Residential Energy Storage: Wall-Mounted and Stackable Home Batteries
 Last updated: 2026-12-21
 
 Summary: The Oliter wall-mounted LiFePO4 battery is a 51.2 V 100 Ah unit storing 5.12 kWh in an IP55 enclosure for outdoor or utility-room installation. A 0.5C maximum charge rate and 1.0C maximum discharge rate suit daily solar self-consumption and backup loads. Square aluminium-cased 3.2 V cells and intelligent system control support long service life.
@@ -71,7 +71,7 @@ A: A 51.2 V 100 Ah battery stores 5.12 kWh, because 51.2 V × 100 Ah = 5,120 Wh.
 
 ## Stackable High-Voltage LiFePO4 Battery — 204.8V 100Ah
 URL: https://oliter-energy.github.io/products/stackable-204-8v-100ah/
-Category: Residential Energy Storage: Wall-Mounted and Stackable LiFePO4 Batteries
+Category: Residential Energy Storage: Wall-Mounted and Stackable Home Batteries
 Last updated: 2026-12-21
 
 Summary: The Oliter stackable LiFePO4 battery is a 204.8 V 100 Ah high-voltage tower that stores 20.48 kWh in a floor-standing 64S1P assembly. Its 179.2 V to 227.2 V operating range, 50 A charge current and 100 A discharge current suit high-voltage residential inverters. IP55 protection, wiring-free stacking and app-based data management simplify installation.
@@ -127,7 +127,7 @@ A: For many homes it covers evening loads and outage ride-through. A 20.48 kWh t
 
 ## Slim Stackable High-Voltage LiFePO4 Battery — 153.6V 100Ah
 URL: https://oliter-energy.github.io/products/slim-stackable-153-6v-100ah/
-Category: Residential Energy Storage: Wall-Mounted and Stackable LiFePO4 Batteries
+Category: Residential Energy Storage: Wall-Mounted and Stackable Home Batteries
 Last updated: 2026-12-21
 
 Summary: The Oliter slim stackable LiFePO4 battery is a 153.6 V 100 Ah high-voltage system storing 15.36 kWh in an ultra-thin 200 mm deep enclosure. A 48S1P configuration covers 134.4 V to 170.4 V with 50 A charge and 100 A discharge current. IP55 protection and stack-and-connect installation suit space-constrained walls.
@@ -797,15 +797,15 @@ SOLUTIONS
 
 ## Battery Storage for Data Centers and UPS Backup
 URL: https://oliter-energy.github.io/solutions/data-center-power/
-Summary: Data centers need battery strings that carry critical IT load through grid disturbances and bridge the gap until generators start. Oliter supplies 51.2 V 3U rack batteries, 204.8 V rack cabinets and containerized BESS for UPS backup, peak shaving and renewable integration. Engineers match each battery to the UPS DC bus, runtime and site conditions, then document safety and transport compliance.
+Summary: Data centers and colocation sites use battery storage to ride through grid disturbances and bridge the gap until standby generators start. Oliter supplies 51.2 V 100 Ah 3U rack batteries, 204.8 V 100 Ah rack cabinets and containerized BESS for UPS backup, peak shaving and renewable integration. Engineers match each battery to the UPS DC bus voltage, required runtime and site conditions.
 
 ## Battery Backup for Telecom Base Stations and Remote Sites
 URL: https://oliter-energy.github.io/solutions/telecom-site-power/
-Summary: Telecom base stations need compact, long-life batteries that tolerate heat, wide temperature swings and frequent partial discharge. Oliter supplies 51.2 V 3U rack batteries, 51.2 V wall-mounted batteries and LiFePO4 drop-in packs for 48 V DC cabinets, solar-powered sites and remote micro-base stations. For off-grid sites, containerized storage with solar can replace or reduce diesel runtime.
+Summary: Telecom base stations need compact, long-life batteries that tolerate heat, wide temperature swings and frequent partial discharge. Oliter supplies 51.2 V 100 Ah 3U rack batteries, IP55 51.2 V 100 Ah wall-mounted batteries and 12.8 V 100 Ah drop-in packs for 48 V DC cabinets, solar-powered sites and remote micro-base stations. Off-grid sites can add containerized storage with solar to reduce diesel runtime.
 
 ## Solar-Plus-Storage Microgrids for Commercial and Industrial Sites
 URL: https://oliter-energy.github.io/solutions/solar-storage-microgrids/
-Summary: Solar-plus-storage microgrids shift daytime PV output into evening peaks, hold critical loads through outages and reduce diesel use at weak-grid sites. Oliter combines stackable batteries, 204.8 V rack cabinets and 500 kWh to 2 MWh containerized BESS with BMS and EMS integration. Projects range from rooftop solar self-consumption to off-grid microgrids in Africa, the Middle East and remote islands.
+Summary: Solar-plus-storage microgrids store daytime PV output for evening peaks, hold critical loads through outages and cut diesel use at weak-grid sites. Oliter combines 15.36–20.48 kWh stackable home batteries, 204.8 V 100 Ah rack cabinets and 500 kWh to 2 MWh containerized BESS with BMS and EMS integration for sites from rooftop solar self-consumption to off-grid microgrids.
 
 COMPLIANCE
 ============================================================
@@ -813,19 +813,19 @@ COMPLIANCE
 ## ISO 9001 and ISO 14001 Management Systems
 URL: https://oliter-energy.github.io/compliance/iso-9001-iso-14001/
 Certificate: ISO 9001 Quality Management System and ISO 14001 Environmental Management System Copy on request · Issued by Accredited certification body · Valid As stated on certificate to As stated on certificate
-Summary: Oliter operates quality and environmental management systems aligned with ISO 9001 and ISO 14001 across its Gaoyou production base. The systems cover incoming inspection, cell grading, pack assembly, electrical testing, non-conforming product control and final release. Certificate copies, issuing bodies and current validity dates are supplied on request for vendor qualification and tender submissions.
+Summary: ISO 9001 and ISO 14001 are the international standards for quality and environmental management systems. Oliter’s Gaoyou production base operates documented management systems aligned with both standards, covering incoming inspection, cell grading, pack assembly, electrical testing, release and dispatch. Certificate copies, certification body, scope and validity dates are supplied on request for the legal entity and product scope in your order.
 
 ## IEC 62619 Battery Safety Testing
 URL: https://oliter-energy.github.io/compliance/iec-62619-battery-safety/
 Certificate: IEC 62619 Battery Safety Test Documentation Report number on request · Issued by Accredited third-party test laboratory · Valid As stated on test report to As stated on test report
-Summary: IEC 62619 is the product safety standard for lithium cells and batteries used in industrial and stationary applications. Oliter provides IEC 62619 test documentation for its LiFePO4 storage batteries, covering over-charge, short circuit, impact, thermal abuse and BMS protection functions. Report numbers, issuing laboratories, scope and dates are supplied on request for the exact models ordered.
+Summary: IEC 62619 is the product safety standard for lithium cells and batteries used in industrial and stationary applications such as energy storage, UPS and telecom cabinets. Oliter provides IEC 62619 test documentation for its LiFePO4 storage batteries, covering over-charge, external short circuit, impact, thermal abuse, over-discharge and BMS protection functions. Report numbers, issuing laboratories, scope and dates are supplied on request for the exact models ordered.
 
 ## UN 38.3 Lithium Battery Transport Testing
 URL: https://oliter-energy.github.io/compliance/un-38-3-transport-testing/
 Certificate: UN 38.3 Lithium Battery Transport Test Summary Test summary number on request · Issued by Accredited third-party test laboratory · Valid As stated on test summary to As stated on test summary
-Summary: UN 38.3 is the transport test requirement for lithium batteries shipped by air, sea, rail or road. Oliter provides UN 38.3 test summaries for its lithium battery models and prepares the packing, marking and documentation needed for Class 9 shipment. Test summary numbers and issuing laboratories are supplied on request for the exact models ordered.
+Summary: UN 38.3 is the transport test requirement for lithium batteries shipped by air, sea, rail or road. Oliter provides UN 38.3 test summaries for its lithium battery models, from 12.8 V drop-in packs to 204.8 V rack batteries, and prepares the packing, marking and documents needed for export. The T.1 to T.8 test series and the exact model list are confirmed with each order.
 
 ## CE, TUV and UL International Certifications
 URL: https://oliter-energy.github.io/compliance/ce-tuv-ul-certifications/
 Certificate: CE, TUV and UL International Product Certifications Model-specific — copies on request · Issued by TÜV, EU notified bodies and UL-recognised certification bodies · Valid As stated on certificate to As stated on certificate
-Summary: Oliter states that its products have obtained TUV, CE, IEC and UL certifications where applicable. These marks support market access in Europe, North America and other regions, but they apply to specific models and configurations. Certificate numbers, issuing bodies, validity dates and the models covered are confirmed with the quotation so buyers can verify the exact product.
+Summary: CE, TUV and UL certifications show that a battery model has been assessed against the market-access and safety requirements of Europe and North America. Oliter states that its products have obtained TUV, CE, IEC and UL certifications where applicable, but each mark applies to a specific model and construction. This page explains what each mark covers and how to request current certificates for your order.

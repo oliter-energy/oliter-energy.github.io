@@ -2,12 +2,12 @@
   {
     "slug": "residential-energy-storage",
     "name": "Residential Energy Storage",
-    "h1": "Residential Energy Storage: Wall-Mounted and Stackable LiFePO4 Batteries",
-    "seoTitle": "Residential Energy Storage | Wall & Stackable LiFePO4 Batteries | Oliter",
-    "metaDescription": "Oliter home batteries: a 5.12 kWh wall-mounted unit plus 15.36 kWh and 20.48 kWh high-voltage stackable systems with IP55 enclosures and 100 A discharge.",
-    "summary": "Oliter residential energy storage covers a 5.12 kWh wall-mounted battery and 15.36 to 20.48 kWh high-voltage stackable batteries built on 3.2 V 100 Ah LiFePO4 cells. IP55 enclosures, 50 A charge and 100 A discharge current support rooftop solar self-consumption, outage backup and off-grid homes. Choose the wall unit for compact spaces or the stack for higher daily demand.",
+    "h1": "Residential Energy Storage: Wall-Mounted and Stackable Home Batteries",
+    "seoTitle": "Home Battery Storage | 5.12–20.48 kWh Wall & Stackable LiFePO4 | Oliter",
+    "metaDescription": "Oliter home battery storage: a 5.12 kWh wall-mounted LiFePO4 battery plus 15.36 kWh and 20.48 kWh high-voltage stackable systems, IP55, 100 A discharge.",
+    "summary": "Oliter residential energy storage covers three home batteries: a 5.12 kWh wall-mounted LiFePO4 battery and 15.36 kWh or 20.48 kWh high-voltage stackable batteries built on 3.2 V 100 Ah cells. All three use IP55 enclosures with 50 A charge and 100 A discharge, supporting rooftop solar self-consumption, outage backup and off-grid homes. Choose the wall unit for compact spaces or the stack for higher daily demand.",
     "intro": [
-      "A home battery turns midday solar production into power for the evening peak and keeps essential loads running during an outage. Oliter residential systems are built around square aluminium-cased 3.2 V 100 Ah LiFePO4 cells, a managed battery protection circuit and enclosures designed for garages, utility rooms and sheltered outdoor walls.",
+      "A residential energy storage system stores midday solar production for the evening peak and keeps essential loads running during a grid outage. Oliter offers three home batteries: the 51.2 V 100 Ah wall-mounted model at 5.12 kWh, the 153.6 V 100 Ah slim stackable at 15.36 kWh, and the 204.8 V 100 Ah stackable at 20.48 kWh. All three use 3.2 V 100 Ah square aluminium-cased LiFePO4 cells, IP55 enclosures and a 100 A continuous discharge rating.",
       "The range starts with a 51.2 V 100 Ah wall-mounted unit delivering 5.12 kWh and steps up to floor-standing high-voltage stacks of 153.6 V and 204.8 V delivering 15.36 kWh and 20.48 kWh. Stack modules connect without complicated inter-module wiring, while the front display and app support state-of-charge and system monitoring."
     ],
     "highlights": [
@@ -20,7 +20,22 @@
     ],
     "image": "/images/products/stackable-204-8v-100ah.jpg",
     "imageAlt": "Oliter stackable high-voltage residential battery tower with status display",
-    "order": 1
+    "order": 1,
+    "faq": [
+      {
+        "question": "How many kWh does a 51.2 V 100 Ah home battery store?",
+        "answer": "A 51.2 V 100 Ah battery stores 5.12 kWh (51.2 V × 100 Ah = 5,120 Wh), which is the rating of the Oliter wall-mounted model. The stackable 153.6 V 100 Ah and 204.8 V 100 Ah models store 15.36 kWh and 20.48 kWh because they add cells in series rather than parallel packs. Usable energy is lower than the nominal figure once depth of discharge, round-trip efficiency and end-of-life margin are applied."
+      },
+      {
+        "question": "Should I choose a wall-mounted or stackable home battery?",
+        "answer": "Choose the wall-mounted 5.12 kWh battery when wall space is tight and daily consumption is modest, such as an apartment, small home or backup-only circuit. Choose the 15.36 kWh or 20.48 kWh stackable battery when the home has a larger solar array, higher evening load or a high-voltage inverter, and when capacity may be added later. Check the inverter DC voltage window first: the wall model suits 48 V systems, while the stacks need high-voltage DC inputs in the 134.4–227.2 V range."
+      },
+      {
+        "question": "Can a stackable home battery be installed outdoors?",
+        "answer": "The wall-mounted and both stackable models are rated IP55, which protects against dust and water jets and suits garages, utility rooms and sheltered outdoor walls. Discharge is rated from -20 °C to +45 °C and charge from 0 °C to +45 °C, so avoid direct sun and confirm the lowest overnight temperature at the site. Coastal salt-spray locations still call for additional enclosure protection and regular inspection."
+      }
+    ],
+    "lastmod": "2026-12-21"
   },
   {
     "slug": "commercial-utility-storage",
@@ -28,9 +43,9 @@
     "h1": "Commercial and Utility Battery Storage: Rack Batteries, Liquid-Cooled Cabinets to MW Containers",
     "seoTitle": "Commercial & Utility Storage | Rack, Cabinet & Container BESS | Oliter",
     "metaDescription": "Oliter commercial and utility storage: 51.2V and 204.8V rack batteries, a 100 kW / 241 kWh liquid-cooled cabinet and a 500 kWh–2 MWh containerized BESS.",
-    "summary": "Oliter commercial and utility storage spans 51.2 V and 204.8 V rack batteries, a 100 kW / 241 kWh liquid-cooled outdoor cabinet and a containerized BESS from 500 kWh to 2 MWh. Rack models fit 19-inch cabinets for UPS, telecom and commercial backup, the FH-241 cabinet integrates EMS, PCS and BMS for industrial parks and commercial complexes, and the outdoor container covers megawatt-scale projects.",
+    "summary": "Oliter commercial and utility battery storage spans 51.2 V 100 Ah and 204.8 V 100 Ah rack batteries, a 100 kW / 241 kWh liquid-cooled storage cabinet and a containerized BESS from 500 kWh to 2 MWh. Rack models fit 19-inch cabinets for UPS, telecom and commercial backup; the FH-241 cabinet integrates EMS, PCS and BMS for industrial parks and commercial complexes; the outdoor container covers megawatt-scale projects.",
     "intro": [
-      "Commercial storage projects rarely share a single load profile. One site needs short UPS ride-through, another needs daily peak shaving, and a third must absorb surplus solar. Oliter answers with modular building blocks that scale from a single 3U rack battery to a megawatt-class outdoor container.",
+      "Commercial and utility storage projects rarely share a single load profile. One site needs short UPS ride-through, another daily peak shaving, and a third must absorb surplus solar. Oliter scales from a single 19-inch 3U rack module at 5.12 kWh, through the 100 kW / 241 kWh FH-241 liquid-cooled cabinet, to a 2 MWh containerized BESS, so the battery can be matched to the duty rather than the other way round.",
       "Rack products use the same 3.2 V 100 Ah aluminium-cased cell platform as the residential line and fit standard 19-inch cabinets. Between the rack modules and the container sits the FH-241 liquid-cooled cabinet, a 100 kW / 241 kWh factory-integrated outdoor unit with built-in EMS, PCS and BMS, IP55 and C4 corrosion protection, and up to eight cabinets in parallel. For larger projects, the containerized BESS combines battery racks, bidirectional power conversion, energy management, forced-air cooling and auxiliary distribution in a factory-integrated 20 to 40 ft enclosure."
     ],
     "highlights": [
@@ -44,17 +59,32 @@
     ],
     "image": "/images/products/containerized-bess-mw.jpg",
     "imageAlt": "Oliter containerized battery energy storage system with cooling and power cabinets",
-    "order": 2
+    "order": 2,
+    "faq": [
+      {
+        "question": "What is the difference between a rack battery and a containerized BESS?",
+        "answer": "A rack battery is a single 19-inch 3U module: the Oliter 51.2 V 100 Ah unit stores 5.12 kWh and the 204.8 V 100 Ah unit stores 20.48 kWh, installed in the customer’s own cabinet or rack. A containerized BESS is a factory-integrated enclosure combining battery racks, bidirectional PCS, EMS, cooling and auxiliary distribution, offered from 50 kW / 500 kWh to 250 kW / 2 MWh energy-type and up to 1 MW / 1 MWh power-type."
+      },
+      {
+        "question": "When should I choose the FH-241 liquid-cooled cabinet instead of a container?",
+        "answer": "Choose the FH-241 when the site needs 100 kW / 241 kWh per cabinet, a compact 1,554 × 1,315 × 2,394 mm footprint, outdoor IP55 installation with C4 corrosion protection, and up to eight cabinets in parallel. Choose a containerized BESS when a single block above roughly 500 kWh is required, or when power-type output from 250 kW to 1 MW is needed for short, high-rate duty such as grid services."
+      },
+      {
+        "question": "How much space and cooling does a 241 kWh battery cabinet need?",
+        "answer": "The FH-241 measures 1,554 mm wide, 1,315 mm deep and 2,394 mm high, weighs up to 2,600 kg and is ground mounted on a level concrete pad with clearance for doors and service access. It uses liquid cooling with low-temperature heating to keep cell temperature below 38 °C, is rated for -20 °C to +55 °C ambient and altitudes up to 2,000 m, and communicates over ETH or 4G."
+      }
+    ],
+    "lastmod": "2026-12-21"
   },
   {
     "slug": "lifepo4-batteries",
     "name": "LiFePO4 Batteries & Cells",
     "h1": "LiFePO4 Lead-Acid Replacement Batteries and Prismatic Cells",
-    "seoTitle": "LiFePO4 Batteries & Cells | 12.8V, 25.6V Drop-Ins & 3.2V Cells | Oliter",
-    "metaDescription": "Oliter LiFePO4 batteries: 12.8V 100Ah and 25.6V 100Ah or 120Ah lead-acid replacements plus 3.2V 100Ah prismatic cells for solar, RV, UPS and OEM packs.",
-    "summary": "Oliter LiFePO4 batteries and cells replace lead-acid blocks in RV, marine, solar, UPS and golf-cart systems. The line includes 12.8 V 100 Ah and 25.6 V 100 Ah or 120 Ah drop-in packs plus a 3.2 V 100 Ah prismatic cell for OEM pack builders. Integrated BMS protection, low internal resistance and long cycle life lower total cost of ownership.",
+    "seoTitle": "LiFePO4 Batteries | 12.8V & 25.6V Drop-Ins and 3.2V Cells | Oliter",
+    "metaDescription": "Oliter LiFePO4 batteries: 12.8V 100Ah, 25.6V 100Ah and 25.6V 120Ah lead-acid replacements, plus a 3.2V 100Ah prismatic cell for solar, RV, marine and OEM packs.",
+    "summary": "Oliter LiFePO4 batteries and cells replace lead-acid blocks in 12 V and 24 V systems. The line includes a 12.8 V 100 Ah (1,280 Wh) battery, 25.6 V 100 Ah (2,560 Wh) and 25.6 V 120 Ah (3.07 kWh) packs, plus a 3.2 V 100 Ah prismatic cell for OEM pack builders. Integrated BMS protection, low internal resistance and 4,000–4,500 cycle life lower total cost of ownership.",
     "intro": [
-      "Drop-in LiFePO4 packs let distributors and installers upgrade existing 12 V or 24 V lead-acid systems without redesigning the enclosure. The 12.8 V 100 Ah, 25.6 V 100 Ah and 25.6 V 120 Ah batteries use a dedicated battery management system for protection against over-charge, over-discharge, over-current and temperature extremes.",
+      "A drop-in LiFePO4 battery replaces a 12 V or 24 V lead-acid block without redesigning the enclosure. The Oliter line covers a 12.8 V 100 Ah (1,280 Wh) unit, a 25.6 V 100 Ah (2,560 Wh) pack and a 25.6 V 120 Ah (3.07 kWh) pack with a 200 A pulse rating and IP65 ABS case. Each pack uses a dedicated BMS for protection against over-charge, over-discharge, over-current and temperature extremes.",
       "For pack manufacturers, the 3.2 V 100 Ah prismatic cell provides a consistent basis for custom modules. It is rated at 50 × 160 × 120 mm, 1.9 kg and at least 160 Wh/kg, with a 4,000-cycle life at 100% state of charge under laboratory conditions. The 25.6 V 120 Ah pack adds a 200 A pulse rating for inverters and motors with high inrush currents."
     ],
     "highlights": [
@@ -67,17 +97,32 @@
     ],
     "image": "/images/products/drop-in-12-8v-100ah.jpg",
     "imageAlt": "Oliter 12.8V 100Ah LiFePO4 lead-acid replacement battery in a black case",
-    "order": 3
+    "order": 3,
+    "faq": [
+      {
+        "question": "Can I replace a 12V 100Ah lead-acid battery with the 12.8V 100Ah LiFePO4 battery?",
+        "answer": "In most 12 V systems the 12.8 V 100 Ah Oliter battery is a drop-in replacement: it stores 1,280 Wh in a 330 × 171 × 214 mm case weighing 12 kg, charges to 14.2 V and cuts off at 11.2 V, and is rated 1.0C charge and 1.0C discharge. Check that the charger has a LiFePO4 profile and does not run an equalisation stage above 14.6 V. Lead-acid chargers without a lithium mode may need to be replaced or reprogrammed."
+      },
+      {
+        "question": "What is the difference between the 25.6V 100Ah and 25.6V 120Ah batteries?",
+        "answer": "Both are 24 V-class LiFePO4 packs. The 25.6 V 100 Ah stores 2,560 Wh with a 1.0C continuous charge and discharge rating, while the 25.6 V 120 Ah stores 3.07 kWh, is rated 100 A continuous with a 200 A pulse for up to 5 seconds, and carries an IP65 ABS case. Choose the 120 Ah model for inverters, wheelchairs, mobility scooters or marine motors with high inrush currents; the 100 Ah model suits standard 24 V solar and backup duty."
+      },
+      {
+        "question": "What is the 3.2V 100Ah prismatic cell used for?",
+        "answer": "The 3.2 V 100 Ah cell (model WLD50160120) is the building block for 12 V, 24 V, 48 V and higher-voltage packs, letting pack builders match series and parallel counts to their own enclosure and BMS. It measures 50 × 160 × 120 mm, weighs 1.9 kg, delivers at least 160 Wh/kg with 0.3 mΩ internal resistance, and is rated 4,000 cycles at 100% state of charge under laboratory conditions."
+      }
+    ],
+    "lastmod": "2026-12-21"
   },
   {
     "slug": "power-batteries",
     "name": "Power Batteries",
     "h1": "Lithium Power Battery Packs for Electric Vehicles and Machinery",
-    "seoTitle": "Power Batteries | Electric Motorcycle & EV Battery Packs | Oliter",
-    "metaDescription": "Oliter power battery packs: 51.2V to 76.8V electric motorcycle batteries and standard C- and H-series EV packs from 31.6 kWh to 70.7 kWh.",
-    "summary": "Oliter power batteries cover electric motorcycles and standard EV packs. The motorcycle line runs from 51.2 V 24 Ah to 76.8 V 60 Ah in built-in or swappable formats with Bluetooth monitoring and 2C fast charging. The C- and H-series standard packs deliver 31.6 to 70.7 kWh for buses, trucks and mobile machinery.",
+    "seoTitle": "Electric Motorcycle & EV Battery Packs | 51.2–76.8V, 31–71 kWh | Oliter",
+    "metaDescription": "Oliter power battery packs: 51.2V–76.8V electric motorcycle batteries from 1.23 to 4.6 kWh, plus C- and H-series EV packs from 31.6 kWh to 70.7 kWh.",
+    "summary": "Oliter power batteries cover electric motorcycles and commercial electric vehicles. The motorcycle line runs from 51.2 V 24 Ah (1.23 kWh) to 76.8 V 60 Ah (4.6 kWh) in built-in or swappable formats with Bluetooth monitoring and 2C fast charging. The C- and H-series standard packs deliver 31.64 to 70.66 kWh for electric buses, trucks and mobile machinery.",
     "intro": [
-      "Electric two-wheelers and commercial vehicles need packs that tolerate vibration, frequent charge cycles and demanding duty schedules. Oliter power batteries are built around high-rate lithium cells, a managed BMS and enclosures designed for the installation space of each vehicle class.",
+      "Electric two-wheelers and commercial vehicles need packs that tolerate vibration, frequent charge cycles and demanding duty schedules. Oliter electric motorcycle battery packs cover eight models from 51.2 V 24 Ah at 1.23 kWh to 76.8 V 60 Ah at 4.6 kWh, with 2C fast charging that reaches full charge in about one hour and Bluetooth app monitoring. For larger vehicles, the C- and H-series EV battery packs run from 115.2 V to 307.2 V and from 31.64 kWh to 70.66 kWh, with liquid or air cooling and BMS communication with the vehicle VCU.",
       "The motorcycle range covers eight models from 1.23 kWh to 4.6 kWh, with Bluetooth app monitoring, 2C fast charging and both built-in and swappable pack formats. For larger vehicles, the standard C-series and H-series packs use 1P48S to 1P96S configurations and offer liquid-cooling, air-cooling, remote monitoring and dynamic capacity expansion options."
     ],
     "highlights": [
@@ -90,6 +135,21 @@
     ],
     "image": "/images/products/e-motorcycle-battery.jpg",
     "imageAlt": "Two Oliter electric motorcycle battery packs with green end caps in a studio setting",
-    "order": 4
+    "order": 4,
+    "faq": [
+      {
+        "question": "How far can a 76.8V 60Ah electric motorcycle battery go?",
+        "answer": "Range depends on speed, rider load, terrain and motor efficiency. The 76.8 V 60 Ah pack stores 4.6 kWh, the largest in the Oliter range; the 76.8 V 40 Ah pack stores 3.1 kWh and the 64 V 40 Ah pack 2.56 kWh. Estimate consumption from the vehicle’s Wh/km at the target speed, divide pack energy by that figure, then derate 15–20% for cold weather, hills and end of life."
+      },
+      {
+        "question": "What is the difference between a built-in and a swappable motorcycle battery pack?",
+        "answer": "A built-in pack is fixed in the frame and suits commuter or modified motorcycles where the battery stays with the vehicle. A swappable pack uses a quick-release enclosure and connectors so a rider or fleet can exchange a depleted pack in seconds. Both formats use the same 51.2 V to 76.8 V modules with Bluetooth monitoring and 2C fast charging. Share your frame, controller voltage and swap-station plan so we can confirm the connector and enclosure."
+      },
+      {
+        "question": "What is the difference between the C-series and H-series EV battery packs?",
+        "answer": "The C series uses 36S or 48S configurations in a 1,060 × 630 × 240 mm enclosure, with models from 115.2 V / 280 Ah (32.26 kWh) to 153.6 V / 230 Ah (35.33 kWh). The H series uses 72S or 96S configurations in a 2,120 × 636 × 240 mm enclosure, delivering 63.28 kWh to 70.66 kWh at 230.4 V or 307.2 V. Choose C series for lighter vehicles or limited pack height, and H series when higher DC voltage and longer range are required."
+      }
+    ],
+    "lastmod": "2026-12-21"
   }
 ]

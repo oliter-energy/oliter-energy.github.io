@@ -1,9 +1,9 @@
 ---
 title: "CE, TUV and UL International Certifications"
-summary: "Oliter states that its products have obtained TUV, CE, IEC and UL certifications where applicable. These marks support market access in Europe, North America and other regions, but they apply to specific models and configurations. Certificate numbers, issuing bodies, validity dates and the models covered are confirmed with the quotation so buyers can verify the exact product."
+summary: "CE, TUV and UL certifications show that a battery model has been assessed against the market-access and safety requirements of Europe and North America. Oliter states that its products have obtained TUV, CE, IEC and UL certifications where applicable, but each mark applies to a specific model and construction. This page explains what each mark covers and how to request current certificates for your order."
 seoTitle: "CE, TUV and UL Certifications for Oliter Batteries | Compliance"
 metaDescription: "Oliter CE, TUV and UL certification overview: what each mark covers, which models are certified and how to request current certificates for your order."
-lastmod: "2026-12-19"
+lastmod: "2026-12-21"
 published: true
 noindex: false
 order: 4
@@ -29,6 +29,8 @@ faq:
     answer: "CE marking is the European Union's market-access requirement, covering directives such as the Low Voltage Directive, EMC Directive and, where applicable, the Battery Regulation. TUV is a German certification body whose marks are widely recognised for safety and quality. UL is a North American safety certification organisation whose marks are commonly required for the United States and Canada. Each has a different geographic scope and technical standard."
   - question: "Can Oliter provide certificates for a tender or customs clearance?"
     answer: "Yes. For tenders, customs and buyer qualification, Oliter supplies the current certificate copies, test reports and declarations that apply to the models on your order. Because certificate numbers and validity dates are model-specific, we send them with the quotation or proforma invoice rather than publishing a single number that may not apply to your product."
+  - question: "Is CE marking mandatory for LiFePO4 batteries sold in the EU?"
+    answer: "Yes. Batteries placed on the EU market must meet the EU Battery Regulation and the applicable product safety and EMC directives, and the CE mark is the manufacturer’s declaration of conformity. CE marking alone does not prove battery safety performance, so buyers should also request the safety test report, such as IEC 62619, the UN 38.3 transport summary and the declaration of conformity for the exact model ordered."
 ---
 
 ## Why the marks are model-specific

@@ -18,6 +18,10 @@ export interface Category {
   image: string;
   imageAlt: string;
   order: number;
+  /** Optional FAQ block rendered on the category page and exposed as FAQPage JSON-LD. */
+  faq?: { question: string; answer: string }[];
+  /** Optional ISO date (YYYY-MM-DD) used for the WebPage JSON-LD dateModified. */
+  lastmod?: string;
 }
 
 export const categories: Category[] = [...(categoriesData as Category[])].sort(

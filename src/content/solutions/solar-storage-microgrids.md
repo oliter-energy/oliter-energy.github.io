@@ -1,9 +1,9 @@
 ---
 title: "Solar-Plus-Storage Microgrids for Commercial and Industrial Sites"
-summary: "Solar-plus-storage microgrids shift daytime PV output into evening peaks, hold critical loads through outages and reduce diesel use at weak-grid sites. Oliter combines stackable batteries, 204.8 V rack cabinets and 500 kWh to 2 MWh containerized BESS with BMS and EMS integration. Projects range from rooftop solar self-consumption to off-grid microgrids in Africa, the Middle East and remote islands."
+summary: "Solar-plus-storage microgrids store daytime PV output for evening peaks, hold critical loads through outages and cut diesel use at weak-grid sites. Oliter combines 15.36–20.48 kWh stackable home batteries, 204.8 V 100 Ah rack cabinets and 500 kWh to 2 MWh containerized BESS with BMS and EMS integration for sites from rooftop solar self-consumption to off-grid microgrids."
 seoTitle: "Solar-Plus-Storage Microgrids for C&I Sites | Oliter"
 metaDescription: "Solar-plus-storage microgrids for commercial and industrial sites: Oliter stackable batteries, rack cabinets and containerized BESS from 500 kWh to 2 MWh."
-lastmod: "2026-12-19"
+lastmod: "2026-12-21"
 published: true
 noindex: false
 order: 3
@@ -32,6 +32,8 @@ faq:
     answer: "Yes, when configured as a microgrid with solar inverters, the BESS PCS, EMS and appropriate grid-forming controls. The standard container datasheet covers grid-connected three-phase output at 380/220 V or 480/220 V and 50 Hz or 60 Hz. Off-grid operation requires a project-specific control and protection design; send the load list and solar capacity so Oliter can confirm the configuration."
   - question: "What documents are needed for a solar-storage project finance application?"
     answer: "Lenders and project owners typically ask for model datasheets, a factory test plan, IEC 62619 and UN 38.3 test documentation, a declaration of conformity and, for container systems, the integration design and protection scheme. Oliter supplies these per model and will match the document list to the lender's requirements before the purchase order is raised."
+  - question: "What is the difference between AC-coupled and DC-coupled solar-plus-storage systems?"
+    answer: "In a DC-coupled system the PV array and battery share one inverter, so solar energy charges the battery directly with one conversion step and higher round-trip efficiency. In an AC-coupled system the PV inverter and the battery inverter or PCS are separate, which suits retrofits and larger commercial sites where PV and storage are added in stages. The Oliter containerized BESS is AC-coupled on the grid side at 380/220 V or 480/220 V, while stackable and rack batteries connect to a hybrid or battery inverter on the DC side."
 ---
 
 ## Why pair solar with storage

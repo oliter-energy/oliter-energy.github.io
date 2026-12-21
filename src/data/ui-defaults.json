@@ -205,7 +205,8 @@
       "product": "Product of interest",
       "quantity": "Quantity",
       "message": "Your requirement",
-      "messageOptional": "(optional)"
+      "messageOptional": "(optional)",
+      "source": "How did you find us?"
     },
     "placeholders": {
       "name": "Jane Miller",
@@ -218,10 +219,22 @@
       "productEmpty": "Not sure yet — help me select"
     },
     "intents": [
-      { "value": "rfq", "label": "Get a quote / RFQ" },
-      { "value": "datasheet", "label": "Request a datasheet" },
-      { "value": "technical", "label": "Technical question" },
-      { "value": "other", "label": "Other" }
+      {
+        "value": "rfq",
+        "label": "Get a quote / RFQ"
+      },
+      {
+        "value": "datasheet",
+        "label": "Request a datasheet"
+      },
+      {
+        "value": "technical",
+        "label": "Technical question"
+      },
+      {
+        "value": "other",
+        "label": "Other"
+      }
     ],
     "honeypotLabel": "Leave this field empty",
     "consent": "I agree that {brand} may use these details to respond to my enquiry.",
@@ -252,6 +265,48 @@
       "sending": "Sending your enquiry...",
       "success": "Thank you. Your enquiry has been sent and we will reply within one business day.",
       "failed": "We could not deliver the form automatically. Your enquiry has been prepared as an email draft below, or email us directly at {email}."
-    }
+    },
+    "sourceOptions": [
+      {
+        "value": "",
+        "label": "Select an option (optional)"
+      },
+      {
+        "value": "Google search",
+        "label": "Google search"
+      },
+      {
+        "value": "Bing or other search engine",
+        "label": "Bing or other search engine"
+      },
+      {
+        "value": "AI assistant (ChatGPT, Perplexity, Gemini)",
+        "label": "AI assistant (ChatGPT, Perplexity, Gemini)"
+      },
+      {
+        "value": "LinkedIn",
+        "label": "LinkedIn"
+      },
+      {
+        "value": "YouTube",
+        "label": "YouTube"
+      },
+      {
+        "value": "B2B marketplace (Alibaba, Made-in-China)",
+        "label": "B2B marketplace (Alibaba, Made-in-China)"
+      },
+      {
+        "value": "Referral or existing customer",
+        "label": "Referral or existing customer"
+      },
+      {
+        "value": "Trade show or exhibition",
+        "label": "Trade show or exhibition"
+      },
+      {
+        "value": "Other",
+        "label": "Other"
+      }
+    ]
   }
 }

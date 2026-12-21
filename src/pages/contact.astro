@@ -153,6 +153,14 @@ const directWrite = fill(c.fallbackDirectWrite, { email: site.contact.email });
                 <label for="rfq-quantity" class={labelCls}>{c.labels.quantity}</label>
                 <input id="rfq-quantity" name="quantity" type="text" placeholder={c.placeholders.quantity} class={inputCls} />
               </div>
+              <div>
+                <label for="rfq-referral" class={labelCls}>{c.labels.source}</label>
+                <select id="rfq-referral" name="referral_source" class={inputCls}>
+                  {c.sourceOptions.map((option) => (
+                    <option value={option.value}>{option.label}</option>
+                  ))}
+                </select>
+              </div>
               <div class="sm:col-span-2">
                 <label for="rfq-message" class={labelCls}>{c.labels.message} <span class="font-normal text-slate-400">{c.labels.messageOptional}</span></label>
                 <textarea
@@ -460,6 +468,7 @@ const directWrite = fill(c.fallbackDirectWrite, { email: site.contact.email });
           `Enquiry type: ${intentLabel}`,
           `Product: ${get('product') || 'Not specified'}`,
           `Quantity: ${get('quantity') || '-'}`,
+          `How found us: ${get('referral_source') || '-'}`,
           'Page: ' + window.location.pathname,
         ];
         const trackingEmail = get('tracking_email');

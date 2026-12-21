@@ -1,5 +1,38 @@
 [
   {
+    "category": "Sizing & Product Selection",
+    "items": [
+      {
+        "question": "How many kWh does a 51.2V 100Ah LiFePO4 battery have?",
+        "answer": "A 51.2 V 100 Ah LiFePO4 battery stores 5.12 kWh (51.2 V × 100 Ah = 5,120 Wh), which is the rating of both the Oliter wall-mounted and 3U rack models. Usable energy is lower than nominal once depth of discharge, round-trip efficiency and end-of-life margin are applied: at 90% depth of discharge and 92% efficiency, about 4.2 kWh reaches the load."
+      },
+      {
+        "question": "What is the difference between a 48V and a 51.2V LiFePO4 battery?",
+        "answer": "48 V is the nominal label used for lead-acid systems built from four 12 V blocks, while 51.2 V is the nominal voltage of a 16S LiFePO4 battery (16 × 3.2 V) that replaces the same 48 V lead-acid string. The Oliter 51.2 V 100 Ah models charge to 56.8 V and cut off at 44.8 V, so they work with 48 V inverters and chargers that offer a LiFePO4 profile. Compare the charger voltage window rather than the label."
+      },
+      {
+        "question": "How many 51.2V 100Ah batteries do I need for 10 kWh of storage?",
+        "answer": "Two 51.2 V 100 Ah batteries store 10.24 kWh nominal, which is just above 10 kWh, so two units cover the requirement before derating. At 90% depth of discharge and 92% efficiency the pair delivers about 8.5 kWh to the load. If 10 kWh must be usable rather than nominal, plan for three units or a larger single battery such as the 15.36 kWh slim stackable model."
+      },
+      {
+        "question": "What is the difference between a 204.8V stackable home battery and a 204.8V rack battery?",
+        "answer": "Both use 64S1P 204.8 V 100 Ah construction and store 20.48 kWh, but they are built for different installations. The stackable home battery has an IP55 enclosure and a 590 × 420 × 845 mm free-standing footprint for garages, utility rooms and sheltered outdoor walls, while the rack battery is a 19-inch 3U IP20 module in a 600 × 600 × 1,100 mm cabinet for indoor equipment rooms, UPS systems and data centres."
+      },
+      {
+        "question": "What is a 100 kW / 241 kWh liquid-cooled battery storage cabinet used for?",
+        "answer": "The Oliter FH-241 is a factory-integrated outdoor cabinet rated 100 kW / 241 kWh with built-in EMS, PCS and BMS. It is used for commercial and industrial peak shaving, demand charge management, solar and microgrid firming, and backup for factories, industrial parks, EV charging stations and commercial buildings. Up to eight cabinets can be paralleled, and IP55 with C4 corrosion protection allows ground mounting outdoors."
+      },
+      {
+        "question": "Can a 12.8V 100Ah LiFePO4 battery replace my RV or trolling motor battery?",
+        "answer": "In most cases yes, provided the charger and motor are rated for 12 V lithium. The 12.8 V 100 Ah drop-in battery stores 1,280 Wh in a 330 × 171 × 214 mm case that fits many lead-acid trays, charges to 14.2 V and cuts off at 11.2 V, and weighs 12 kg. Check that your charger has a LiFePO4 setting and that the motor current stays within the 1.0C (100 A) continuous discharge rating."
+      },
+      {
+        "question": "How long does a 20.48 kWh home battery last during a power outage?",
+        "answer": "A 20.48 kWh stackable battery with 90% depth of discharge and 92% efficiency delivers about 17 kWh to the house. A home running essentials at a 500 W average lasts roughly 34 hours, at 1 kW about 17 hours and at 2 kW about 8.5 hours. Practical runtime also depends on inverter losses, temperature and how many loads are truly essential, so size from the essential load list rather than the whole house."
+      }
+    ]
+  },
+  {
     "category": "Ordering",
     "items": [
       {

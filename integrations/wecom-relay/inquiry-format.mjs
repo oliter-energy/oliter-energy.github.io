@@ -111,6 +111,7 @@ export function normalizeInquiry(input, options = {}) {
     product: cleanLine(get('product'), 120),
     product_label: cleanLine(get('product_label') || get('product_name'), 160),
     quantity: cleanLine(get('quantity'), 120),
+    referral_source: cleanLine(get('referral_source'), 80),
     page: cleanLine(get('page'), 200),
     tracking_email: cleanLine(get('tracking_email'), 160),
     tracking_campaign: cleanLine(get('tracking_campaign'), 120),
@@ -185,6 +186,7 @@ export function buildInquiryMarkdown(data, options = {}) {
     lines.push(`> 询盘类型：${INQUIRY_TYPES[data.inquiry_type] ?? INQUIRY_TYPES.other}`);
     lines.push(`> 意向产品：${product}${data.product && data.product_label ? `（${data.product}）` : ''}`);
     if (data.quantity) lines.push(`> 数量：${data.quantity}`);
+    if (data.referral_source) lines.push(`> 获客渠道：${data.referral_source}`);
     lines.push(`> 提交页面：${data.page || '/contact/'}`);
     if (data.tracking_email || data.tracking_campaign) {
       lines.push(`> 邮件链接归属：${data.tracking_email || '-'}${data.tracking_campaign ? ` / 活动：${data.tracking_campaign}` : ''}`);

@@ -1,9 +1,9 @@
 ---
 title: "Battery Storage for Data Centers and UPS Backup"
-summary: "Data centers need battery strings that carry critical IT load through grid disturbances and bridge the gap until generators start. Oliter supplies 51.2 V 3U rack batteries, 204.8 V rack cabinets and containerized BESS for UPS backup, peak shaving and renewable integration. Engineers match each battery to the UPS DC bus, runtime and site conditions, then document safety and transport compliance."
+summary: "Data centers and colocation sites use battery storage to ride through grid disturbances and bridge the gap until standby generators start. Oliter supplies 51.2 V 100 Ah 3U rack batteries, 204.8 V 100 Ah rack cabinets and containerized BESS for UPS backup, peak shaving and renewable integration. Engineers match each battery to the UPS DC bus voltage, required runtime and site conditions."
 seoTitle: "Data Center Battery Storage & UPS Backup Solutions | Oliter"
 metaDescription: "Data center battery storage: Oliter 51.2V and 204.8V rack batteries plus containerized BESS for UPS backup, runtime sizing and project documentation."
-lastmod: "2026-12-19"
+lastmod: "2026-12-21"
 published: true
 noindex: false
 order: 1
@@ -32,6 +32,8 @@ faq:
     answer: "A 51.2 V 100 Ah 3U module suits 48 V UPS strings, telecom-style cabinets and modular expansion where each module can be added separately. A 204.8 V 100 Ah cabinet suits larger UPS systems that accept a high-voltage DC bus and benefit from lower current, smaller cables and fewer parallel strings. The UPS DC input window and available rack space decide which is the better fit."
   - question: "Can a containerized BESS replace diesel generators for backup?"
     answer: "A containerized BESS can carry a large share of backup duty, especially for short outages and daily peak shaving, but whether it replaces generators depends on the required autonomy, fuel storage, generator permits and grid interconnection rules. Many campuses use a container for peak shaving and short outages while retaining generators for extended blackouts."
+  - question: "What is the difference between VRLA and LiFePO4 batteries for a data center UPS?"
+    answer: "VRLA batteries have the lowest first cost but need more floor space and weight per usable kilowatt-hour and are typically replaced every three to five years in a warm UPS room. LiFePO4 rack batteries deliver more usable energy per kilogram, include a BMS that reports state of charge and alarms, and tolerate daily partial cycling for peak shaving. Before converting, confirm that the UPS DC bus and charger match the 51.2 V or 204.8 V battery voltage window."
 ---
 
 ## What data center backup actually demands

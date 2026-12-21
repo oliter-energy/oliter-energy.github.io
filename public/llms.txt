@@ -22,23 +22,23 @@ Canonical site: https://oliter-energy.github.io/ — all facts below are copied 
 
 ## Product categories
 
-- [Residential Energy Storage: Wall-Mounted and Stackable LiFePO4 Batteries](https://oliter-energy.github.io/products/category/residential-energy-storage/): Oliter residential energy storage covers a 5.12 kWh wall-mounted battery and 15.36 to 20.48 kWh high-voltage stackable batteries built on 3.2 V 100 Ah LiFePO4 cells.
-- [Commercial and Utility Battery Storage: Rack Batteries, Liquid-Cooled Cabinets to MW Containers](https://oliter-energy.github.io/products/category/commercial-utility-storage/): Oliter commercial and utility storage spans 51.2 V and 204.8 V rack batteries, a 100 kW / 241 kWh liquid-cooled outdoor cabinet and a containerized BESS from 500 kWh to 2 MWh.
-- [LiFePO4 Lead-Acid Replacement Batteries and Prismatic Cells](https://oliter-energy.github.io/products/category/lifepo4-batteries/): Oliter LiFePO4 batteries and cells replace lead-acid blocks in RV, marine, solar, UPS and golf-cart systems.
-- [Lithium Power Battery Packs for Electric Vehicles and Machinery](https://oliter-energy.github.io/products/category/power-batteries/): Oliter power batteries cover electric motorcycles and standard EV packs.
+- [Residential Energy Storage: Wall-Mounted and Stackable Home Batteries](https://oliter-energy.github.io/products/category/residential-energy-storage/): Oliter residential energy storage covers three home batteries: a 5.12 kWh wall-mounted LiFePO4 battery and 15.36 kWh or 20.48 kWh high-voltage stackable batteries built on 3.2 V 100 Ah cells.
+- [Commercial and Utility Battery Storage: Rack Batteries, Liquid-Cooled Cabinets to MW Containers](https://oliter-energy.github.io/products/category/commercial-utility-storage/): Oliter commercial and utility battery storage spans 51.2 V 100 Ah and 204.8 V 100 Ah rack batteries, a 100 kW / 241 kWh liquid-cooled storage cabinet and a containerized BESS from 500 kWh to 2 MWh.
+- [LiFePO4 Lead-Acid Replacement Batteries and Prismatic Cells](https://oliter-energy.github.io/products/category/lifepo4-batteries/): Oliter LiFePO4 batteries and cells replace lead-acid blocks in 12 V and 24 V systems.
+- [Lithium Power Battery Packs for Electric Vehicles and Machinery](https://oliter-energy.github.io/products/category/power-batteries/): Oliter power batteries cover electric motorcycles and commercial electric vehicles.
 
 ## Solutions
 
-- [Battery Storage for Data Centers and UPS Backup](https://oliter-energy.github.io/solutions/data-center-power/): Data centers need battery strings that carry critical IT load through grid disturbances and bridge the gap until generators start.
+- [Battery Storage for Data Centers and UPS Backup](https://oliter-energy.github.io/solutions/data-center-power/): Data centers and colocation sites use battery storage to ride through grid disturbances and bridge the gap until standby generators start.
 - [Battery Backup for Telecom Base Stations and Remote Sites](https://oliter-energy.github.io/solutions/telecom-site-power/): Telecom base stations need compact, long-life batteries that tolerate heat, wide temperature swings and frequent partial discharge.
-- [Solar-Plus-Storage Microgrids for Commercial and Industrial Sites](https://oliter-energy.github.io/solutions/solar-storage-microgrids/): Solar-plus-storage microgrids shift daytime PV output into evening peaks, hold critical loads through outages and reduce diesel use at weak-grid sites.
+- [Solar-Plus-Storage Microgrids for Commercial and Industrial Sites](https://oliter-energy.github.io/solutions/solar-storage-microgrids/): Solar-plus-storage microgrids store daytime PV output for evening peaks, hold critical loads through outages and cut diesel use at weak-grid sites.
 
 ## Compliance and certifications
 
-- [ISO 9001 and ISO 14001 Management Systems](https://oliter-energy.github.io/compliance/iso-9001-iso-14001/): Oliter operates quality and environmental management systems aligned with ISO 9001 and ISO 14001 across its Gaoyou production base.
-- [IEC 62619 Battery Safety Testing](https://oliter-energy.github.io/compliance/iec-62619-battery-safety/): IEC 62619 is the product safety standard for lithium cells and batteries used in industrial and stationary applications.
+- [ISO 9001 and ISO 14001 Management Systems](https://oliter-energy.github.io/compliance/iso-9001-iso-14001/): ISO 9001 and ISO 14001 are the international standards for quality and environmental management systems.
+- [IEC 62619 Battery Safety Testing](https://oliter-energy.github.io/compliance/iec-62619-battery-safety/): IEC 62619 is the product safety standard for lithium cells and batteries used in industrial and stationary applications such as energy storage, UPS and telecom cabinets.
 - [UN 38.3 Lithium Battery Transport Testing](https://oliter-energy.github.io/compliance/un-38-3-transport-testing/): UN 38.3 is the transport test requirement for lithium batteries shipped by air, sea, rail or road.
-- [CE, TUV and UL International Certifications](https://oliter-energy.github.io/compliance/ce-tuv-ul-certifications/): Oliter states that its products have obtained TUV, CE, IEC and UL certifications where applicable.
+- [CE, TUV and UL International Certifications](https://oliter-energy.github.io/compliance/ce-tuv-ul-certifications/): CE, TUV and UL certifications show that a battery model has been assessed against the market-access and safety requirements of Europe and North America.
 
 ## Guides
 

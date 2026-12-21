@@ -1,9 +1,9 @@
 ---
 title: "UN 38.3 Lithium Battery Transport Testing"
-summary: "UN 38.3 is the transport test requirement for lithium batteries shipped by air, sea, rail or road. Oliter provides UN 38.3 test summaries for its lithium battery models and prepares the packing, marking and documentation needed for Class 9 shipment. Test summary numbers and issuing laboratories are supplied on request for the exact models ordered."
+summary: "UN 38.3 is the transport test requirement for lithium batteries shipped by air, sea, rail or road. Oliter provides UN 38.3 test summaries for its lithium battery models, from 12.8 V drop-in packs to 204.8 V rack batteries, and prepares the packing, marking and documents needed for export. The T.1 to T.8 test series and the exact model list are confirmed with each order."
 seoTitle: "UN 38.3 Lithium Battery Transport Testing | Oliter Compliance"
 metaDescription: "UN 38.3 transport testing for Oliter lithium batteries: the T.1 to T.8 test series, shipping documents and how to request test summaries for your models."
-lastmod: "2026-12-19"
+lastmod: "2026-12-21"
 published: true
 noindex: false
 order: 3
@@ -29,6 +29,8 @@ faq:
     answer: "UN 38.3 does not set a fixed expiry date, but the summary must describe the current design of the cell or battery. If the cell, BMS, enclosure or series-parallel configuration changes, the design should be re-evaluated and the summary updated. Carriers also expect the document to be recent and complete, so ask Oliter for the current summary for the exact model you are shipping."
   - question: "What other documents are needed for shipping lithium batteries?"
     answer: "Depending on the mode of transport and destination, shipments typically need the UN 38.3 test summary, safety data sheet, packing list, Class 9 dangerous-goods declaration, proper package marks and labels, and a carrier-approved state of charge. Oliter prepares the model-level documents with the order and works with the forwarder to confirm the packing and marking requirements before dispatch."
+  - question: "Is a UN 38.3 test summary required for every battery shipment?"
+    answer: "UN 38.3 applies to lithium cells and batteries shipped by air, sea, rail and road, and the test summary is the document carriers, freight forwarders and customs may request to show that the design passed the T.1 to T.8 tests. The summary is tied to the specific model and construction rather than to each individual shipment, so it can be reused for repeat orders of the same battery unless the cell, BMS, enclosure or series-parallel configuration changes."
 ---
 
 ## Why UN 38.3 is a shipping requirement

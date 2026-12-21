@@ -5,9 +5,10 @@ import Breadcrumbs from '@/components/Breadcrumbs.astro';
 import AnswerBox from '@/components/AnswerBox.astro';
 import ProductCard from '@/components/ProductCard.astro';
 import CtaBand from '@/components/CtaBand.astro';
+import FaqList from '@/components/FaqList.astro';
 import manifest from '@/data/image-manifest.json';
 import { categories, getProducts, productsInCategory, type Category } from '@/lib/content';
-import { absUrl, webPageLd } from '@/lib/seo';
+import { absUrl, webPageLd, faqLd, isoDate } from '@/lib/seo';
 import site from '@/data/site.json';
 import pages from '@/data/pages.json';
 import { fill, ui } from '@/lib/ui';
@@ -32,6 +33,7 @@ const dims = (manifest as Record<string, { width: number; height: number }>)[cat
   height: 900,
 };
 
+const faq = category.faq ?? [];
 const copy = pages.categoryPage;
 const path = `/products/category/${category.slug}/`;
 const breadcrumbs = [
@@ -50,7 +52,7 @@ const breadcrumbs = [
       url: path,
       name: category.h1,
       description: category.metaDescription,
-      date: site.lastmod,
+      date: isoDate(category.lastmod ?? site.lastmod),
     }),
     {
       '@context': 'https://schema.org',
@@ -63,6 +65,7 @@ const breadcrumbs = [
         url: absUrl(`/products/${p.data.slug}/`),
       })),
     },
+    ...(faq.length > 0 ? [faqLd(faq)] : []),
   ]}
 >
   <Breadcrumbs items={breadcrumbs} />
@@ -113,6 +116,17 @@ const breadcrumbs = [
             {products.map((product) => <ProductCard product={product} />)}
           </div>
         </div>
+
+        {
+          faq.length > 0 && (
+            <div class="mt-14">
+              <h2 class="text-2xl font-bold">{ui.common.faqHeading}</h2>
+              <div class="mt-5">
+                <FaqList items={faq} />
+              </div>
+            </div>
+          )
+        }
       </div>
 
       <aside class="space-y-6 lg:col-span-4">

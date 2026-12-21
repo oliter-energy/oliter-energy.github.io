@@ -122,6 +122,7 @@ export const GET: APIRoute = async () => {
   entries.push({ loc: absUrl('/about/'), lastmod: siteLastmod, changefreq: 'yearly', priority: 0.6 });
   entries.push({ loc: absUrl('/faq/'), lastmod: siteLastmod, changefreq: 'monthly', priority: 0.6 });
   entries.push({ loc: absUrl('/contact/'), lastmod: siteLastmod, changefreq: 'yearly', priority: 0.7 });
+  entries.push({ loc: absUrl('/privacy/'), lastmod: siteLastmod, changefreq: 'yearly', priority: 0.3 });
 
   // Defensive: never emit duplicates even if content is misconfigured.
   const seen = new Set<string>();

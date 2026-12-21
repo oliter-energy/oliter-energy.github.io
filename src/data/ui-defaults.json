@@ -39,6 +39,8 @@
   },
   "footer": {
     "sitemap": "Sitemap",
+    "privacy": "Privacy Policy",
+    "cookieSettings": "Cookie settings",
     "contact": "Contact",
     "whatsappPrefix": "WhatsApp: "
   },

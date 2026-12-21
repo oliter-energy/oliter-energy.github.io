@@ -10,6 +10,11 @@ const certBadges = compliance.slice(0, 4).map((item) => ({
   href: `/compliance/${item.id}/`,
 }));
 const monogram = site.brand.trim().charAt(0).toUpperCase();
+const analytics = ((site as { analytics?: { provider?: string; id?: string; requireConsent?: boolean } }).analytics ?? {});
+const consentBanner =
+  ['ga4', 'plausible', 'umami'].includes(String(analytics.provider ?? '')) &&
+  String(analytics.id ?? '').trim() !== '' &&
+  (analytics.provider === 'ga4' ? analytics.requireConsent !== false : analytics.requireConsent === true);
 ---
 
 <footer class="mt-auto bg-brand-dark text-slate-300">
@@ -84,6 +89,14 @@ const monogram = site.brand.trim().charAt(0).toUpperCase();
       </div>
       <div class="flex items-center gap-4 text-xs text-slate-500">
         <a href="/sitemap.xml" class="hover:text-white">{ui.footer.sitemap}</a>
+        <a href="/privacy/" class="hover:text-white">{ui.footer.privacy}</a>
+        {
+          consentBanner && (
+            <button type="button" data-cookie-reset class="cursor-pointer hover:text-white">
+              {ui.footer.cookieSettings}
+            </button>
+          )
+        }
         <a href="/contact/" class="hover:text-white">{ui.footer.contact}</a>
       </div>
     </div>

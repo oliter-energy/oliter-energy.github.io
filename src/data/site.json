@@ -169,12 +169,18 @@
     "mailtoFallback": true,
     "relayEndpoint": "https://oliter-site.vercel.app/api/inquiry"
   },
-  "lastmod": "2026-12-19",
+  "lastmod": "2026-12-21",
   "tracking": {
     "enabled": false,
     "provider": "webhook",
     "endpoint": "",
     "dedupeMinutes": 30
+  },
+  "analytics": {
+    "provider": "ga4",
+    "id": "G-EV7X6NEBHC",
+    "scriptUrl": "",
+    "requireConsent": true
   },
   "deploy": {
     "target": "static",

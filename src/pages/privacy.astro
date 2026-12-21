@@ -1,0 +1,168 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import Breadcrumbs from '@/components/Breadcrumbs.astro';
+import site from '@/data/site.json';
+import { absUrl, SITE_URL } from '@/lib/seo';
+import { ui } from '@/lib/ui';
+
+const title = 'Privacy Policy & Cookie Notice';
+const seoTitle = 'Privacy Policy & Cookie Notice | Oliter Energy';
+const description =
+  'Privacy notice for oliter-energy.github.io: how Oliter Energy handles RFQ details, consent-based Google Analytics cookies and your data rights.';
+const lastUpdated = '21 December 2026';
+const measurementId = String((site as { analytics?: { id?: string } }).analytics?.id ?? '');
+
+const breadcrumbs = [
+  { name: ui.nav.home, href: '/' },
+  { name: 'Privacy Policy', href: '/privacy/' },
+];
+
+const sections = [
+  {
+    id: 'who-we-are',
+    heading: '1. Who we are',
+    paragraphs: [
+      `${site.legalName} ("Oliter Energy", "we", "us") operates ${site.siteUrl.replace(/^https?:\/\//, '')}, the website you are reading. We are the controller of the personal data described in this notice. For any privacy question or request, contact us at ${site.contact.email} or write to us at ${site.address.street}, ${site.address.district}, ${site.address.city} ${site.address.postalCode}, ${site.address.countryName}.`,
+    ],
+  },
+  {
+    id: 'what-we-collect',
+    heading: '2. What we collect',
+    paragraphs: [
+      'Enquiry details you submit. When you send a request for quotation or a technical question, we collect what you enter in the form: your name, company, email address, phone or WhatsApp number, country or port, enquiry type, product of interest, quantity, how you found us and your message.',
+      'Technical data attached to an enquiry. To deliver and route your enquiry we also record the page you submitted from, the selected product label, your browser language (as a country hint) and the time of submission. Our form relay is hosted by Vercel and is reachable from the public internet, so standard server logs (such as IP address, user agent and timestamp) may be processed for security and abuse prevention.',
+      'Analytics data — only with your consent. If you click "Accept analytics", Google Analytics 4 runs on our pages and collects page URLs, referrer, approximate location derived from your IP address, device and browser type, and interaction events such as outbound link clicks. We configure it without advertising features, and we never send your name, email address, phone number or message content to Google Analytics. If you decline, no analytics script is loaded at all.',
+      'We do not ask for or knowingly collect special-category data, and this B2B website is not directed at children.',
+    ],
+  },
+  {
+    id: 'cookies',
+    heading: '3. Cookies and local storage',
+    paragraphs: [
+      'We do not use advertising cookies, social plug-ins or third-party tracking pixels. The only cookies are the Google Analytics cookies set after you accept analytics:',
+    ],
+    table: [
+      ['_ga', 'Distinguishes browsers so Google Analytics can report visits across sessions.', '2 years'],
+      ['_ga_<measurement-id>', `Keeps a GA4 session state for the property ${measurementId}.`, '2 years'],
+      ['oe:analytics-consent', 'Local storage entry (not a cookie) that remembers whether you accepted or declined analytics.', 'Until you clear browser data'],
+    ],
+  },
+  {
+    id: 'how-we-use',
+    heading: '4. How and why we use it',
+    paragraphs: [
+      'We use enquiry details to reply to your request, prepare quotations, provide technical support and keep records of our business relationship. This processing is necessary to take steps at your request before entering a contract and to pursue our legitimate interest in responding to business enquiries.',
+      'We use analytics data, only where you have consented, to understand which products, guides and pages help buyers so we can improve the website. You can withdraw that consent at any time by clicking "Cookie settings" in the footer and declining, or by clearing your browser data for this site.',
+      'We do not sell your personal data and we do not share it for cross-context behavioural advertising.',
+    ],
+  },
+  {
+    id: 'sharing',
+    heading: '5. Who processes it for us',
+    paragraphs: [
+      'Enquiries are delivered to our sales team through our Enterprise WeChat (WeCom) group chat and our email inbox, and are hosted by our service providers: GitHub (static website hosting), Vercel (form relay) and Google (Google Analytics, only after consent). These providers process data on our behalf under their data processing terms. Because we are based in China, your enquiry may be transferred to and handled by our team in China; we take reasonable steps to protect it in line with this notice.',
+    ],
+  },
+  {
+    id: 'retention',
+    heading: '6. How long we keep it',
+    paragraphs: [
+      'Enquiry records are kept for as long as needed to answer your request and maintain our business records, and are then deleted or archived in line with our internal retention practice. Google Analytics event data is retained for up to 14 months. Server logs at our hosting providers are kept for the short periods those providers use for security and operations.',
+    ],
+  },
+  {
+    id: 'your-rights',
+    heading: '7. Your rights',
+    paragraphs: [
+      'Depending on where you live, you may have the right to access the personal data we hold about you, correct it, delete it, restrict or object to its processing, receive it in a portable format, or withdraw consent at any time. You may also lodge a complaint with your local data protection authority. To exercise a right, email us at ' +
+        site.contact.email +
+        ' and we will respond within the time required by applicable law.',
+    ],
+  },
+  {
+    id: 'changes',
+    heading: '8. Changes to this notice',
+    paragraphs: [
+      'We may update this notice when our tools or processes change. The "last updated" date on this page shows the latest revision.',
+    ],
+  },
+];
+---
+
+<BaseLayout
+  title={seoTitle}
+  description={description}
+  breadcrumbs={breadcrumbs}
+  jsonLd={[
+    {
+      '@context': 'https://schema.org',
+      '@type': 'WebPage',
+      name: title,
+      description,
+      url: absUrl('/privacy/'),
+      dateModified: '2026-12-21',
+      isPartOf: { '@id': `${SITE_URL}/#website` },
+      publisher: { '@id': `${SITE_URL}/#organization` },
+    },
+  ]}
+>
+  <Breadcrumbs items={breadcrumbs} />
+
+  <section class="border-b border-slate-100 bg-slate-50">
+    <div class="wrap py-12 lg:py-14">
+      <p class="eyebrow">Legal</p>
+      <h1 class="mt-3 max-w-3xl text-3xl font-bold leading-tight sm:text-4xl">{title}</h1>
+      <p class="mt-4 max-w-2xl text-lg leading-relaxed text-slate-600">
+        What we collect through this website, why we collect it, and the choices you have — including analytics
+        cookies that load only after you accept.
+      </p>
+      <p class="mt-3 text-sm text-slate-500">Last updated: {lastUpdated}</p>
+    </div>
+  </section>
+
+  <section class="py-12 lg:py-16">
+    <div class="wrap max-w-3xl">
+      {
+        sections.map((section) => (
+          <div id={section.id} class="scroll-mt-28 border-b border-slate-100 py-8 first:pt-0 last:border-b-0">
+            <h2 class="text-xl font-bold text-brand-dark sm:text-2xl">{section.heading}</h2>
+            {section.paragraphs.map((text) => (
+              <p class="mt-4 text-[0.97rem] leading-relaxed text-slate-600">{text}</p>
+            ))}
+            {section.table && (
+              <div class="mt-5 overflow-x-auto rounded-xl border border-slate-200">
+                <table class="w-full min-w-[560px] border-collapse text-left text-sm">
+                  <thead>
+                    <tr class="bg-slate-50 text-xs font-bold uppercase tracking-wider text-slate-500">
+                      <th class="px-4 py-3" scope="col">Name</th>
+                      <th class="px-4 py-3" scope="col">Purpose</th>
+                      <th class="px-4 py-3" scope="col">Duration</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {section.table.map((row) => (
+                      <tr class="border-t border-slate-100 align-top">
+                        <td class="whitespace-nowrap px-4 py-3 font-mono text-xs font-semibold text-brand-dark">{row[0]}</td>
+                        <td class="px-4 py-3 leading-relaxed text-slate-600">{row[1]}</td>
+                        <td class="whitespace-nowrap px-4 py-3 text-slate-600">{row[2]}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )}
+          </div>
+        ))
+      }
+
+      <div class="mt-10 rounded-2xl border border-slate-200 bg-slate-50 p-6 sm:p-7">
+        <h2 class="text-lg font-bold text-brand-dark">Questions about your data?</h2>
+        <p class="mt-2 text-sm leading-relaxed text-slate-600">
+          Email <a href={`mailto:${site.contact.email}`} class="font-semibold text-accent hover:text-brand">{site.contact.email}</a>
+          or call <a href={`tel:${site.contact.phone.replace(/[^+\d]/g, '')}`} class="font-semibold text-accent hover:text-brand">{site.contact.phone}</a>.
+          You can change your analytics choice at any time with "Cookie settings" in the footer.
+        </p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

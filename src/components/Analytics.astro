@@ -1,0 +1,200 @@
+---
+/**
+ * Web analytics loader (GA4 / Plausible / Umami), configured by `site.json#analytics`.
+ *
+ *   "analytics": { "provider": "ga4", "id": "G-XXXXXXXXXX", "scriptUrl": "", "requireConsent": true }
+ *
+ * - provider "none" (or a missing block) renders nothing: zero third-party JS.
+ * - GA4 sets cookies, so `requireConsent` defaults to true: no script is emitted into the
+ *   static HTML and gtag.js is injected only after the visitor clicks "Accept analytics".
+ *   The choice is remembered in localStorage ("oe:analytics-consent"); "Cookie settings"
+ *   in the footer clears it and reloads so the visitor can change their mind.
+ * - Plausible and Umami are cookieless, so they load immediately unless requireConsent is true.
+ *
+ * Conversion events: the page calls `window.oeTrack('generate_lead', { ... })` after a
+ * successful enquiry. Never pass personal data (email, name, phone) to analytics.
+ *
+ * The SEO/GEO gate (scripts/verify-seo.mjs) enforces that the `data-analytics` hook exists
+ * on every page when analytics is on, is absent when off, and that no GA4 script is
+ * hard-coded while consent is required.
+ */
+import site from '@/data/site.json';
+
+type Provider = 'ga4' | 'plausible' | 'umami';
+
+const raw = ((site as { analytics?: unknown }).analytics ?? {}) as {
+  provider?: string;
+  id?: string;
+  scriptUrl?: string;
+  requireConsent?: boolean;
+};
+
+const provider = (['ga4', 'plausible', 'umami'] as const).includes(raw.provider as Provider)
+  ? (raw.provider as Provider)
+  : null;
+const id = String(raw.id ?? '').trim();
+const scriptUrl = String(raw.scriptUrl ?? '').trim();
+
+const idOk =
+  provider === 'ga4'
+    ? /^G-[A-Z0-9]{6,}$/i.test(id)
+    : provider === 'plausible'
+      ? /^[a-z0-9.-]+\.[a-z]{2,}$/i.test(id)
+      : provider === 'umami'
+        ? id.length >= 8 && /^https:\/\/[^\s]+$/i.test(scriptUrl)
+        : false;
+
+const active = provider !== null && idOk;
+// GA4 uses cookies → consent banner by default. Plausible/Umami are cookieless → no banner unless asked.
+const consentRequired = active && (provider === 'ga4' ? raw.requireConsent !== false : raw.requireConsent === true);
+const analyticsName = provider === 'ga4' ? 'Google Analytics' : provider === 'plausible' ? 'Plausible' : 'Umami';
+---
+
+{
+  active && (
+    <div
+      data-analytics
+      data-provider={provider}
+      data-id={id}
+      data-script-url={scriptUrl}
+      data-require-consent={consentRequired ? 'true' : 'false'}
+      hidden
+    />
+  )
+}
+
+{
+  active && consentRequired && (
+    <div
+      id="cookie-consent"
+      class="fixed inset-x-0 bottom-0 z-50 border-t border-slate-200 bg-white/95 shadow-[0_-12px_40px_-20px_rgba(6,51,43,0.45)] backdrop-blur"
+      role="region"
+      aria-label="Analytics cookie choice"
+      data-cookie-banner
+      hidden
+    >
+      <div class="wrap flex flex-col gap-4 py-4 sm:flex-row sm:items-center sm:justify-between">
+        <p class="max-w-3xl text-sm leading-relaxed text-slate-600">
+          <span class="font-semibold text-brand-dark">Analytics cookies.</span>{' '}
+          We use {analyticsName} to see which pages, products and guides help buyers. The script loads only if you
+          accept — no advertising or cross-site tracking. See our{' '}
+          <a href="/privacy/" class="font-semibold text-accent underline-offset-2 hover:underline">
+            Privacy Policy
+          </a>.
+        </p>
+        <div class="flex shrink-0 gap-3">
+          <button type="button" data-cookie-decline class="btn btn-outline px-4 py-2 text-sm">
+            Decline
+          </button>
+          <button type="button" data-cookie-accept class="btn btn-primary px-4 py-2 text-sm">
+            Accept analytics
+          </button>
+        </div>
+      </div>
+    </div>
+  )
+}
+
+<script>
+  type Provider = 'ga4' | 'plausible' | 'umami';
+  const CONSENT_KEY = 'oe:analytics-consent';
+  const w = window as unknown as Record<string, any>;
+
+  const hook = document.querySelector<HTMLElement>('[data-analytics]');
+  if (hook) {
+    const provider = (hook.dataset.provider ?? '') as Provider;
+    const id = hook.dataset.id ?? '';
+    const scriptUrl = hook.dataset.scriptUrl ?? '';
+    const requireConsent = hook.dataset.requireConsent === 'true';
+    let loaded = false;
+
+    const readConsent = (): string => {
+      try {
+        return window.localStorage.getItem(CONSENT_KEY) ?? '';
+      } catch {
+        return '';
+      }
+    };
+    const writeConsent = (value: 'granted' | 'denied'): void => {
+      try {
+        window.localStorage.setItem(CONSENT_KEY, value);
+      } catch {
+        /* storage unavailable (private mode): choice applies to this page view only */
+      }
+    };
+
+    const appendScript = (src: string, attrs: Record<string, string> = {}): void => {
+      const el = document.createElement('script');
+      el.async = true;
+      el.src = src;
+      for (const [key, value] of Object.entries(attrs)) el.setAttribute(key, value);
+      document.head.appendChild(el);
+    };
+
+    const load = (): void => {
+      if (loaded) return;
+      loaded = true;
+      try {
+        if (provider === 'ga4') {
+          w.dataLayer = w.dataLayer || [];
+          w.gtag = function gtag() {
+            // gtag.js expects the Arguments object, not a spread array.
+            w.dataLayer.push(arguments);
+          };
+          w.gtag('js', new Date());
+          w.gtag('config', id);
+          appendScript(`https://www.googletagmanager.com/gtag/js?id=${encodeURIComponent(id)}`);
+        } else if (provider === 'plausible') {
+          appendScript(scriptUrl || 'https://plausible.io/js/script.js', { defer: '', 'data-domain': id });
+        } else if (provider === 'umami') {
+          appendScript(scriptUrl, { defer: '', 'data-website-id': id });
+        }
+      } catch {
+        /* analytics must never break the page */
+      }
+    };
+
+    // Unified conversion helper used by the enquiry form (no personal data).
+    w.oeTrack = (event: string, params: Record<string, string | number | boolean> = {}): void => {
+      if (!loaded) return;
+      try {
+        if (provider === 'ga4' && typeof w.gtag === 'function') w.gtag('event', event, params);
+        else if (provider === 'plausible' && typeof w.plausible === 'function') w.plausible(event, { props: params });
+        else if (provider === 'umami' && typeof w.umami?.track === 'function') w.umami.track(event, params);
+      } catch {
+        /* swallow provider errors */
+      }
+    };
+
+    if (!requireConsent) {
+      load();
+    } else {
+      const banner = document.querySelector<HTMLElement>('[data-cookie-banner]');
+      const saved = readConsent();
+      if (saved === 'granted') load();
+      else if (saved !== 'denied' && banner) banner.hidden = false;
+
+      document.querySelector<HTMLButtonElement>('[data-cookie-accept]')?.addEventListener('click', () => {
+        writeConsent('granted');
+        if (banner) banner.hidden = true;
+        load();
+      });
+      document.querySelector<HTMLButtonElement>('[data-cookie-decline]')?.addEventListener('click', () => {
+        writeConsent('denied');
+        if (banner) banner.hidden = true;
+      });
+    }
+  }
+
+  // Footer "Cookie settings": forget the previous choice and reload so the banner shows again.
+  document.querySelectorAll<HTMLElement>('[data-cookie-reset]').forEach((el) => {
+    el.addEventListener('click', () => {
+      try {
+        window.localStorage.removeItem(CONSENT_KEY);
+      } catch {
+        /* ignore */
+      }
+      window.location.reload();
+    });
+  });
+</script>

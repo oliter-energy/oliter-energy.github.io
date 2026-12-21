@@ -6,6 +6,7 @@ import JsonLd from '@/components/JsonLd.astro';
 import Header from '@/components/Header.astro';
 import Footer from '@/components/Footer.astro';
 import OpenTracker from '@/components/OpenTracker.astro';
+import Analytics from '@/components/Analytics.astro';
 import { organizationLd, breadcrumbLd, websiteLd } from '@/lib/seo';
 import { ui } from '@/lib/ui';
 
@@ -98,6 +99,7 @@ const cssVars = [
     <Footer />
 
     {trackingActive && <OpenTracker />}
+    <Analytics />
 
     <JsonLd data={organizationLd()} />
     {includeWebsite && <JsonLd data={websiteLd()} />}

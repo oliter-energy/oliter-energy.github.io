@@ -541,6 +541,16 @@ const directWrite = fill(c.fallbackDirectWrite, { email: site.contact.email });
           setEmailError('');
           if (fallback) fallback.hidden = true;
           if (status) status.textContent = msg('success');
+
+          // Conversion event for GA4 / Plausible / Umami (see components/Analytics.astro).
+          // Only non-personal form metadata is sent — never the name, email or message.
+          const track = (window as unknown as { oeTrack?: (event: string, params?: Record<string, string>) => void }).oeTrack;
+          track?.('generate_lead', {
+            form: 'rfq',
+            inquiry_type: String(payload.get('inquiry_type') ?? '') || 'rfq',
+            product: String(payload.get('product') ?? '') || 'unspecified',
+            how_found_us: String(payload.get('referral_source') ?? '') || 'unspecified',
+          });
         } catch (error) {
           // A validation (400) error was already shown inline — don't overwrite it with the draft fallback.
           if (error instanceof Error && error.message === 'validation') return;

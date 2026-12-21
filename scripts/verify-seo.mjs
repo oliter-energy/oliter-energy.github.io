@@ -200,6 +200,57 @@ if (site.tracking !== undefined) {
   }
 }
 
+// Optional web analytics (site.analytics). Missing block or provider "none" = disabled, which is valid.
+const analyticsConfig = (() => {
+  const a = site.analytics;
+  if (!a || typeof a !== 'object' || Array.isArray(a)) return { active: false, consentRequired: false };
+  const provider = String(a.provider ?? 'none');
+  const id = String(a.id ?? '').trim();
+  const scriptUrl = String(a.scriptUrl ?? '').trim();
+  const valid =
+    provider === 'ga4'
+      ? /^G-[A-Z0-9]{6,}$/i.test(id)
+      : provider === 'plausible'
+        ? /^[a-z0-9.-]+\.[a-z]{2,}$/i.test(id)
+        : provider === 'umami'
+          ? id.length >= 8 && /^https:\/\/[^\s]+$/i.test(scriptUrl)
+          : false;
+  const consentRequired =
+    provider === 'ga4' ? a.requireConsent !== false : provider === 'plausible' || provider === 'umami' ? a.requireConsent === true : false;
+  return { active: valid, provider, id, consentRequired };
+})();
+
+if (site.analytics !== undefined) {
+  const a = site.analytics;
+  if (typeof a !== 'object' || a === null || Array.isArray(a)) {
+    err('site.json', 'analytics must be an object');
+  } else {
+    const provider = String(a.provider ?? 'none');
+    const id = String(a.id ?? '').trim();
+    if (!['none', 'ga4', 'plausible', 'umami'].includes(provider)) {
+      err('site.json', `analytics.provider must be "none", "ga4", "plausible" or "umami" (got "${provider}")`);
+    } else if (provider === 'none') {
+      if (id !== '') warn('site.json', 'analytics.provider is "none"; analytics.id is ignored and no analytics script is emitted');
+    } else {
+      if (provider === 'ga4' && !/^G-[A-Z0-9]{6,}$/i.test(id)) {
+        err('site.json', `analytics.id must be a GA4 Measurement ID like "G-XXXXXXXXXX" when provider is "ga4" (got "${id}")`);
+      }
+      if (provider === 'plausible' && !/^[a-z0-9.-]+\.[a-z]{2,}$/i.test(id)) {
+        err('site.json', `analytics.id must be the site domain (e.g. "oliter-energy.github.io") when provider is "plausible" (got "${id}")`);
+      }
+      if (provider === 'umami') {
+        if (id.length < 8) err('site.json', 'analytics.id must be the Umami website ID when provider is "umami"');
+        if (!/^https:\/\/[^\s]+$/i.test(String(a.scriptUrl ?? '').trim())) {
+          err('site.json', 'analytics.scriptUrl must be an absolute https:// URL when provider is "umami" (e.g. https://cloud.umami.is/script.js)');
+        }
+      }
+      if (a.requireConsent !== undefined && typeof a.requireConsent !== 'boolean') {
+        err('site.json', 'analytics.requireConsent must be a boolean');
+      }
+    }
+  }
+}
+
 if (!Array.isArray(site.nav) || site.nav.length < 3) err('site.json', 'nav must contain at least 3 links');
 if (!Array.isArray(site.footer?.columns) || site.footer.columns.length < 2) err('site.json', 'footer.columns missing');
 
@@ -463,6 +514,7 @@ function runDistChecks() {
     ['webhook', 'formspree'].includes(site.tracking?.provider) &&
     String(site.tracking?.endpoint ?? '').trim() !== '';
   let trackerPages = 0;
+  let analyticsPages = 0;
   let secretScannedFiles = 0;
 
   for (const file of htmlFiles) {
@@ -488,6 +540,29 @@ function runDistChecks() {
     }
     if (!trackingEnabled && hasTrackerHook) {
       err(scope, 'tracking is disabled in site.json but this page still renders the open-tracker hook');
+    }
+
+    // ---- web analytics (GA4 / Plausible / Umami) ----
+    const hasAnalyticsHook = html.includes('data-analytics');
+    if (hasAnalyticsHook) analyticsPages += 1;
+    if (analyticsConfig.active) {
+      if (!hasAnalyticsHook) {
+        err(scope, 'analytics is enabled in site.json but this page has no analytics hook');
+      } else if (!html.includes(`data-id="${analyticsConfig.id}"`)) {
+        err(scope, `analytics hook does not carry the configured id "${analyticsConfig.id}" (stale build?)`);
+      }
+      const hasBanner = html.includes('data-cookie-banner');
+      if (analyticsConfig.consentRequired && !hasBanner) {
+        err(scope, 'analytics consent is required but this page has no cookie banner');
+      }
+      if (!analyticsConfig.consentRequired && hasBanner) {
+        err(scope, 'analytics consent is not required but this page still renders the cookie banner');
+      }
+      if (analyticsConfig.consentRequired && /<script\b[^>]*\bsrc=["'][^"']*googletagmanager\.com\/(gtag\/js|gtm\.js)/i.test(html)) {
+        err(scope, 'GA4 script is hard-coded in the HTML even though consent is required (it must only load after the visitor accepts)');
+      }
+    } else if (hasAnalyticsHook) {
+      err(scope, 'analytics is disabled in site.json but this page still renders an analytics hook');
     }
 
     // ---- enquiry form wiring (contact page must reflect site.json#forms) ----
@@ -794,6 +869,7 @@ function runDistChecks() {
   stats.pdfLinks = pdfLinkCount;
   stats.images = imageCount;
   stats.trackerPages = trackerPages;
+  stats.analyticsPages = analyticsPages;
   stats.securityFiles = secretScannedFiles;
   stats.faqItems = faqCount;
   stats.products = products.length;
@@ -819,6 +895,11 @@ function report({ contentOnly = false } = {}) {
     console.log(`  secret-leak scan: ${stats.securityFiles} built files (no robot URL / key / .env allowed)`);
     if (site.tracking?.enabled === true) {
       console.log(`  email link-open tracker: ${stats.trackerPages} pages (provider: ${site.tracking.provider})`);
+    }
+    if (analyticsConfig.active) {
+      console.log(
+        `  web analytics: ${stats.analyticsPages} pages (provider: ${analyticsConfig.provider}, id: ${analyticsConfig.id}, consent: ${analyticsConfig.consentRequired ? 'required — cookie banner' : 'not required'})`,
+      );
     }
     if (site.forms?.provider && site.forms.provider !== 'none') {
       let endpointHost = String(site.forms.relayEndpoint || site.forms.endpoint || '');

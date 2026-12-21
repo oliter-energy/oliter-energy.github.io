@@ -20,7 +20,10 @@
  *                    Requests with no Origin header (server-side callers such as the
  *                    "send test inquiry" button or curl) are accepted as well: browsers
  *                    always send Origin on cross-origin POST.
- *   INQUIRY_SOURCE   (optional) source label shown in the group, default 英语独立站1
+ *   INQUIRY_SOURCE   (optional) base source label shown in the group, default 英语独立站1
+ *   INQUIRY_SOURCE_<LANG> (optional) per-language labels: INQUIRY_SOURCE_ES, INQUIRY_SOURCE_ZH,
+ *                    INQUIRY_SOURCE_DE, INQUIRY_SOURCE_RU, INQUIRY_SOURCE_AR. When unset, the
+ *                    hidden `source` field posted by the contact page is used instead.
  *   TZ_OFFSET_MIN    (optional) UTC offset in minutes, default 480
  *   INQUIRY_RATE_MAX (optional) max submissions per IP per 10 minutes, default 10
  *
@@ -235,7 +238,7 @@ export default async function handler(req, res) {
 
   const source = String(process.env.INQUIRY_SOURCE ?? '').trim() || DEFAULT_SOURCE;
   const tzOffsetMin = process.env.TZ_OFFSET_MIN === undefined ? 480 : Number(process.env.TZ_OFFSET_MIN);
-  const content = buildInquiryMarkdown(data, { source, tzOffsetMin });
+  const content = buildInquiryMarkdown(data, { source, env: process.env, tzOffsetMin });
 
   try {
     const upstream = await fetch(webhook, {

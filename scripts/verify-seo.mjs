@@ -247,6 +247,25 @@ else {
   } else if (formEndpoint || relayEndpoint) {
     warn('site.json', 'forms.provider is "none"; forms.endpoint / forms.relayEndpoint are ignored and the form falls back to an email draft');
   }
+  // Source label: a plain string for a single-language site, or a per-locale map so the
+  // group card identifies which language site the lead came from (active locales must all differ).
+  const sourceLabel = site.forms.sourceLabel;
+  if (typeof sourceLabel === 'string') {
+    if (!sourceLabel.trim()) err('site.json', 'forms.sourceLabel must not be empty');
+  } else if (sourceLabel && typeof sourceLabel === 'object' && !Array.isArray(sourceLabel)) {
+    const activeLocales = Array.isArray(site.locales) && site.locales.length ? site.locales : ['en'];
+    const labels = [];
+    for (const code of activeLocales) {
+      const value = String(sourceLabel[code] ?? '').trim();
+      if (!value) err('site.json', `forms.sourceLabel is missing a label for active locale "${code}"`);
+      else labels.push(value);
+    }
+    if (new Set(labels).size !== labels.length) {
+      err('site.json', `forms.sourceLabel labels must be distinct per locale so leads can be told apart (got ${labels.join(', ')})`);
+    }
+  } else if (sourceLabel !== undefined) {
+    err('site.json', 'forms.sourceLabel must be a string or an object keyed by locale code');
+  }
 }
 
 // Deployment target decides which relay shape is legal. Static hosting (GitHub Pages etc.)
@@ -1036,6 +1055,20 @@ function runDistChecks() {
       else {
         const value = parseAttrs(langField[0]).value;
         if (value !== pageLocale.htmlLang) err(scope, `contact hidden page_language="${value}" should be "${pageLocale.htmlLang}"`);
+      }
+      const expectedSource =
+        typeof site.forms.sourceLabel === 'string'
+          ? site.forms.sourceLabel
+          : site.forms.sourceLabel && typeof site.forms.sourceLabel === 'object'
+            ? site.forms.sourceLabel[pageLocale.code]
+            : '';
+      if (expectedSource) {
+        const sourceField = html.match(/<input\b[^>]*name="source"[^>]*>/i);
+        if (!sourceField) err(scope, 'contact form is missing the hidden "source" field');
+        else {
+          const value = parseAttrs(sourceField[0]).value;
+          if (value !== expectedSource) err(scope, `contact hidden source="${value}" should be "${expectedSource}"`);
+        }
       }
       const providerMatch = html.match(/data-provider="([^"]*)"/);
       const renderedProvider = providerMatch ? providerMatch[1] : '';

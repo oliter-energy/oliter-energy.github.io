@@ -16,6 +16,12 @@ const lang = localeDef(locale).htmlLang;
 
 const products = await getProducts(locale);
 const forms = site.forms;
+// Per-language source label (site.json#forms.sourceLabel map, or a legacy plain string).
+// It travels in the hidden `source` field so the relay can label the group card by language.
+const rawSourceLabel = forms.sourceLabel as unknown as string | Record<string, string> | undefined;
+const sourceLabel =
+  (typeof rawSourceLabel === 'string' ? rawSourceLabel : rawSourceLabel?.[locale] ?? rawSourceLabel?.en) ||
+  'website-rfq';
 const turnstileSiteKey = forms.turnstileSiteKey;
 const trackingEnabled = (site as any).tracking?.enabled === true;
 const telHref = 'tel:' + site.contact.phone.replace(/[^+\d]/g, '');
@@ -105,7 +111,7 @@ const directWrite = fill(c.fallbackDirectWrite, { email: site.contact.email });
             aria-describedby="rfq-status"
           >
             {forms.provider === 'formspree' && <input type="hidden" name="_subject" value={`${site.brand} website enquiry (${lang})`} />}
-            <input type="hidden" name="source" value={forms.sourceLabel ?? 'website-rfq'} />
+            <input type="hidden" name="source" value={sourceLabel} />
             <input type="hidden" name="locale" value={lang} />
             <input type="hidden" name="page_language" value={lang} />
             {

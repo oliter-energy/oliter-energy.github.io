@@ -201,6 +201,7 @@ export default {
       if (!isAllowedWebhook(webhook)) return reply({ ok: false, error: 'webhook secret is not a valid WeCom robot URL' }, 500);
       content = buildInquiryMarkdown(data, {
         source: String(env.INQUIRY_SOURCE ?? '').trim() || DEFAULT_SOURCE,
+        env,
         tzOffsetMin: env.TZ_OFFSET_MIN === undefined ? 480 : Number(env.TZ_OFFSET_MIN),
       });
     }

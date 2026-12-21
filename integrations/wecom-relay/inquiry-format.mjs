@@ -32,6 +32,7 @@ const PAGE_LANGUAGES = {
   en: ['en', 'English'],
   es: ['es', 'Español'],
   'zh-cn': ['zh-CN', '简体中文'],
+  zh: ['zh-CN', '简体中文'],
   de: ['de', 'Deutsch'],
   ru: ['ru', 'Русский'],
   ar: ['ar', 'العربية'],
@@ -49,6 +50,34 @@ export function pageLanguageLabel(code) {
   if (!canonical || canonical === 'en') return '';
   const hit = Object.values(PAGE_LANGUAGES).find(([c]) => c === canonical);
   return hit ? `${hit[1]} (${canonical})` : canonical;
+}
+
+/** Per-language env suffix for the group-card source label (INQUIRY_SOURCE_ES, INQUIRY_SOURCE_ZH …). */
+const SOURCE_ENV_SUFFIX = {
+  es: 'ES',
+  'zh-CN': 'ZH',
+  de: 'DE',
+  ru: 'RU',
+  ar: 'AR',
+};
+
+/**
+ * Source label shown in the group card for the site/language a lead came from.
+ * Priority for non-English leads:
+ *   1. per-language env override INQUIRY_SOURCE_<LANG> (e.g. INQUIRY_SOURCE_ES)
+ *   2. the hidden `source` field posted by the contact form (site.json#forms.sourceLabel[locale])
+ *   3. the base INQUIRY_SOURCE env var / DEFAULT_SOURCE
+ * English leads always use the base label so the canonical English source never shifts.
+ */
+export function resolveSourceLabel(options = {}) {
+  const env = options.env ?? (typeof process !== 'undefined' ? process.env : {}) ?? {};
+  const base = cleanLine(options.baseSource ?? env.INQUIRY_SOURCE, 40) || DEFAULT_SOURCE;
+  const code = normalizePageLanguage(options.pageLanguage);
+  if (!code || code === 'en') return base;
+  const suffix = SOURCE_ENV_SUFFIX[code];
+  const envLabel = suffix ? cleanLine(env[`INQUIRY_SOURCE_${suffix}`], 40) : '';
+  const posted = cleanLine(options.postedSource, 40);
+  return envLabel || posted || base;
 }
 
 const byteLength = (text) => encoder.encode(text).length;
@@ -138,6 +167,8 @@ export function normalizeInquiry(input, options = {}) {
     referral_source: cleanLine(get('referral_source'), 80),
     page: cleanLine(get('page'), 200),
     page_language: normalizePageLanguage(get('page_language') || get('locale')),
+    // Hidden field the contact form fills per locale (site.json#forms.sourceLabel).
+    source: cleanLine(get('source'), 40),
     tracking_email: cleanLine(get('tracking_email'), 160),
     tracking_campaign: cleanLine(get('tracking_campaign'), 120),
     message: cleanBlock(get('message'), 4000),
@@ -192,7 +223,16 @@ export function formatTime(dateInput, offsetMinutes = 480) {
  * The source label identifies which website the lead came from.
  */
 export function buildInquiryMarkdown(data, options = {}) {
-  const source = cleanLine(options.source, 40) || DEFAULT_SOURCE;
+  const source =
+    cleanLine(
+      resolveSourceLabel({
+        pageLanguage: data.page_language,
+        postedSource: data.source,
+        baseSource: options.source,
+        env: options.env,
+      }),
+      40,
+    ) || DEFAULT_SOURCE;
   const tz = options.tzOffsetMin === undefined ? 480 : options.tzOffsetMin;
   const now = options.now instanceof Date ? options.now : new Date();
 

@@ -17,7 +17,10 @@
     "check:content": "node scripts/verify-seo.mjs --content-only",
     "links:tracked": "node scripts/make-tracked-link.mjs",
     "assets:manifest": "node scripts/build-image-manifest.mjs",
-    "publish:gh": "node scripts/publish-gh.mjs"
+    "publish:gh": "node scripts/publish-gh.mjs",
+    "env:vercel": "node scripts/set-vercel-env.mjs",
+    "docs": "node scripts/generate-docs.mjs",
+    "og": "node scripts/generate-og.mjs"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.5",

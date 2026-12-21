@@ -329,7 +329,7 @@ async function handleInquiry(req, res) {
     return;
   }
 
-  const content = buildInquiryMarkdown(data, { source: INQUIRY_SOURCE, tzOffsetMin: TZ_OFFSET_MIN });
+  const content = buildInquiryMarkdown(data, { source: INQUIRY_SOURCE, env: process.env, tzOffsetMin: TZ_OFFSET_MIN });
 
   try {
     const upstream = await fetch(WECOM_WEBHOOK, {

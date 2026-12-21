@@ -437,7 +437,14 @@ function resolveDistFile(pathname) {
 }
 
 function runDistChecks() {
-  const htmlFiles = walk(DIST, (f) => f.endsWith('.html')).sort();
+  const htmlFiles = walk(DIST, (f) => {
+    if (!f.endsWith('.html')) return false;
+    const rel = path.relative(DIST, f).split(path.sep).join('/');
+    // Root-level files other than index.html / 404.html are third-party verification
+    // tokens (e.g. google0123abcd.html for Search Console), not site pages.
+    if (!rel.includes('/') && rel !== 'index.html' && rel !== '404.html') return false;
+    return true;
+  }).sort();
   if (htmlFiles.length === 0) {
     err('dist', 'no HTML files found in dist/. Did the build succeed?');
     return;

@@ -1487,6 +1487,36 @@ function runDistChecks() {
     }
   }
 
+  // ---- llms.txt / llms-full.txt (root + one pair per active translated locale) ----
+  const llmsRoot = path.join(DIST, 'llms.txt');
+  const llmsFullRoot = path.join(DIST, 'llms-full.txt');
+  if (!fs.existsSync(llmsRoot)) err('llms.txt', 'file not found in dist/');
+  else {
+    const txt = readText(llmsRoot);
+    if (!txt.startsWith('# ')) err('llms.txt', 'must start with a Markdown H1');
+    if (!txt.includes(`${SITE_URL}/llms-full.txt`)) err('llms.txt', `missing link to ${SITE_URL}/llms-full.txt`);
+    for (const def of ACTIVE_LOCALES.filter((l) => l.segment)) {
+      const locUrl = `${SITE_URL}/${def.segment}/llms.txt`;
+      if (!txt.includes(locUrl)) err('llms.txt', `missing link to localized LLM index ${locUrl}`);
+    }
+  }
+  if (!fs.existsSync(llmsFullRoot)) err('llms-full.txt', 'file not found in dist/');
+  for (const def of ACTIVE_LOCALES.filter((l) => l.segment)) {
+    for (const name of ['llms.txt', 'llms-full.txt']) {
+      const scope = `${def.segment}/${name}`;
+      const file = path.join(DIST, def.segment, name);
+      if (!fs.existsSync(file)) {
+        err(scope, 'file not found in dist/ (run npm run llms)');
+        continue;
+      }
+      const txt = readText(file);
+      if (txt.trim().length < 200) err(scope, 'looks empty');
+      if (!txt.includes(`${SITE_URL}/${def.segment}/`)) {
+        err(scope, `does not reference localized URLs under ${SITE_URL}/${def.segment}/`);
+      }
+    }
+  }
+
   // ---- robots.txt ----
   const robotsFile = path.join(DIST, 'robots.txt');
   if (!fs.existsSync(robotsFile)) {

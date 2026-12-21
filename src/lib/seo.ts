@@ -51,10 +51,12 @@ function alternateNames(): string[] {
   return [...new Set(names)].filter((n) => n !== site.brand);
 }
 
-export function organizationLd() {
+export function organizationLd(options: { description?: string; knowsLanguage?: string[] } = {}) {
   const sameAs = sameAsList();
   const employees = employeeCount();
   const alternateName = alternateNames();
+  const description = String(options.description ?? '').trim() || site.tagline;
+  const knowsLanguage = (options.knowsLanguage ?? []).map((l) => String(l).trim()).filter(Boolean);
   return {
     '@context': 'https://schema.org',
     '@type': 'Organization',
@@ -72,7 +74,8 @@ export function organizationLd() {
       height: site.logo.height,
     },
     image: absUrl(site.ogImage.path),
-    description: site.tagline,
+    description,
+    ...(knowsLanguage.length > 0 ? { knowsLanguage } : {}),
     foundingDate: String(site.foundedYear),
     email: site.contact.email,
     telephone: site.contact.phone,
@@ -97,7 +100,8 @@ export function organizationLd() {
   };
 }
 
-export function websiteLd(inLanguage: string = 'en') {
+export function websiteLd(inLanguage: string = 'en', description?: string) {
+  const desc = String(description ?? '').trim();
   return {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
@@ -105,6 +109,7 @@ export function websiteLd(inLanguage: string = 'en') {
     name: site.brand,
     url: `${SITE_URL}/`,
     inLanguage,
+    ...(desc ? { description: desc } : {}),
     publisher: { '@id': `${SITE_URL}/#organization` },
   };
 }

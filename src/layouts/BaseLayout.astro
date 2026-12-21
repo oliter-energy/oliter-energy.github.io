@@ -8,7 +8,7 @@ import Footer from '@/components/Footer.astro';
 import OpenTracker from '@/components/OpenTracker.astro';
 import Analytics from '@/components/Analytics.astro';
 import { organizationLd, breadcrumbLd, websiteLd } from '@/lib/seo';
-import { localeFromPath, localeDef, getSite, getUi, LOCALE_DEFS } from '@/lib/i18n';
+import { localeFromPath, localeDef, getSite, getUi, LOCALE_DEFS, ACTIVE_LOCALE_DEFS } from '@/lib/i18n';
 
 const locale = localeFromPath(Astro.url.pathname);
 const def = localeDef(locale);
@@ -111,8 +111,8 @@ const cssVars = [
     {trackingActive && <OpenTracker />}
     <Analytics />
 
-    <JsonLd data={organizationLd()} />
-    {includeWebsite && <JsonLd data={websiteLd(locale)} />}
+    <JsonLd data={organizationLd({ description: site.tagline, knowsLanguage: ACTIVE_LOCALE_DEFS.map((d) => d.htmlLang) })} />
+    {includeWebsite && <JsonLd data={websiteLd(locale, site.tagline)} />}
     {breadcrumbs && breadcrumbs.length > 1 && <JsonLd data={breadcrumbLd(breadcrumbs)} />}
     {jsonLd.map((item) => <JsonLd data={item} />)}
 

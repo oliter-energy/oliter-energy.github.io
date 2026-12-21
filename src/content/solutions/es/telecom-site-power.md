@@ -1,7 +1,7 @@
 ---
 title: "Respaldo con baterías para estaciones base de telecomunicaciones y sitios remotos"
 summary: "Las estaciones base de telecomunicaciones necesitan baterías compactas y de larga vida que toleren el calor, grandes oscilaciones de temperatura y descargas parciales frecuentes. Oliter suministra baterías de rack 3U de 51,2 V 100 Ah, baterías de pared de 51,2 V 100 Ah con IP55 y paquetes de reemplazo directo de 12,8 V 100 Ah para gabinetes DC de 48 V, sitios solares y microestaciones base remotas. Los sitios aislados de la red pueden añadir almacenamiento contenedorizado con solar para reducir las horas de funcionamiento del diésel."
-seoTitle: "Baterías para estaciones base de telecomunicaciones | Oliter"
+seoTitle: "Baterías para estaciones base de telecomunicaciones | Respaldo 48V | Oliter"
 metaDescription: "Respaldo con baterías para telecomunicaciones: baterías LiFePO4 de rack y de pared Oliter de 51,2 V y paquetes de reemplazo directo para gabinetes de 48 V y sitios remotos."
 lastmod: "2026-12-21"
 published: true

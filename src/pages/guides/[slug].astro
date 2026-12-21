@@ -55,7 +55,7 @@ const lastmod = isoDate(g.lastmod);
       section: g.category,
       tags: g.tags,
     }),
-    ...(g.faq.length > 0 ? [faqLd(g.faq)] : []),
+    ...(g.faq.length > 0 ? [faqLd(g.faq, 'en')] : []),
   ]}
 >
   <Breadcrumbs items={breadcrumbs} />

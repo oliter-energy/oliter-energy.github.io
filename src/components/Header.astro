@@ -17,6 +17,7 @@ const switches = ACTIVE_LOCALE_DEFS.map((d) => ({
 }));
 // A single-locale site has nothing to switch between, so the switcher is hidden.
 const showSwitcher = switches.length > 1;
+const navHasFaq = site.nav.some((item) => item.href.replace(/\/+$/, '') === '/faq');
 const isActive = (href: string) => pathname === href || (href !== homeHref && pathname.startsWith(href));
 const telHref = 'tel:' + site.contact.phone.replace(/[^+\d]/g, '');
 ---
@@ -42,7 +43,7 @@ const telHref = 'tel:' + site.contact.phone.replace(/[^+\d]/g, '');
               href={href}
               aria-current={isActive(href) ? 'page' : undefined}
               class:list={[
-                'rounded-md px-3 py-2 text-sm font-medium transition-colors',
+                'whitespace-nowrap rounded-md px-2.5 py-2 text-sm font-medium transition-colors xl:px-3',
                 isActive(href)
                   ? 'bg-brand/5 text-brand'
                   : 'text-slate-600 hover:bg-slate-50 hover:text-brand',
@@ -56,14 +57,17 @@ const telHref = 'tel:' + site.contact.phone.replace(/[^+\d]/g, '');
     </nav>
 
     <div class="flex items-center gap-2">
-      <a href={telHref} class="hidden items-center gap-1.5 px-1 text-sm font-medium text-slate-600 hover:text-brand xl:inline-flex">
+      <a href={telHref} class="hidden items-center gap-1.5 whitespace-nowrap px-1 text-sm font-medium text-slate-600 hover:text-brand 2xl:inline-flex">
         <svg width="15" height="15" viewBox="0 0 20 20" fill="none" aria-hidden="true">
           <path d="M4.2 3.5h3l1.3 3.4-1.9 1.4a11 11 0 005.1 5.1l1.4-1.9 3.4 1.3v3a1.4 1.4 0 01-1.6 1.4C8.6 16.5 3.5 11.4 2.8 5.1A1.4 1.4 0 014.2 3.5z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" />
         </svg>
         {site.contact.phone}
       </a>
       {showSwitcher && (
-      <nav aria-label={ui.header.languageAria} class="hidden items-center gap-0.5 lg:flex">
+      <nav
+        aria-label={ui.header.languageAria}
+        class="hidden items-center rounded-xl border border-slate-200 bg-slate-50 p-1 shadow-inner lg:flex"
+      >
         {
           switches.map((item) => (
             <a
@@ -71,19 +75,23 @@ const telHref = 'tel:' + site.contact.phone.replace(/[^+\d]/g, '');
               hreflang={item.hreflang}
               lang={item.htmlLang}
               data-locale-switch={item.code}
+              title={item.label}
               aria-current={item.current ? 'true' : undefined}
               class:list={[
-                'rounded-md px-1.5 py-1 text-xs font-semibold transition-colors',
-                item.current ? 'bg-brand/5 text-brand' : 'text-slate-500 hover:text-brand',
+                'inline-flex min-h-10 items-center justify-center whitespace-nowrap rounded-lg px-2.5 text-sm font-semibold leading-none transition-colors xl:px-3',
+                item.current
+                  ? 'bg-white text-brand shadow-sm ring-1 ring-slate-200'
+                  : 'text-slate-600 hover:bg-white/80 hover:text-brand',
               ]}
             >
-              {item.shortLabel}
+              <span class="xl:hidden">{item.shortLabel}</span>
+              <span class="hidden xl:inline">{item.label}</span>
             </a>
           ))
         }
       </nav>
       )}
-      <a href={localePath('/contact/', locale)} class="btn btn-primary hidden !px-4 !py-2.5 text-sm sm:inline-flex">{ui.header.quoteCta}</a>
+      <a href={localePath('/contact/', locale)} class="btn btn-primary hidden !px-4 !py-2.5 whitespace-nowrap text-sm sm:inline-flex">{ui.header.quoteCta}</a>
       <button
         type="button"
         class="inline-flex h-10 w-10 items-center justify-center rounded-md border border-slate-200 text-brand lg:hidden"
@@ -118,28 +126,35 @@ const telHref = 'tel:' + site.contact.phone.replace(/[^+\d]/g, '');
           );
         })
       }
+      {!navHasFaq && (
       <a href={localePath('/faq/', locale)} class="rounded-md px-3 py-2.5 text-base font-medium text-slate-700 hover:bg-slate-50">{ui.header.faqLink}</a>
+      )}
       <a href={localePath('/contact/', locale)} class="btn btn-primary mt-3">{ui.header.mobileQuoteCta}</a>
       <a href={telHref} class="mt-3 px-3 text-sm font-medium text-slate-500">{site.contact.phone}</a>
       {showSwitcher && (
-      <div class="mt-3 flex items-center gap-1 border-t border-slate-100 px-3 pt-3">
-        {
-          switches.map((item) => (
-            <a
-              href={item.href}
-              hreflang={item.hreflang}
-              lang={item.htmlLang}
-              data-locale-switch={item.code}
-              aria-current={item.current ? 'true' : undefined}
-              class:list={[
-                'rounded-md px-2 py-1 text-sm font-semibold',
-                item.current ? 'bg-brand/5 text-brand' : 'text-slate-500',
-              ]}
-            >
-              {item.label}
-            </a>
-          ))
-        }
+      <div class="mt-4 border-t border-slate-100 px-1 pt-4">
+        <p class="pb-2 text-xs font-semibold uppercase tracking-wider text-slate-400">{ui.header.languageAria}</p>
+        <div class="grid grid-cols-3 gap-2">
+          {
+            switches.map((item) => (
+              <a
+                href={item.href}
+                hreflang={item.hreflang}
+                lang={item.htmlLang}
+                data-locale-switch={item.code}
+                aria-current={item.current ? 'true' : undefined}
+                class:list={[
+                  'inline-flex min-h-12 items-center justify-center whitespace-nowrap rounded-xl border px-2 text-center text-base font-semibold leading-tight transition-colors',
+                  item.current
+                    ? 'border-brand/30 bg-brand/5 text-brand'
+                    : 'border-slate-200 bg-white text-slate-600 hover:border-brand/30 hover:text-brand',
+                ]}
+              >
+                {item.label}
+              </a>
+            ))
+          }
+        </div>
       </div>
       )}
     </nav>

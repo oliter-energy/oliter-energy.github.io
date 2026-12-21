@@ -1,7 +1,7 @@
 ---
 import site from '@/data/site.json';
 import { absUrl, normalizePath } from '@/lib/seo';
-import { localeFromPath, localeDef, isTranslatedBase, translatedAlternates, ACTIVE_LOCALE_DEFS } from '@/lib/i18n';
+import { localeFromPath, localeDef, getSite, isTranslatedBase, translatedAlternates, ACTIVE_LOCALE_DEFS } from '@/lib/i18n';
 
 interface Props {
   title: string;
@@ -32,6 +32,9 @@ const showCanonical = basePath !== null && !noindex;
 const prefix = def.segment ? `/${def.segment}` : '';
 const canonical = basePath === null ? null : absUrl(prefix + normalizePath(basePath));
 const ogImageUrl = absUrl(ogImage);
+const localizedSite = getSite(locale);
+const ogImageAlt = localizedSite.ogImage?.alt || site.ogImage.alt;
+const llmsHref = def.segment ? `/${def.segment}/llms.txt` : '/llms.txt';
 
 // Only core pages that exist in every active locale advertise hreflang alternates.
 // A single-locale site has no alternate set (self + x-default only), and English-only
@@ -64,7 +67,7 @@ const selfHreflang = def.hreflang;
 <meta property="og:image" content={ogImageUrl} />
 <meta property="og:image:width" content={String(site.ogImage.width)} />
 <meta property="og:image:height" content={String(site.ogImage.height)} />
-<meta property="og:image:alt" content={site.ogImage.alt} />
+<meta property="og:image:alt" content={ogImageAlt} />
 <meta property="og:locale" content={def.ogLocale} />
 {
   translated && alternates && alternates.filter((alt) => alt.code !== locale && alt.hreflang !== 'x-default').map((alt) => (
@@ -76,3 +79,5 @@ const selfHreflang = def.hreflang;
 <meta name="twitter:title" content={title} />
 <meta name="twitter:description" content={description} />
 <meta name="twitter:image" content={ogImageUrl} />
+<meta name="twitter:image:alt" content={ogImageAlt} />
+<link rel="alternate" type="text/plain" title="llms.txt" href={llmsHref} />

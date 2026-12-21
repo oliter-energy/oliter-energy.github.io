@@ -1,8 +1,8 @@
 ---
 title: "面向工商业站点的光储微电网"
 summary: "光储微电网将白天光伏发电储存起来供晚间高峰使用，在停电期间维持关键负载，并减少弱电网站点的柴油消耗。Oliter 将 15.36–20.48 kWh 堆叠式家用电池、204.8 V 100 Ah 机架电池柜以及 500 kWh 至 2 MWh 集装箱式 BESS 与 BMS、EMS 集成，适用于从屋顶光伏自发自用到离网微电网的各类站点。"
-seoTitle: "工商业光储微电网 | Oliter"
-metaDescription: "面向工商业站点的光储微电网：Oliter 堆叠式电池、机架电池柜及 500 kWh 至 2 MWh 集装箱式 BESS。"
+seoTitle: "工商业光储微电网方案 | 光伏配储与削峰填谷 | Oliter"
+metaDescription: "面向工商业站点的光储微电网方案：Oliter 堆叠式电池、机架电池柜及 500 kWh 至 2 MWh 集装箱式 BESS，实现光伏消纳、削峰填谷与备电。"
 lastmod: "2026-12-21"
 published: true
 noindex: false

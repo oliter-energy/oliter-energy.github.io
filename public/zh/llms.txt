@@ -1,0 +1,55 @@
+# OLITER Energy (Jiangsu Oliter Energy Technology Co., Ltd.)
+
+> 江苏 Oliter Energy Technology Co., Ltd. 是一家位于高邮的制造企业，生产 LiFePO4 储能电池、铅酸替代电池包、方形电芯与电动汽车动力电池包。公司成立于 1998 年，拥有 50,000 m² 生产基地，为 60 多个国家和地区的户用、工商业、公用事业及交通客户供货，并具备自有包体组装、BMS 集成与出口文件能力。 联系方式：info@oltmail.com · +86 514 8443 3999 · 周一至周五 08:30–18:00（GMT+8）；售后 7×24 小时支持。 市场：欧洲, 东南亚, 非洲, 拉丁美洲, 中东, 中亚, 大洋洲。
+
+中文站：https://oliter-energy.github.io/zh/ —— 以下内容均摘自站内发布的产品规格书与页面。
+
+## 产品
+
+- [壁挂式磷酸铁锂电池 — 51.2V 100Ah](https://oliter-energy.github.io/zh/products/wall-mounted-51-2v-100ah/): Oliter 壁挂式磷酸铁锂电池是一款 51.2 V 100 Ah 电池，在 IP55 外壳中存储 5.12 kWh，适用于户外或杂物间安装。
+- [堆叠式高压磷酸铁锂电池 — 204.8V 100Ah](https://oliter-energy.github.io/zh/products/stackable-204-8v-100ah/): Oliter 堆叠式磷酸铁锂电池是一款 204.8 V 100 Ah 高压塔柜，采用落地式 64S1P 结构，储能 20.48 kWh。
+- [超薄堆叠式高压磷酸铁锂电池 — 153.6V 100Ah](https://oliter-energy.github.io/zh/products/slim-stackable-153-6v-100ah/): Oliter 超薄堆叠式磷酸铁锂电池是一套 153.6 V 100 Ah 高压系统，在仅 200 mm 深的超薄外壳中存储 15.36 kWh。
+- [高压机架式磷酸铁锂电池 — 204.8V 100Ah](https://oliter-energy.github.io/zh/products/hv-rack-204-8v-100ah/): Oliter 高压机架电池是一套 204.8 V 100 Ah 磷酸铁锂系统，由 19 英寸 3U 模块组成，64S1P 电芯在 600 × 600 × 1100 mm 机柜内存储 20.48 kWh。
+- [机架式磷酸铁锂电池 — 51.2V 100Ah（3U）](https://oliter-energy.github.io/zh/products/rack-51-2v-100ah/): Oliter 机架式磷酸铁锂电池是一款 51.2 V 100 Ah 模块，3U 高度可装入标准 19 英寸机柜，储能 5.12 kWh。
+- [FH-241 液冷储能柜 — 100 kW / 241 kWh](https://oliter-energy.github.io/zh/products/fh-241-liquid-cooled-cabinet/): Oliter FH-241 是一款 100 kW / 241 kWh 液冷储能柜，内置 EMS、PCS 与 BMS。
+- [集装箱式电池储能系统（BESS）— 500 kWh 至 2 MWh](https://oliter-energy.github.io/zh/products/containerized-bess-mw/): Oliter 集装箱式电池储能系统（BESS）将电池架、变流、能量管理与强制风冷集成于户外 20 至 40 英尺集装箱内。
+- [12.8V 100Ah 铅酸替代型磷酸铁锂电池](https://oliter-energy.github.io/zh/products/drop-in-12-8v-100ah/): Oliter 12.8 V 100 Ah 磷酸铁锂即换即用电池可替换标准铅酸蓄电池，在 330 × 171 × 214 mm 的壳体内提供 1,280 Wh 储能，重量 12 kg。
+- [25.6V 120Ah 铅酸替代型磷酸铁锂电池](https://oliter-energy.github.io/zh/products/drop-in-25-6v-120ah/): Oliter 25.6 V 120 Ah 磷酸铁锂电池采用 IP65 ABS 壳体，作为 24 V 铅酸替代电池可提供 3,072 Wh 电量。
+- [25.6V 100Ah 铅酸替代型磷酸铁锂电池](https://oliter-energy.github.io/zh/products/drop-in-25-6v-100ah/): Oliter 25.6 V 100 Ah 磷酸铁锂电池在 530 × 207 × 215 mm 的壳体内提供 2,560 Wh 电量，重 24 kg，可直接替代 24 V 铅酸电池。
+- [3.2V 100Ah 方形磷酸铁锂电芯](https://oliter-energy.github.io/zh/products/prismatic-cell-3-2v-100ah/): Oliter WLD50160120 是一款 3.2 V 100 Ah 方形磷酸铁锂电芯，尺寸 50 × 160 × 120 mm，重 1.9 kg。
+- [电动摩托车电池组](https://oliter-energy.github.io/zh/products/e-motorcycle-battery/): Oliter 电动摩托车电池组共八款型号，覆盖 51.2 V 24 Ah（1.23 kWh）至 76.8 V 60 Ah（4.6 kWh），重量 8.5 kg 至 29 kg。
+- [商用车辆动力电池包 — C 系列与 H 系列](https://oliter-energy.github.io/zh/products/standard-battery-pack/): Oliter 商用车辆动力电池包提供 C 系列与 H 系列外壳，共八款型号，电量从 31.64 kWh 至 70.66 kWh。
+
+## 产品分类
+
+- [户用储能：壁挂式与堆叠式家庭电池](https://oliter-energy.github.io/zh/products/category/residential-energy-storage/): Oliter 户用储能包含三款家庭电池：5.12 kWh 壁挂式 LiFePO4 电池，以及基于 3.2 V 100 Ah 电芯的 15.36 kWh、20.48 kWh 高压堆叠电池。
+- [工商业与公用事业储能：机架电池、液冷储能柜到兆瓦级集装箱](https://oliter-energy.github.io/zh/products/category/commercial-utility-storage/): Oliter 工商业与公用事业储能覆盖 51.2 V 100 Ah 与 204.8 V 100 Ah 机架电池、100 kW / 241 kWh 液冷储能柜及 500 kWh 至 2 MWh 集装箱式储能系统。
+- [LiFePO4 铅酸替代电池与方形电芯](https://oliter-energy.github.io/zh/products/category/lifepo4-batteries/): Oliter LiFePO4 电池与电芯用于替换 12 V 与 24 V 系统中的铅酸电池。
+- [面向电动汽车与机械设备的锂电池包](https://oliter-energy.github.io/zh/products/category/power-batteries/): Oliter 动力电池覆盖电动摩托车与商用电动汽车。
+
+## 解决方案
+
+- [数据中心与 UPS 备电的电池储能](https://oliter-energy.github.io/zh/solutions/data-center-power/): 数据中心与托管机房使用电池储能在电网扰动期间维持供电，并填补备用发电机启动前的空档。
+- [通信基站与偏远站点的电池备电](https://oliter-energy.github.io/zh/solutions/telecom-site-power/): 通信基站需要紧凑、长寿命的电池，能够耐受高温、大温差与频繁的部分放电。
+- [面向工商业站点的光储微电网](https://oliter-energy.github.io/zh/solutions/solar-storage-microgrids/): 光储微电网将白天光伏发电储存起来供晚间高峰使用，在停电期间维持关键负载，并减少弱电网站点的柴油消耗。
+
+## 常见问题
+
+- [常见问题](https://oliter-energy.github.io/zh/faq/): 关于 LiFePO4 电池选型、51.2V 100Ah 电池的 kWh、堆叠式与机架电池区别、订购、交期、认证、UN 38.3 运输及质保的解答。
+
+## 公司页面
+
+- [关于 Oliter](https://oliter-energy.github.io/zh/about/): Oliter Energy：1998 年创立于江苏高邮，50,000 m² 生产基地，产品涵盖 LiFePO4 储能、铅酸替代电池与电动汽车动力电池包。
+- [联系与询价](https://oliter-energy.github.io/zh/contact/): 将您的电池需求发给 Oliter。通过邮件、WhatsApp 或询价表单获取报价、规格书或技术评估。我们会在一个工作日内回复。
+
+## 语言
+
+- [English](https://oliter-energy.github.io/llms.txt): English index and full plain-text reference.
+- [Español (es)](https://oliter-energy.github.io/es/llms.txt): 该语言站点的本地化索引与完整参考（/es/）
+
+## 可选
+
+- [完整规格参数（纯文本）](https://oliter-energy.github.io/zh/llms-full.txt): 13 款产品：摘要、规格参数、产品亮点、应用场景与常见问题。
+- [技术指南（英文）](https://oliter-energy.github.io/guides/)
+- [认证与合规记录（英文）](https://oliter-energy.github.io/compliance/)
+- [网站地图](https://oliter-energy.github.io/sitemap.xml)

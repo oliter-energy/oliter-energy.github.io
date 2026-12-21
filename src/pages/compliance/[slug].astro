@@ -54,7 +54,7 @@ const record = [
   breadcrumbs={breadcrumbs}
   jsonLd={[
     webPageLd({ url: path, name: c.title, description: c.metaDescription, date: isoDate(c.lastmod) }),
-    ...(c.faq.length > 0 ? [faqLd(c.faq)] : []),
+    ...(c.faq.length > 0 ? [faqLd(c.faq, 'en')] : []),
   ]}
 >
   <Breadcrumbs items={breadcrumbs} />

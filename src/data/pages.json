@@ -70,7 +70,7 @@
     "guides": {
       "eyebrow": "Guides and technical notes",
       "heading": "Practical answers for engineers and buyers",
-      "lead": "Sizing, chemistry, application design and certification guides written for the questions that come up in real storage enquiries.",
+      "lead": "Sizing, chemistry, liquid cooling, rack selection and certification guides written for the questions that come up in real storage enquiries.",
       "linkLabel": "All guides"
     }
   },
@@ -181,12 +181,12 @@
   },
   "guidesIndex": {
     "title": "Battery Storage Guides: Sizing, Chemistry & Compliance | Oliter",
-    "metaDescription": "Practical guides to battery storage sizing, lead-acid versus LiFePO4, BESS selection for data centers, solar-storage design and key safety certifications.",
+    "metaDescription": "Practical guides to battery sizing, 48V vs 51.2V, high-voltage stacks, liquid- vs air-cooled BESS, rack batteries, wheelchair batteries and certification.",
     "jsonLdName": "Oliter Battery Storage Guides and Technical Resources",
     "eyebrow": "Guides and technical notes",
     "h1": "Battery storage guides and technical resources",
     "lead": "Plain-language answers to the questions that come up in real storage enquiries — written for engineers, distributors and project buyers.",
-    "answer": "This library collects Oliter's engineering guides on storage sizing, battery chemistry selection, data center backup, solar-storage design and compliance documentation. Each article opens with a direct answer, then explains the trade-offs and the data to check on a datasheet. Start with the sizing guide, or compare lead-acid and LiFePO4 for your application.",
+    "answer": "This library collects Oliter's engineering guides on storage sizing, battery chemistry, high-voltage and low-voltage architectures, liquid-cooled and air-cooled BESS, rack batteries, mobility applications and compliance documentation. Each article opens with a direct answer, then explains the trade-offs and the data to check on a datasheet. Start with the sizing guide, or compare lead-acid and LiFePO4 for your application.",
     "cta": {
       "title": "Have a sizing question that is not covered here?",
       "text": "Send us the load profile and site conditions and our engineers will answer directly — and show the reasoning so your team can check it.",

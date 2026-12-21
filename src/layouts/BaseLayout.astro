@@ -57,6 +57,16 @@ const cssVars = [
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="sitemap" type="application/xml" href="/sitemap.xml" />
     <meta name="generator" content={Astro.generator} />
+    {
+      site.googleSiteVerification && (
+        <meta name="google-site-verification" content={site.googleSiteVerification} />
+      )
+    }
+    {
+      site.bingSiteVerification && (
+        <meta name="msvalidate.01" content={site.bingSiteVerification} />
+      )
+    }
   </head>
   <body class="flex min-h-screen flex-col bg-white">
     <a

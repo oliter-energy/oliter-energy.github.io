@@ -1,0 +1,10 @@
+# Never upload secrets or local build output to Vercel.
+node_modules
+dist
+.astro
+.vercel
+.gh-token
+.vercel-token
+.env
+.env.*
+*.log
